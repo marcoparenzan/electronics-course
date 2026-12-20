@@ -141,6 +141,17 @@ Status on 2026-12-20:
 | [15.15](15-power-electronics/15-clarke-park-and-space-vectors/lesson.ipynb) | yes | not yet |
 | [15.16](15-power-electronics/16-heat/lesson.ipynb) | yes | not yet |
 | [15.6](15-power-electronics/06-ripple-and-component-sizing/lesson.ipynb) | yes | not yet |
+| [16.1](16-photovoltaic-systems/01-the-sun-as-a-source/lesson.ipynb) | yes | not yet |
+| [16.2](16-photovoltaic-systems/02-the-solar-cell/lesson.ipynb) | yes | not yet |
+| [16.3](16-photovoltaic-systems/03-from-cell-to-module/lesson.ipynb) | yes | not yet |
+| [16.4](16-photovoltaic-systems/04-strings-shading-bypass-diodes/lesson.ipynb) | yes | not yet |
+| [16.5](16-photovoltaic-systems/05-maximum-power-point-tracking/lesson.ipynb) | yes | not yet |
+| [16.6](16-photovoltaic-systems/06-batteries/lesson.ipynb) | yes | not yet |
+| [16.7](16-photovoltaic-systems/07-synchronising-with-the-grid/lesson.ipynb) | yes | not yet |
+| [16.8](16-photovoltaic-systems/08-the-grid-connected-inverter/lesson.ipynb) | yes | not yet |
+| [16.9](16-photovoltaic-systems/09-power-quality-and-protection/lesson.ipynb) | yes | not yet |
+| [16.10](16-photovoltaic-systems/10-a-year-of-energy/lesson.ipynb) | yes | not yet |
+| [16.11](16-photovoltaic-systems/11-storage-and-self-consumption/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
