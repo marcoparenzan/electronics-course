@@ -23,6 +23,16 @@ Status on 2026-12-20:
 | [2.5](02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.ipynb) | yes | not yet |
 | [2.6](02-circuits-with-memory/06-integrating-in-time/lesson.ipynb) | yes | not yet |
 | [2.7](02-circuits-with-memory/07-companion-models/lesson.ipynb) | yes | not yet |
+| [3.1](03-complex-numbers-and-alternating-current/01-complex-numbers-as-rotations/lesson.ipynb) | yes | not yet |
+| [3.2](03-complex-numbers-and-alternating-current/02-eulers-formula-and-phasors/lesson.ipynb) | yes | not yet |
+| [3.3](03-complex-numbers-and-alternating-current/03-impedance/lesson.ipynb) | yes | not yet |
+| [3.4](03-complex-numbers-and-alternating-current/04-ac-analysis/lesson.ipynb) | yes | not yet |
+| [3.5](03-complex-numbers-and-alternating-current/05-power-in-ac/lesson.ipynb) | yes | not yet |
+| [3.6](03-complex-numbers-and-alternating-current/06-resonance-and-q/lesson.ipynb) | yes | not yet |
+| [3.7](03-complex-numbers-and-alternating-current/07-decibels-and-logarithmic-scales/lesson.ipynb) | yes | not yet |
+| [3.8](03-complex-numbers-and-alternating-current/08-real-components-over-frequency/lesson.ipynb) | yes | not yet |
+| [3.9](03-complex-numbers-and-alternating-current/09-coupled-inductors-and-transformers/lesson.ipynb) | yes | not yet |
+| [3.10](03-complex-numbers-and-alternating-current/10-fourier/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
