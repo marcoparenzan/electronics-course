@@ -96,6 +96,13 @@ Status on 2026-12-20:
 | [11.3](11-active-filters/03-sallen-key/lesson.ipynb) | yes | not yet |
 | [11.4](11-active-filters/04-multiple-feedback-and-state-variable/lesson.ipynb) | yes | not yet |
 | [11.5](11-active-filters/05-sensitivity/lesson.ipynb) | yes | not yet |
+| [12.1](12-digital-electronics/01-boolean-algebra-and-gates/lesson.ipynb) | yes | not yet |
+| [12.2](12-digital-electronics/02-gates-from-transistors/lesson.ipynb) | yes | not yet |
+| [12.3](12-digital-electronics/03-combinational-circuits/lesson.ipynb) | yes | not yet |
+| [12.4](12-digital-electronics/04-latches-and-flip-flops/lesson.ipynb) | yes | not yet |
+| [12.5](12-digital-electronics/05-counters-and-state-machines/lesson.ipynb) | yes | not yet |
+| [12.6](12-digital-electronics/06-digital-to-analogue/lesson.ipynb) | yes | not yet |
+| [12.7](12-digital-electronics/07-analogue-to-digital/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
