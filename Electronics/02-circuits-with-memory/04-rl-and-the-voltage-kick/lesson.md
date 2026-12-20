@@ -18,13 +18,13 @@
 schematic({
   'vsource 0,4 0,0 @left V'
   'wire 0,4 6,4'
-  'inductor 3,4 3,2.5 @left L'
-  'resistor 3,2.5 3,1 @left R'
+  'current 3,4 3,3.5 @left i'
+  'inductor 3,3.5 3,2.25 @left L'
+  'resistor 3,2.25 3,1 @left R'
   'switch 3,1 3,0'
   'diode 6,1 6,4 D'
   'wire 3,1 6,1'
   'wire 0,0 3,0'
-  'current 3,4.0 3,4.6 @left i'
 }, 'A relay coil with its diode')
 ```
 
