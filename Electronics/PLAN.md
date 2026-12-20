@@ -82,6 +82,15 @@ Status on 2026-12-20:
 | [9.5](09-feedback-and-stability/05-the-nyquist-criterion/lesson.ipynb) | yes | not yet |
 | [9.6](09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.ipynb) | yes | not yet |
 | [9.7](09-feedback-and-stability/07-compensation/lesson.ipynb) | yes | not yet |
+| [10.1](10-operational-amplifiers/01-the-ideal-op-amp/lesson.ipynb) | yes | not yet |
+| [10.2](10-operational-amplifiers/02-sum-difference-instrumentation/lesson.ipynb) | yes | not yet |
+| [10.3](10-operational-amplifiers/03-integrator-and-differentiator/lesson.ipynb) | yes | not yet |
+| [10.4](10-operational-amplifiers/04-inside-the-op-amp/lesson.ipynb) | yes | not yet |
+| [10.5](10-operational-amplifiers/05-build-an-op-amp-from-transistors/lesson.ipynb) | yes | not yet |
+| [10.6](10-operational-amplifiers/06-dc-errors/lesson.ipynb) | yes | not yet |
+| [10.7](10-operational-amplifiers/07-speed-limits/lesson.ipynb) | yes | not yet |
+| [10.8](10-operational-amplifiers/08-comparators-and-the-schmitt-trigger/lesson.ipynb) | yes | not yet |
+| [10.9](10-operational-amplifiers/09-oscillators/lesson.ipynb) | yes | not yet |
 
 ## The idea
 

@@ -4,7 +4,7 @@ Courses written as notebooks on the [ScienceSharp](https://github.com/marcoparen
 
 | Course | Chapters | State |
 |---|---|---|
-| [Electronics, step by step](Electronics/PLAN.md) | 149 planned in 17 parts, 74 written | in progress |
+| [Electronics, step by step](Electronics/PLAN.md) | 149 planned in 17 parts, 83 written | in progress |
 
 Start with [Electronics, part 1](Electronics/01-circuits-constant-in-time/README.md). Each part is a folder, and each chapter has its own folder inside it: `01-.../02-...` is chapter 1.2.
 
