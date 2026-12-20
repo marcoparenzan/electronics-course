@@ -31,3 +31,18 @@ A run is stopped after 300 seconds; `Course__TimeoutSeconds` changes the limit.
 ## Editing the stylesheet
 
 Tailwind CSS 4 scans the Razor components and compiles `wwwroot/app.css` from `tailwind.css`. The generated CSS is included in Git, so running or publishing the .NET app requires no Node.js. From `src/Courses.Web`, install the pinned packages with `npm ci`, then use `npm run build:css` before committing a style change. Use `npm run watch:css` while editing.
+
+## Published site
+
+The course is at <https://electronics-marcoparenzan.azurewebsites.net> (Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is off there: it needs JupyterSharp and the MatSharp kernel on the server.
+
+It was deployed once by hand; there is no pipeline. To publish a new version from `Courses/Electronics`:
+
+```powershell
+dotnet publish src/Courses.Web -c Release -o D:\Dev\BuildArtifacts\tmp\courses-publish-<date>
+Copy-Item Lectures D:\Dev\BuildArtifacts\tmp\courses-publish-<date>\Lectures -Recurse
+# zip the folder, then upload the zip to Kudu (az webapp deploy dropped the connection; zipdeploy with a bearer token worked)
+curl -X POST -H "Authorization: Bearer $(az account get-access-token --subscription 'Azure subscription 1' --query accessToken -o tsv)" -H "Content-Type: application/zip" --data-binary @courses.zip "https://electronics-marcoparenzan.scm.azurewebsites.net/api/zipdeploy?isAsync=true"
+```
+
+The app setting `Course__ContentRoot=Lectures` makes the site read the `Lectures` folder that sits next to the application.
