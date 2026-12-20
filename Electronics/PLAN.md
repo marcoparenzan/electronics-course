@@ -91,6 +91,11 @@ Status on 2026-12-20:
 | [10.7](10-operational-amplifiers/07-speed-limits/lesson.ipynb) | yes | not yet |
 | [10.8](10-operational-amplifiers/08-comparators-and-the-schmitt-trigger/lesson.ipynb) | yes | not yet |
 | [10.9](10-operational-amplifiers/09-oscillators/lesson.ipynb) | yes | not yet |
+| [11.1](11-active-filters/01-filter-specifications/lesson.ipynb) | yes | not yet |
+| [11.2](11-active-filters/02-butterworth-chebyshev-bessel/lesson.ipynb) | yes | not yet |
+| [11.3](11-active-filters/03-sallen-key/lesson.ipynb) | yes | not yet |
+| [11.4](11-active-filters/04-multiple-feedback-and-state-variable/lesson.ipynb) | yes | not yet |
+| [11.5](11-active-filters/05-sensitivity/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
