@@ -16,6 +16,13 @@ Status on 2026-12-20:
 | [1.6](01-circuits-constant-in-time/06-linearity-superposition-controlled-sources/lesson.ipynb) | yes | not yet |
 | [1.7](01-circuits-constant-in-time/07-nodal-analysis/lesson.ipynb) | yes | not yet |
 | [1.8](01-circuits-constant-in-time/08-modified-nodal-analysis/lesson.ipynb) | yes | not yet |
+| [2.1](02-circuits-with-memory/01-the-capacitor/lesson.ipynb) | yes | not yet |
+| [2.2](02-circuits-with-memory/02-the-inductor/lesson.ipynb) | yes | not yet |
+| [2.3](02-circuits-with-memory/03-rc-time-constant/lesson.ipynb) | yes | not yet |
+| [2.4](02-circuits-with-memory/04-rl-and-the-voltage-kick/lesson.ipynb) | yes | not yet |
+| [2.5](02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.ipynb) | yes | not yet |
+| [2.6](02-circuits-with-memory/06-integrating-in-time/lesson.ipynb) | yes | not yet |
+| [2.7](02-circuits-with-memory/07-companion-models/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
