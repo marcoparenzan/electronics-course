@@ -75,6 +75,13 @@ Status on 2026-12-20:
 | [8.6](08-frequency-limits-and-multi-transistor-circuits/06-current-mirrors-and-active-loads/lesson.ipynb) | yes | not yet |
 | [8.7](08-frequency-limits-and-multi-transistor-circuits/07-the-differential-pair/lesson.ipynb) | yes | not yet |
 | [8.8](08-frequency-limits-and-multi-transistor-circuits/08-output-stages/lesson.ipynb) | yes | not yet |
+| [9.1](09-feedback-and-stability/01-negative-feedback/lesson.ipynb) | yes | not yet |
+| [9.2](09-feedback-and-stability/02-the-four-feedback-topologies/lesson.ipynb) | yes | not yet |
+| [9.3](09-feedback-and-stability/03-feedback-bandwidth-and-distortion/lesson.ipynb) | yes | not yet |
+| [9.4](09-feedback-and-stability/04-loop-gain-when-feedback-oscillates/lesson.ipynb) | yes | not yet |
+| [9.5](09-feedback-and-stability/05-the-nyquist-criterion/lesson.ipynb) | yes | not yet |
+| [9.6](09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.ipynb) | yes | not yet |
+| [9.7](09-feedback-and-stability/07-compensation/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
