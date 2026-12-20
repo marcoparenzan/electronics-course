@@ -37,6 +37,8 @@ Compared with $K/(j\omega)$, the phase has an extra $-\omega T/2$: **the hold be
 
 $$KT < 2 \tag{2}$$
 
+On the Nyquist plane (1) is a vertical line at $-KT/2$, so (2) says that the line passes to the right of $-1$.
+
 ## Compute
 
 ```matlab
