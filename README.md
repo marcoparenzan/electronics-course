@@ -1,12 +1,12 @@
 # Courses
 
-Courses written as notebooks on the [ScienceSharp](https://github.com/marcoparenzan/ScienceSharp) suite. One lesson is one notebook, with a Markdown page generated from its run.
+Courses written as notebooks on the [ScienceSharp](https://github.com/marcoparenzan/ScienceSharp) suite. One chapter is one lesson in one notebook, with a Markdown page generated from its run.
 
-| Course | Lessons | State |
+| Course | Chapters | State |
 |---|---|---|
-| [Electronics, step by step](Electronics/PLAN.md) | 149 planned in 17 chapters, 2 written | in progress |
+| [Electronics, step by step](Electronics/PLAN.md) | 149 planned in 17 parts, 2 written | in progress |
 
-Start with [Electronics, chapter 1](Electronics/01-circuits-constant-in-time/README.md). Each chapter is a folder, and each lesson has its own folder inside it.
+Start with [Electronics, part 1](Electronics/01-circuits-constant-in-time/README.md). Each part is a folder, and each chapter has its own folder inside it: `01-.../02-...` is chapter 1.2.
 
 ## Run a lesson
 

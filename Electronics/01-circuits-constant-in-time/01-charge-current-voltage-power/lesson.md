@@ -1,4 +1,4 @@
-# Lesson 1. Charge, current, voltage, power
+# 1.1 Charge, current, voltage, power
 
 **Question.** A 12 V battery marked 45 Ah feeds a lamp marked 12 V, 21 W. How long does the lamp stay lit, and how much energy does the battery give?
 
@@ -293,9 +293,9 @@ The battery now has positive power: it absorbs. A battery is not a source by nat
 
 ## Limits
 
-- **The battery is simplified.** Its voltage is not a straight line in $q$, and it depends on the current too (lesson 5). The 45 Ah hold for a slow discharge at the stated rate; a fast one gives less. Emptying a car battery completely also damages it.
+- **The battery is simplified.** Its voltage is not a straight line in $q$, and it depends on the current too (chapter 1.5). The 45 Ah hold for a slow discharge at the stated rate; a fast one gives less. Emptying a car battery completely also damages it.
 - **The lamp is simplified.** Law (8) holds near the nominal voltage, with a hot filament. At switch-on the filament is cold and takes several times the nominal current.
-- **The wires are ideal.** They have no voltage of their own, so battery and lamp see the same $v$. Lesson 2 gives them a resistance.
+- **The wires are ideal.** They have no voltage of their own, so battery and lamp see the same $v$. Chapter 1.2 gives them a resistance.
 - **Equation (11) assumes a small circuit.** Charge cannot pile up anywhere as long as the signals change slowly compared with the time they take to cross the circuit.
 
 ## Exercises
@@ -330,6 +330,6 @@ printf('3.  %.3f kWh, %.2f euro\n', w_exact/3.6e6, 0.30*w_exact/3.6e6)
 - Energy is the area under voltage against charge.
 - With the current entering at $+$, positive power is absorbed and negative power is delivered. Over a whole circuit the powers add up to zero.
 
-**Next:** [lesson 2](../02-resistance-and-real-resistors/lesson.md) asks what fixes the current when the voltage is given.
+**Next:** [chapter 1.2](../02-resistance-and-real-resistors/lesson.md) asks what fixes the current when the voltage is given.
 
 **Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The values of $e$ and of the Avogadro constant are those of the International System of Units (2019). The discharge line (7), the car and all the numbers of the exercises are made up for this lesson.

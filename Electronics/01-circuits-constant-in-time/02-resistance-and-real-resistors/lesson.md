@@ -1,8 +1,8 @@
-# Lesson 2. Resistance and real resistors
+# 1.2 Resistance and real resistors
 
 **Question.** A sensor needs 2 mA, within 5%, from a 5 V supply. Which resistor do we buy, and how many boards out of a thousand will work?
 
-**You need:** [lesson 1](../01-charge-current-voltage-power/lesson.md) (current, voltage, power, signs). **You get:** Ohm's law, the values that exist in shops, and a way to compute with parts that are never exact.
+**You need:** [chapter 1.1](../01-charge-current-voltage-power/lesson.md) (current, voltage, power, signs). **You get:** Ohm's law, the values that exist in shops, and a way to compute with parts that are never exact.
 
 ## The circuit
 
@@ -15,7 +15,7 @@
 | $\ell,\ A$ | length and section of a wire | m, m² |
 | $a,\ b$ | relative tolerance of the supply and of the resistor | none |
 
-The current enters the resistor at its $+$ mark: the passive sign convention of lesson 1.
+The current enters the resistor at its $+$ mark: the passive sign convention of chapter 1.1.
 
 ```matlab
 schematic({
@@ -33,7 +33,7 @@ schematic({
 
 ### Why current follows voltage
 
-Lesson 1 found the current carried by $N$ free electrons per cubic metre that drift at the speed $u$ in a wire of section $A$:
+Chapter 1.1 found the current carried by $N$ free electrons per cubic metre that drift at the speed $u$ in a wire of section $A$:
 
 $$i = N e A\,u \tag{1}$$
 
@@ -53,7 +53,7 @@ This is **Ohm's law**. A longer wire resists more, a thicker one less.
 
 ### A resistor always absorbs
 
-From lesson 1, $p = v\,i$. Replace $v$, or $i$, with (3):
+From chapter 1.1, $p = v\,i$. Replace $v$, or $i$, with (3):
 
 $$p = R\,i^2 = \frac{v^2}{R} \tag{4}$$
 
@@ -61,7 +61,7 @@ A square is never negative. With the passive convention this means that a resist
 
 ## Compute
 
-### The wires of lesson 1
+### The wires of chapter 1.1
 
 There we called the wires ideal. With (3) we can check: copper, section 1.5 mm², 5 m to the lamp and 5 m back, carrying 1.75 A.
 
@@ -294,11 +294,11 @@ Buy the 2490 Ω, 1% resistor of the E96 series: all the boards work. With the 24
 
 ## Limits
 
-- **Not everything obeys Ohm's law.** It needs a constant $\mu$ in (2). The lamp of lesson 1 does not have it: the filament heats up, and $v/i$ grows with the voltage. Diodes and transistors will be even further away.
+- **Not everything obeys Ohm's law.** It needs a constant $\mu$ in (2). The lamp of chapter 1.1 does not have it: the filament heats up, and $v/i$ grows with the voltage. Diodes and transistors will be even further away.
 
 ```matlab
 v_lamp = [3 6 12];
-i_lamp = 1.75 * (v_lamp/12).^0.55;             % the law of lesson 1
+i_lamp = 1.75 * (v_lamp/12).^0.55;             % the law of chapter 1.1
 printf('lamp at %4.1f V:  v/i = %.2f ohm\n', [v_lamp; v_lamp ./ i_lamp])
 ```
 
@@ -311,7 +311,7 @@ lamp at 12.0 V:  v/i = 6.86 ohm
 - **Temperature moves the value.** A common part changes by up to 100 millionths per degree: over 50 degrees that is 0.5%, half of the tolerance of a 1% part.
 - **Power heats it.** Above its rated power a resistor drifts and then burns. Good practice stays below half of the rating.
 - **Equal likelihood is an assumption.** Real batches cluster around some value, often not the marked one. The worst case (7) does not depend on this assumption; the percentages do.
-- **At high frequency** a resistor is also a small capacitor and a small inductor (lesson 23).
+- **At high frequency** a resistor is also a small capacitor and a small inductor (chapter 3.8).
 
 ## Exercises
 
@@ -347,6 +347,6 @@ printf('3.  %g ohm, from %.3f to %.3f mA\n', R3, 3300*0.99/(R3*1.01), 3300*1.01/
 - Commercial values are spaced by a constant ratio, matched to the tolerance.
 - In products and quotients the relative errors add up. The worst case gives the limits, Monte Carlo gives the frequency.
 
-**Next:** lesson 3 connects more than two components, and needs two laws to keep track of them.
+**Next:** chapter 1.3 connects more than two components, and needs two laws to keep track of them.
 
 **Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapters 2 and 3, for the subject. The E series are those of the standard IEC 60063. The resistivity of copper is the usual handbook value at 20 °C. The sensor, its limits and the tolerances of the supply are made up for this lesson.
