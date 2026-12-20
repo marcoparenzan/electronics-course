@@ -10,6 +10,12 @@ Status on 2026-12-20:
 |---|---|---|
 | [1.1](01-circuits-constant-in-time/01-charge-current-voltage-power/lesson.ipynb) | yes | yes |
 | [1.2](01-circuits-constant-in-time/02-resistance-and-real-resistors/lesson.ipynb) | yes | not yet |
+| [1.3](01-circuits-constant-in-time/03-kirchhoffs-two-laws/lesson.ipynb) | yes | not yet |
+| [1.4](01-circuits-constant-in-time/04-series-parallel-voltage-divider/lesson.ipynb) | yes | not yet |
+| [1.5](01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.ipynb) | yes | not yet |
+| [1.6](01-circuits-constant-in-time/06-linearity-superposition-controlled-sources/lesson.ipynb) | yes | not yet |
+| [1.7](01-circuits-constant-in-time/07-nodal-analysis/lesson.ipynb) | yes | not yet |
+| [1.8](01-circuits-constant-in-time/08-modified-nodal-analysis/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -372,7 +378,7 @@ There is no course library. Everything missing is added to the suite, so the cou
 | Needed from chapter | MathemaSharp | MatSharp | PlotSharp | JupyterSharp |
 |---|---|---|---|---|
 | 1.1 | | `schematic`: **done** (2026-12-20) | Circuit schematics in SVG: **done** (2026-12-20) | MatSharp kernel installed for the command line (done 2026-12-20); MatSharp notebooks working in VS Code, equations checked |
-| 1.8 | Circuits: netlist, DC | Netlist functions | | |
+| 1.8 | Circuits: netlist, DC. The lesson has its own version (2026-12-20); the library follows and must give the same results | Netlist functions | | |
 | 2.6 | ODE solvers | `ode45`, `odeset` | | |
 | 2.7 | Circuits: transient | | | |
 | 3.1 | Complex LU, solve, inverse, determinant, rank | **done** (2026-12-20) | | |
