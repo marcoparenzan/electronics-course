@@ -103,6 +103,19 @@ Status on 2026-12-20:
 | [12.5](12-digital-electronics/05-counters-and-state-machines/lesson.ipynb) | yes | not yet |
 | [12.6](12-digital-electronics/06-digital-to-analogue/lesson.ipynb) | yes | not yet |
 | [12.7](12-digital-electronics/07-analogue-to-digital/lesson.ipynb) | yes | not yet |
+| [13.1](13-automatic-control/01-open-loop-and-closed-loop/lesson.ipynb) | yes | not yet |
+| [13.2](13-automatic-control/02-modelling-a-dc-motor/lesson.ipynb) | yes | not yet |
+| [13.3](13-automatic-control/03-step-response-and-steady-state-error/lesson.ipynb) | yes | not yet |
+| [13.4](13-automatic-control/04-root-locus/lesson.ipynb) | yes | not yet |
+| [13.5](13-automatic-control/05-the-pid-controller/lesson.ipynb) | yes | not yet |
+| [13.6](13-automatic-control/06-tuning-a-pid/lesson.ipynb) | yes | not yet |
+| [13.7](13-automatic-control/07-lead-and-lag-design/lesson.ipynb) | yes | not yet |
+| [13.8](13-automatic-control/08-a-controller-made-of-op-amps/lesson.ipynb) | yes | not yet |
+| [13.9](13-automatic-control/09-state-space/lesson.ipynb) | yes | not yet |
+| [13.10](13-automatic-control/10-sampling/lesson.ipynb) | yes | not yet |
+| [13.11](13-automatic-control/11-discretisation/lesson.ipynb) | yes | not yet |
+| [13.12](13-automatic-control/12-frequency-response-of-discrete-systems/lesson.ipynb) | yes | not yet |
+| [13.13](13-automatic-control/13-digital-control/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
