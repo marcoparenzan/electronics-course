@@ -59,6 +59,14 @@ Status on 2026-12-20:
 | [6.7](06-transistors/07-mosfet-switch-and-cmos-inverter/lesson.ipynb) | yes | not yet |
 | [6.8](06-transistors/08-small-signal-models/lesson.ipynb) | yes | not yet |
 | [6.9](06-transistors/09-transistors-in-the-simulator/lesson.ipynb) | yes | not yet |
+| [7.1](07-one-transistor-amplifiers/01-what-an-amplifier-is/lesson.ipynb) | yes | not yet |
+| [7.2](07-one-transistor-amplifiers/02-common-emitter/lesson.ipynb) | yes | not yet |
+| [7.3](07-one-transistor-amplifiers/03-emitter-degeneration/lesson.ipynb) | yes | not yet |
+| [7.4](07-one-transistor-amplifiers/04-the-emitter-follower/lesson.ipynb) | yes | not yet |
+| [7.5](07-one-transistor-amplifiers/05-common-base-and-cascode/lesson.ipynb) | yes | not yet |
+| [7.6](07-one-transistor-amplifiers/06-the-field-effect-stages/lesson.ipynb) | yes | not yet |
+| [7.7](07-one-transistor-amplifiers/07-distortion/lesson.ipynb) | yes | not yet |
+| [7.8](07-one-transistor-amplifiers/08-noise/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
