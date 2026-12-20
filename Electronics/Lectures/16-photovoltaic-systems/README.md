@@ -1,0 +1,20 @@
+# Part 16. Photovoltaic systems
+
+From the sun on a tilted roof to the current in the grid: cell, module, shading, tracking, battery, synchronisation, grid inverter, protection, a year of energy and storage. All parameters are invented but typical.
+
+| # | Chapter | Pages |
+|---|---|---|
+| 16.1 | The sun as a source | [read](01-the-sun-as-a-source/lesson.md), [notebook](01-the-sun-as-a-source/lesson.ipynb) |
+| 16.2 | The solar cell | [read](02-the-solar-cell/lesson.md), [notebook](02-the-solar-cell/lesson.ipynb) |
+| 16.3 | From cell to module | [read](03-from-cell-to-module/lesson.md), [notebook](03-from-cell-to-module/lesson.ipynb) |
+| 16.4 | Strings, shading, bypass diodes | [read](04-strings-shading-bypass-diodes/lesson.md), [notebook](04-strings-shading-bypass-diodes/lesson.ipynb) |
+| 16.5 | Maximum power point tracking | [read](05-maximum-power-point-tracking/lesson.md), [notebook](05-maximum-power-point-tracking/lesson.ipynb) |
+| 16.6 | Batteries | [read](06-batteries/lesson.md), [notebook](06-batteries/lesson.ipynb) |
+| 16.7 | Synchronising with the grid | [read](07-synchronising-with-the-grid/lesson.md), [notebook](07-synchronising-with-the-grid/lesson.ipynb) |
+| 16.8 | The grid-connected inverter | [read](08-the-grid-connected-inverter/lesson.md), [notebook](08-the-grid-connected-inverter/lesson.ipynb) |
+| 16.9 | Power quality and protection | [read](09-power-quality-and-protection/lesson.md), [notebook](09-power-quality-and-protection/lesson.ipynb) |
+| 16.10 | A year of energy | [read](10-a-year-of-energy/lesson.md), [notebook](10-a-year-of-energy/lesson.ipynb) |
+| 16.11 | Storage and self-consumption | [read](11-storage-and-self-consumption/lesson.md), [notebook](11-storage-and-self-consumption/lesson.ipynb) |
+| 16.1 | Photovoltaics: solar position, cell and module | [read](01-the-sun-as-a-source/lesson.md), [notebook](01-the-sun-as-a-source/lesson.ipynb) |
+
+Back to the [plan of the course](../../PLAN.md).

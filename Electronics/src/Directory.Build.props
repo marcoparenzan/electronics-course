@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup Label="CentralBuildArtifacts">
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+    <ArtifactsPath>D:\Dev\BuildArtifacts\Courses</ArtifactsPath>
+  </PropertyGroup>
+</Project>

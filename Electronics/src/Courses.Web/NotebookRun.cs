@@ -20,7 +20,10 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
         try
         {
             Directory.CreateDirectory(folder);
-            File.Copy(lesson.Notebook, Path.Combine(folder, "lesson.ipynb"));
+            // The notebook and the data it reads; the generated page and figures are made again by the run.
+            foreach (var file in Directory.EnumerateFiles(lesson.Folder))
+                if (!string.Equals(Path.GetFileName(file), "lesson.md", StringComparison.OrdinalIgnoreCase))
+                    File.Copy(file, Path.Combine(folder, Path.GetFileName(file)));
 
             var start = new ProcessStartInfo(config["Course:JupyterSharp"] ?? "jupytersharp")
             {
@@ -50,7 +53,8 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
             }
 
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-            timeout.CancelAfter(TimeSpan.FromMinutes(2));
+            var limit = TimeSpan.FromSeconds(config.GetValue("Course:TimeoutSeconds", 300));
+            timeout.CancelAfter(limit);
             using var process = Process.Start(start)!;
             var stdout = process.StandardOutput.ReadToEndAsync();
             var stderr = process.StandardError.ReadToEndAsync();
@@ -68,7 +72,7 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
                 await process.WaitForExitAsync();
                 await Task.WhenAll(stdout, stderr);
                 return new(null, cancellationToken.IsCancellationRequested
-                    ? "Run stopped." : "The notebook exceeded the two-minute time limit.");
+                    ? "Run stopped." : $"The notebook exceeded the time limit of {limit.TotalSeconds:0} seconds.");
             }
 
             var output = await stdout;
@@ -77,7 +81,9 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
             if (process.ExitCode != 0 || !File.Exists(export))
             {
                 var diagnostic = string.IsNullOrWhiteSpace(errors) ? output : errors;
-                return new(null, $"JupyterSharp exited with code {process.ExitCode}.\n{diagnostic[^Math.Min(diagnostic.Length, 2000)..]}");
+                var hint = diagnostic.Contains("Undefined function or variable")
+                    ? "The MatSharp kernel may be older than this lesson needs: set Course:KernelPaths to a newer one.\n" : "";
+                return new(null, $"JupyterSharp exited with code {process.ExitCode}.\n{hint}{diagnostic[^Math.Min(diagnostic.Length, 2000)..]}");
             }
 
             var html = markdown.Render(await File.ReadAllTextAsync(export, cancellationToken),

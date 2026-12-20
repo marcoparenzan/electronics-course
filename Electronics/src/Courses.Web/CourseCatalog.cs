@@ -15,12 +15,12 @@ public sealed class CourseCatalog
 
     public CourseCatalog(IWebHostEnvironment host, IConfiguration config)
     {
-        var root = Path.GetFullPath(config["Course:ContentRoot"] ?? "../..", host.ContentRootPath);
+        var root = Path.GetFullPath(config["Course:ContentRoot"] ?? "../../Lectures", host.ContentRootPath);
         if (!Directory.Exists(root))
             throw new DirectoryNotFoundException($"Course content folder does not exist: {root}");
 
         Parts = NumberedDirectories(root)
-            .Select(part => new CoursePart(Number(part).ToString("00"), Humanize(part),
+            .Select(part => new CoursePart(Number(part).ToString("00"), PartTitle(part),
                 NumberedDirectories(part)
                     .Where(folder => File.Exists(Path.Combine(folder, "lesson.ipynb")))
                     .Select(folder =>
@@ -45,6 +45,17 @@ public sealed class CourseCatalog
     public IReadOnlyList<CoursePart> Parts { get; }
     public IReadOnlyList<Lesson> All { get; }
     public Lesson? Find(string? id) => id is null ? null : lessons.GetValueOrDefault(id);
+
+    // The heading of the part's README ("# Part 14. Sound, spectrum and equalisation"), else the folder name.
+    private static string PartTitle(string folder)
+    {
+        var readme = Path.Combine(folder, "README.md");
+        var heading = File.Exists(readme) ? File.ReadLines(readme).FirstOrDefault()?.TrimStart('#', ' ') : null;
+        if (string.IsNullOrWhiteSpace(heading))
+            return Humanize(folder);
+        var dot = heading.IndexOf(". ", StringComparison.Ordinal);
+        return heading.StartsWith("Part ", StringComparison.Ordinal) && dot > 0 ? heading[(dot + 2)..] : heading;
+    }
 
     public static string? MediaType(string name) => Path.GetExtension(name).ToLowerInvariant() switch
     {

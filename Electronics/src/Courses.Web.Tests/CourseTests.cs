@@ -1,0 +1,59 @@
+using System.Net;
+using System.Text.RegularExpressions;
+using Courses.Web;
+using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace Courses.Web.Tests;
+
+/// <summary>Opens the whole course through the application: every lesson page, its notebook view, its figures and links.</summary>
+public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<WebApplicationFactory<Program>>
+{
+    private CourseCatalog Catalog => app.Services.GetRequiredService<CourseCatalog>();
+
+    [Fact]
+    public void TheCatalogHasEveryPartAndLesson()
+    {
+        Assert.Equal(17, Catalog.Parts.Count);
+        Assert.Equal(149, Catalog.All.Count);
+        Assert.Equal("Sound, spectrum and equalisation", Catalog.Parts[13].Title);
+        Assert.All(Catalog.All, lesson => Assert.True(File.Exists(lesson.Markdown), $"{lesson.Id} has no lesson.md"));
+    }
+
+    [Fact]
+    public async Task EveryLessonOpensWithItsFiguresAndLinks()
+    {
+        var client = app.CreateClient();
+        var problems = new List<string>();
+        var media = new HashSet<string>();
+        var links = new HashSet<string>();
+
+        foreach (var lesson in Catalog.All)
+            foreach (var url in new[] { lesson.Url, lesson.Url + "?view=notebook" })
+            {
+                var response = await client.GetAsync(url);
+                if (response.StatusCode != HttpStatusCode.OK)
+                {
+                    problems.Add($"{url}: {(int)response.StatusCode}");
+                    continue;
+                }
+                var html = await response.Content.ReadAsStringAsync();
+                if (html.Contains("href=\"\""))
+                    problems.Add($"{url}: a link leads nowhere");
+                foreach (Match match in Regex.Matches(html, "(?:src|href)=\"(/media/[^\"]+)\""))
+                    media.Add(match.Groups[1].Value);
+                foreach (Match match in Regex.Matches(html, "href=\"(/lessons/[^\"#]+)"))
+                    links.Add(WebUtility.HtmlDecode(match.Groups[1].Value));
+            }
+
+        foreach (var url in media.Concat(links.Where(link => !link.Contains('?'))))
+        {
+            using var response = await client.GetAsync(url, HttpCompletionOption.ResponseHeadersRead);
+            if (response.StatusCode != HttpStatusCode.OK)
+                problems.Add($"{url}: {(int)response.StatusCode}");
+        }
+
+        Assert.True(media.Count > 300, $"only {media.Count} figures found");
+        Assert.Empty(problems);
+    }
+}

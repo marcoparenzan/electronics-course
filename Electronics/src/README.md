@@ -1,25 +1,29 @@
 # ScienceSharp Courses · Electronics
 
-From the Science workspace root, run the .NET 11 Blazor app with:
+Installation: the .NET 11 SDK is enough to read the course. **Run all** also needs `jupytersharp` 0.3.1-net11-preview.10 or later and the MatSharp kernel 0.1.0-net11-preview.15 or later (older kernels miss `hann`, `audiowrite`, `readmatrix` and other functions that some lessons use).
+
+From the Science workspace root:
 
 ```powershell
 dotnet run --project Courses/Electronics/src/Courses.Web
+dotnet test Courses/Electronics/src/Courses.slnx
 ```
 
-Open [the local course](http://localhost:5019). The syllabus is discovered from the numbered part and lesson directories. Restart the app after adding or moving lessons.
+Open [the local course](http://localhost:5019). The syllabus is discovered from the numbered part and lesson directories in [Lectures](../Lectures); part titles come from each part's README. Restart the app after adding or moving lessons. The tests open every lesson page and its notebook view, and check figures and links. Build output goes to `D:\Dev\BuildArtifacts\Courses` (see `Directory.Build.props`).
 
-If the course directories move, point the app to their parent folder. An absolute path works from any working directory.
+To read the lessons from another folder, give the folder that holds the numbered parts:
 
 ```powershell
-$env:Course__ContentRoot = 'D:\path\to\course-content'
+$env:Course__ContentRoot = 'D:\path\to\Lectures'
 dotnet run --project Courses/Electronics/src/Courses.Web
 ```
 
 The lesson reader uses the saved `lesson.md` export, with a fallback to the notebook view when the export is absent. Keep `lesson.ipynb`, `lesson.md`, and `lesson_images` together. MathJax loads from jsDelivr to display TeX.
 
-The local launch profile enables **Run all** for the notebooks in the course catalog. The app copies the selected notebook to a temporary directory, runs JupyterSharp, and displays the newly generated output in the browser. The saved course files remain intact. If `jupytersharp` is missing from the server's PATH, set `Course__JupyterSharp` to its executable path. Set `Course__KernelPaths` to the MatSharp plugin directory when using a custom installation. The app otherwise checks the standard Windows MatSharp installation, then uses JupyterSharp's normal kernel discovery.
+The local launch profile enables **Run all** for the notebooks in the course catalog. The app copies the selected notebook, and the data files next to it, to a temporary directory, runs JupyterSharp, and displays the newly generated output in the browser. The saved course files remain intact. If `jupytersharp` is missing from the server's PATH, set `Course__JupyterSharp` to its executable path. Set `Course__KernelPaths` to the MatSharp plugin directory when using a custom installation. The app otherwise checks the standard Windows MatSharp installation, then uses JupyterSharp's normal kernel discovery.
 
 Execution defaults to disabled when the local launch profile is absent. Enable it only on a trusted local server. The temporary directory separates files for each run. JupyterSharp still executes under the server's account.
 
 Lesson 2.3 includes an original theory note and a live RC lab. The lab evaluates the ideal charging equation directly in Blazor. The notebook runs the published exercise through MatSharp.
 
+A run is stopped after 300 seconds; `Course__TimeoutSeconds` changes the limit.
