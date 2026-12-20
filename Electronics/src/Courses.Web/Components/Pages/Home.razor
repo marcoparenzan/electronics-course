@@ -1,0 +1,35 @@
+@page "/"
+@inject CourseCatalog Catalog
+
+<PageTitle>Electronics, step by step · ScienceSharp</PageTitle>
+
+<section class="hero">
+    <div class="hero-copy">
+        <p class="eyebrow">ScienceSharp course</p>
+        <h1>Electronics,<br />step by step.</h1>
+        <p class="lede">Work through circuits from first principles, then test the equations in a MatSharp notebook.</p>
+        <div class="actions">
+            <a class="button primary" href="@Catalog.All[0].Url">Start with lesson @Catalog.All[0].Id <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="#syllabus">Browse the syllabus</a>
+        </div>
+    </div>
+    <figure class="hero-circuit">
+        <img src="/media/2.3/cell-002-1.svg" alt="A voltage source charges a capacitor through a switch and resistor." width="316" height="216" />
+        <figcaption><a href="/lessons/2.3">Explore the RC circuit <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+</section>
+<section class="syllabus" id="syllabus">
+    <div class="section-title"><h2>Syllabus</h2><p>@Catalog.All.Count lessons across @Catalog.Parts.Count parts</p></div>
+    @foreach (var part in Catalog.Parts)
+    {
+        <details class="part" open="@(part == Catalog.Parts[0])">
+            <summary><span class="part-number">@part.Number</span><strong>@part.Title</strong><small>@part.Lessons.Count lessons</small></summary>
+            <ol>
+                @foreach (var lesson in part.Lessons)
+                {
+                    <li><a href="@lesson.Url"><span>@lesson.Id</span>@lesson.Title</a></li>
+                }
+            </ol>
+        </details>
+    }
+</section>

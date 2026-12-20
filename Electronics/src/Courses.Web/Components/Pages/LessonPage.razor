@@ -1,0 +1,118 @@
+@page "/lessons/{Id}"
+@inject CourseCatalog Catalog
+@inject CourseMarkdown Markdown
+@inject NavigationManager Navigation
+
+@if (Current is not { } lesson)
+{
+    <PageTitle>Lesson unavailable</PageTitle>
+    <section class="reader"><h1>Lesson unavailable</h1><a href="/#syllabus">Browse the syllabus</a></section>
+}
+else
+{
+    <PageTitle>@lesson.Id · @lesson.Title</PageTitle>
+    <div class="lesson-layout">
+        <aside class="lesson-sidebar">
+            <a class="back" href="/#syllabus">← Syllabus</a>
+            <nav aria-label="Course lessons">
+                @foreach (var part in Catalog.Parts)
+                {
+                    <details @key="(part.Number, lesson.Id)" open="@part.Lessons.Contains(lesson)">
+                        <summary>@part.Number · @part.Title</summary>
+                        @foreach (var item in part.Lessons)
+                        {
+                            <a href="@item.Url" aria-current="@(item == lesson ? "page" : null)">@item.Id · @item.Title</a>
+                        }
+                    </details>
+                }
+            </nav>
+        </aside>
+        <section class="reader">
+            <p class="eyebrow">Electronics / Lesson @lesson.Id</p>
+            <h1>@lesson.Title</h1>
+            <nav class="tabs" aria-label="Lesson views">
+                <a href="@lesson.Url" aria-current="@(ActiveView == "lesson" ? "page" : null)">Lesson</a>
+                @if (lesson.Id == "2.3")
+                {
+                    <a href="@(lesson.Url + "?view=theory")" aria-current="@(ActiveView == "theory" ? "page" : null)">Theory</a>
+                    <a href="@(lesson.Url + "?view=lab")" aria-current="@(ActiveView == "lab" ? "page" : null)">Lab</a>
+                }
+                <a href="@(lesson.Url + "?view=notebook")" aria-current="@(ActiveView == "notebook" ? "page" : null)">Notebook</a>
+            </nav>
+
+            @switch (ActiveView)
+            {
+                case "theory":
+                    <article class="prose">@((MarkupString)(Theory ?? ""))</article>
+                    break;
+                case "lab":
+                    <RcLab @rendermode="InteractiveServer" />
+                    break;
+                case "notebook":
+                    <NotebookPanel @key="lesson.Id" LessonId="@lesson.Id" @rendermode="InteractiveServer" />
+                    break;
+                default:
+                    <article class="prose">
+                        @if (Chapter is { } html)
+                        {
+                            @((MarkupString)html)
+                        }
+                        else
+                        {
+                            <p>This lesson has a notebook. <a href="@(lesson.Url + "?view=notebook")">Open its cells</a>.</p>
+                        }
+                    </article>
+                    break;
+            }
+
+            <nav class="lesson-pagination" aria-label="Adjacent lessons">
+                @if (Previous is { } previous)
+                {
+                    <a href="@previous.Url"><small>← Previous</small>@previous.Id · @previous.Title</a>
+                }
+                @if (Next is { } next)
+                {
+                    <a href="@next.Url"><small>Next →</small>@next.Id · @next.Title</a>
+                }
+            </nav>
+        </section>
+    </div>
+}
+
+@code {
+    [Parameter] public string? Id { get; set; }
+    [SupplyParameterFromQuery] public string? View { get; set; }
+    private Lesson? Current;
+    private Lesson? Previous;
+    private Lesson? Next;
+    private string? Chapter;
+    private string? Theory;
+    private string ActiveView = "lesson";
+
+    protected override void OnParametersSet()
+    {
+        Current = Catalog.Find(Id);
+        if (Current is not { } lesson)
+        {
+            Navigation.NotFound();
+            return;
+        }
+
+        ActiveView = View switch
+        {
+            "notebook" => "notebook",
+            "theory" or "lab" when lesson.Id == "2.3" => View,
+            _ => "lesson"
+        };
+
+        var index = Catalog.All.TakeWhile(item => item != lesson).Count();
+        Previous = index > 0 ? Catalog.All[index - 1] : null;
+        Next = index + 1 < Catalog.All.Count ? Catalog.All[index + 1] : null;
+        Chapter = ActiveView == "lesson" && File.Exists(lesson.Markdown)
+            ? Markdown.Render(File.ReadAllText(lesson.Markdown), lesson, removeTitle: true)
+            : null;
+        Theory = ActiveView == "theory" ? Markdown.Render(RcTheory.Text, lesson) : null;
+    }
+}
+
+

@@ -1,0 +1,152 @@
+@using System.Text.Json
+@implements IDisposable
+@inject CourseCatalog Catalog
+@inject CourseMarkdown Markdown
+@inject NotebookRun Runner
+
+@if (lesson is not null)
+{
+    <div class="actions notebook-actions">
+        <a class="button secondary" href="/notebooks/@LessonId" download>Download .ipynb</a>
+        @if (Runner.Enabled)
+        {
+            <button type="button" class="button primary" disabled="@(running || !RendererInfo.IsInteractive)" @onclick="Run">Run all</button>
+            @if (running)
+            {
+                <button type="button" class="button secondary" @onclick="Stop">Stop</button>
+            }
+        }
+        else
+        {
+            <p class="muted">Notebook execution is disabled on this server.</p>
+        }
+    </div>
+    <p role="status" class="run-status">@(running ? "Running notebook with JupyterSharp…" : result?.Message)</p>
+    @if (result?.Html is { } html)
+    {
+        <details open class="run-result">
+            <summary>Latest run</summary>
+            <article class="prose">@((MarkupString)html)</article>
+        </details>
+    }
+    <h2>Saved notebook</h2>
+    @foreach (var cell in cells)
+    {
+        <section class="cell">
+            <div class="cell-label">Cell @(cell.Index + 1) · @(cell.IsMarkdown ? "Markdown" : "MatSharp")</div>
+            @if (cell.IsMarkdown)
+            {
+                <div class="prose">@((MarkupString)cell.Source)</div>
+            }
+            else
+            {
+                <pre><code>@cell.Source</code></pre>
+                @foreach (var output in cell.Output)
+                {
+                    <pre class="output"><code>@output</code></pre>
+                }
+                @foreach (var media in cell.Media)
+                {
+                    var url = $"/media/{LessonId}/{Uri.EscapeDataString(media)}";
+                    if (CourseCatalog.MediaType(media) == "audio/wav")
+                    {
+                        <audio controls preload="none" src="@url"></audio>
+                    }
+                    else
+                    {
+                        <img src="@url" loading="lazy" alt="Output from cell @(cell.Index + 1)" />
+                    }
+                }
+            }
+        </section>
+    }
+}
+
+@code {
+    [Parameter, EditorRequired] public string LessonId { get; set; } = "";
+    private Lesson? lesson;
+    private Cell[] cells = [];
+    private bool running;
+    private RunResult? result;
+    private CancellationTokenSource? runCancellation;
+    private bool disposed;
+
+    protected override void OnInitialized()
+    {
+        lesson = Catalog.Find(LessonId);
+        if (lesson is null)
+            return;
+
+        using var document = JsonDocument.Parse(File.ReadAllText(lesson.Notebook));
+        var mediaFolder = Path.Combine(lesson.Folder, "lesson_images");
+        var files = Directory.Exists(mediaFolder)
+            ? Directory.GetFiles(mediaFolder).Select(Path.GetFileName).OfType<string>()
+                .Where(name => CourseCatalog.MediaType(name) is not null).Order().ToArray()
+            : [];
+
+        cells = document.RootElement.GetProperty("cells").EnumerateArray().Select((cell, index) =>
+        {
+            var isMarkdown = Read(cell, "cell_type") == "markdown";
+            var source = Read(cell, "source");
+            var output = cell.TryGetProperty("outputs", out var outputs)
+                ? outputs.EnumerateArray().Select(OutputText).Where(value => value.Length > 0).ToArray()
+                : [];
+            return new Cell(index, isMarkdown,
+                isMarkdown ? Markdown.Render(source, lesson, removeTitle: index == 0) : source, output,
+                files.Where(name => name.StartsWith($"cell-{index:000}-", StringComparison.Ordinal)).ToArray());
+        }).ToArray();
+    }
+
+    private static string OutputText(JsonElement output)
+    {
+        if (output.TryGetProperty("data", out var data))
+        {
+            if (data.TryGetProperty("image/png", out _) || data.TryGetProperty("text/html", out _))
+                return "";
+            return Read(data, "text/plain");
+        }
+        if (Read(output, "output_type") == "error")
+            return Read(output, "ename") + ": " + Read(output, "evalue");
+        return Read(output, "text");
+    }
+
+    private static string Read(JsonElement element, string property)
+    {
+        if (!element.TryGetProperty(property, out var value))
+            return "";
+        return value.ValueKind switch
+        {
+            JsonValueKind.String => value.GetString() ?? "",
+            JsonValueKind.Array => string.Concat(value.EnumerateArray().Select(item => item.GetString())),
+            _ => ""
+        };
+    }
+
+    private async Task Run()
+    {
+        if (running || lesson is null || disposed)
+            return;
+
+        running = true;
+        result = null;
+        using var cancellation = new CancellationTokenSource();
+        runCancellation = cancellation;
+        try { result = await Runner.RunAsync(lesson, cancellation.Token); }
+        finally
+        {
+            runCancellation = null;
+            running = false;
+        }
+    }
+
+    private void Stop() => runCancellation?.Cancel();
+
+    public void Dispose()
+    {
+        disposed = true;
+        Stop();
+    }
+
+    private sealed record Cell(int Index, bool IsMarkdown, string Source, string[] Output, string[] Media);
+}
+

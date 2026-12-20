@@ -1,0 +1,57 @@
+using Markdig;
+using Markdig.Syntax;
+using Markdig.Syntax.Inlines;
+
+namespace Courses.Web;
+
+public sealed class CourseMarkdown(CourseCatalog catalog)
+{
+    private static readonly MarkdownPipeline Pipeline = new MarkdownPipelineBuilder()
+        .UsePipeTables().UseAutoIdentifiers().UseMathematics().DisableHtml().Build();
+
+    public string Render(string markdown, Lesson lesson, bool removeTitle = false, string? runFolder = null)
+    {
+        var document = Markdown.Parse(markdown, Pipeline);
+        if (removeTitle && document.FirstOrDefault() is HeadingBlock { Level: 1 } heading)
+            document.Remove(heading);
+
+        foreach (var link in document.Descendants<LinkInline>())
+        {
+            var url = link.Url;
+            if (string.IsNullOrEmpty(url) || url.StartsWith('#'))
+                continue;
+            if (Uri.TryCreate(url, UriKind.Absolute, out var absolute))
+            {
+                if (absolute.Scheme is not ("http" or "https" or "mailto"))
+                    link.Url = null;
+                continue;
+            }
+            if (url.StartsWith("//") || url.Contains('\\'))
+            {
+                link.Url = null;
+                continue;
+            }
+
+            var parts = url.Split('#', 2);
+            var relative = Uri.UnescapeDataString(parts[0]);
+            var anchor = parts.Length == 2 ? "#" + parts[1] : "";
+            var name = Path.GetFileName(relative);
+            if (relative == "lesson_images/" + name && CourseCatalog.MediaType(name) is { } media)
+            {
+                var generated = runFolder is null ? null : Path.Combine(runFolder, "lesson_images", name);
+                link.Url = generated is not null && File.Exists(generated)
+                    ? $"data:{media};base64,{Convert.ToBase64String(File.ReadAllBytes(generated))}"
+                    : $"/media/{lesson.Id}/{Uri.EscapeDataString(name)}";
+                continue;
+            }
+
+            var destination = Path.GetFullPath(relative, lesson.Folder);
+            var linkedLesson = catalog.All.FirstOrDefault(item =>
+                string.Equals(item.Markdown, destination, StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(item.Notebook, destination, StringComparison.OrdinalIgnoreCase));
+            link.Url = linkedLesson is null ? null : linkedLesson.Url + anchor;
+        }
+
+        return Markdown.ToHtml(document, Pipeline);
+    }
+}

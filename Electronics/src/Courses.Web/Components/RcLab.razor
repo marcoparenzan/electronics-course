@@ -1,0 +1,67 @@
+@using System.Globalization
+
+<section class="lab">
+    <h2>Charge a capacitor</h2>
+    <p>Change the circuit values and observe when the capacitor reaches the timer threshold. The capacitor starts at 0 V.</p>
+    <div class="lab-controls">
+        <label>Resistance <output>@resistance kΩ</output><input type="range" aria-label="Resistance" disabled="@(!RendererInfo.IsInteractive)" min="10" max="200" step="5" @bind="resistance" @bind:event="oninput" @bind:culture="CultureInfo.InvariantCulture" /></label>
+        <label>Capacitance <output>@capacitance µF</output><input type="range" aria-label="Capacitance" disabled="@(!RendererInfo.IsInteractive)" min="10" max="220" step="5" @bind="capacitance" @bind:event="oninput" @bind:culture="CultureInfo.InvariantCulture" /></label>
+        <label>Supply <output>@F(supply) V</output><input type="range" aria-label="Supply" disabled="@(!RendererInfo.IsInteractive)" min="1" max="12" step=".1" @bind="supply" @bind:event="oninput" @bind:culture="CultureInfo.InvariantCulture" /></label>
+        <label>Threshold <output>@F(threshold) V</output><input type="range" aria-label="Threshold" disabled="@(!RendererInfo.IsInteractive)" min=".1" max="12" step=".1" @bind="threshold" @bind:event="oninput" @bind:culture="CultureInfo.InvariantCulture" /></label>
+    </div>
+
+    <svg class="rc-chart" viewBox="0 0 640 290" role="img" aria-label="Capacitor voltage over time, with the timer threshold marked">
+        @for (var index = 0; index <= 5; index++)
+        {
+            var x = 56 + 110 * index;
+            <line x1="@x" y1="22" x2="@x" y2="234" class="chart-grid" />
+            <g><text x="@x" y="255" text-anchor="middle">@(F(End * index / 5))</text></g>
+        }
+        @for (var index = 0; index <= 4; index++)
+        {
+            var y = 234 - 53 * index;
+            <line x1="56" y1="@y" x2="606" y2="@y" class="chart-grid" />
+            <g><text x="46" y="@(y + 4)" text-anchor="end">@(F(Ceiling * index / 4))</text></g>
+        }
+        <path d="M56 22 V234 H606" class="chart-axis" />
+        <polyline points="@Curve" class="charge-curve" />
+        <line x1="56" y1="@F(Y(threshold))" x2="606" y2="@F(Y(threshold))" class="threshold-line" />
+        @if (Crossing is { } crossing)
+        {
+            <circle cx="@F(X(crossing))" cy="@F(Y(threshold))" r="5" class="threshold-point" />
+        }
+        <text x="56" y="15">Voltage (V)</text>
+        <text x="330" y="281" text-anchor="middle">Time (s)</text>
+    </svg>
+
+    <div class="lab-result" aria-live="polite">
+        <div><small>Time constant</small><strong>@F(Tau) s</strong></div>
+        <div><small>Threshold reached</small><strong>@(Crossing is { } time ? F(time) + " s" : "No finite crossing")</strong></div>
+        <button type="button" class="button secondary" disabled="@(!RendererInfo.IsInteractive)" @onclick="Reset">Reset</button>
+    </div>
+    <p class="muted">Ideal RC model. The notebook runs the original exercise with JupyterSharp and MatSharp.</p>
+</section>
+
+@code {
+    private int resistance = 100;
+    private int capacitance = 100;
+    private double supply = 5;
+    private double threshold = 3.3;
+
+    private double Tau => resistance * capacitance / 1000.0;
+    private double? Crossing => threshold < supply ? -Tau * Math.Log(1 - threshold / supply) : null;
+    private double End => Math.Max(5 * Tau, (Crossing ?? 0) * 1.1);
+    private double Ceiling => Math.Max(supply, threshold) * 1.1;
+    private double X(double time) => 56 + 550 * time / End;
+    private double Y(double voltage) => 234 - 212 * voltage / Ceiling;
+    private string Curve => string.Join(' ', Enumerable.Range(0, 101).Select(index =>
+    {
+        var time = End * index / 100;
+        return $"{F(X(time))},{F(Y(supply * (1 - Math.Exp(-time / Tau))))}";
+    }));
+
+    private static string F(double value) => value.ToString("0.##", CultureInfo.InvariantCulture);
+
+    private void Reset() => (resistance, capacitance, supply, threshold) = (100, 100, 5, 3.3);
+}
+
