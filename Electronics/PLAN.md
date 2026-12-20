@@ -33,6 +33,16 @@ Status on 2026-12-20:
 | [3.8](03-complex-numbers-and-alternating-current/08-real-components-over-frequency/lesson.ipynb) | yes | not yet |
 | [3.9](03-complex-numbers-and-alternating-current/09-coupled-inductors-and-transformers/lesson.ipynb) | yes | not yet |
 | [3.10](03-complex-numbers-and-alternating-current/10-fourier/lesson.ipynb) | yes | not yet |
+| [4.1](04-poles-zeros-and-frequency-response/01-complex-frequency-s/lesson.ipynb) | yes | not yet |
+| [4.2](04-poles-zeros-and-frequency-response/02-the-laplace-transform/lesson.ipynb) | yes | not yet |
+| [4.3](04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.ipynb) | yes | not yet |
+| [4.4](04-poles-zeros-and-frequency-response/04-poles-and-zeros/lesson.ipynb) | yes | not yet |
+| [4.5](04-poles-zeros-and-frequency-response/05-from-poles-to-time-response/lesson.ipynb) | yes | not yet |
+| [4.6](04-poles-zeros-and-frequency-response/06-bode-plots-one-pole-one-zero/lesson.ipynb) | yes | not yet |
+| [4.7](04-poles-zeros-and-frequency-response/07-bode-plots-putting-the-pieces-together/lesson.ipynb) | yes | not yet |
+| [4.8](04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.ipynb) | yes | not yet |
+| [4.9](04-poles-zeros-and-frequency-response/09-phase-delay-and-right-half-plane-zeros/lesson.ipynb) | yes | not yet |
+| [4.10](04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -391,6 +401,8 @@ There is no course library. Everything missing is added to the suite, so the cou
 - **PlotSharp** holds the drawing.
 - **MatSharp** exposes both under the usual MATLAB names. This is what lessons call.
 - **JupyterSharp** runs and publishes the notebooks.
+
+Part 4 (2026-12-20) was written with `roots`, `polyval`, `conv`, `eig` and the equations spelled out in each lesson. The rows for 4.3 to 4.6 (`tf`, `zpk`, `pzmap`, `residue`, `step`, `bode` and so on) are **not done**; no written lesson depends on them. `eig(A,B)` was not needed in 4.10.
 
 | Needed from chapter | MathemaSharp | MatSharp | PlotSharp | JupyterSharp |
 |---|---|---|---|---|
