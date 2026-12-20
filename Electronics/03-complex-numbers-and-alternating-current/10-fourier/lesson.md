@@ -176,4 +176,4 @@ printf('3.  %.3f\n', abs(1/(1 + 1j*5*2*pi*1000*1e3*80e-9)))
 
 **End of part 3.** Part 4 asks the same circuit about every complex frequency, and finds its poles and zeros.
 
-**Sources.** Standard Fourier analysis; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2.
+**Further reading** (not consulted while writing this lesson). Standard Fourier analysis; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2.

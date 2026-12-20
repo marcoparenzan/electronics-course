@@ -242,4 +242,4 @@ printf('    100 kohm:  %.3f V at 25 C,  %.3f V at 50 C\n', 5*loaded./(10e3 + loa
 
 **Next:** [chapter 1.5](../05-thevenin-norton-maximum-power/lesson.md) shows that this was no coincidence: every linear circuit looks like that.
 
-**Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The radio and the temperature sensor are made up for this lesson.
+**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The radio and the temperature sensor are made up for this lesson.

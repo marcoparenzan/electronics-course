@@ -179,4 +179,4 @@ printf('3.  v = 10 - 8 exp(-t/1ms), after 1 ms %.2f V\n', 10 - 8*exp(-1))
 
 **Next:** [chapter 2.4](../04-rl-and-the-voltage-kick/lesson.md) does the same with a coil, and protects the switch.
 
-**Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The timer is made up for this lesson.
+**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The timer is made up for this lesson.

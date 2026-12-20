@@ -255,4 +255,4 @@ printf('3.  %.3f V; the battery gives %.2f A, that is, it charges\n', v, (12.6 -
 
 **Next:** [chapter 1.8](../08-modified-nodal-analysis/lesson.md) adds voltage sources and controlled sources, and the procedure becomes our first simulator.
 
-**Sources.** The cube and the infinite net are classic puzzles of physics teaching. Nodal analysis by stamps is the method of the SPICE family of simulators; the derivation and the code are written for this lesson.
+**Further reading** (not consulted while writing this lesson). The cube and the infinite net are classic puzzles of physics teaching. Nodal analysis by stamps is the method of the SPICE family of simulators; the derivation and the code are written for this lesson.

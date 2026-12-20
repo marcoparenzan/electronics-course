@@ -171,4 +171,4 @@ printf('3.  %.1f mJ\n', 1000*0.1*0.1^2/2)
 
 **Next:** [chapter 2.5](../05-rlc-oscillation-and-damping/lesson.md) puts both memories in one circuit, and the response starts to swing.
 
-**Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The relay values are typical, chosen for this lesson.
+**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The relay values are typical, chosen for this lesson.

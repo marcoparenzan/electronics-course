@@ -168,4 +168,4 @@ printf('3.  %.0f uF\n', 1e6*(Q2 - Qn)/(2*pi*50*230^2))
 
 **Next:** [chapter 3.6](../06-resonance-and-q/lesson.md) lets the coil and capacitor cancel each other exactly.
 
-**Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The motor values are made up for this lesson.
+**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The motor values are made up for this lesson.

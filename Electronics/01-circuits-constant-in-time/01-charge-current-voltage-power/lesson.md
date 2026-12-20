@@ -332,4 +332,4 @@ printf('3.  %.3f kWh, %.2f euro\n', w_exact/3.6e6, 0.30*w_exact/3.6e6)
 
 **Next:** [chapter 1.2](../02-resistance-and-real-resistors/lesson.md) asks what fixes the current when the voltage is given.
 
-**Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The values of $e$ and of the Avogadro constant are those of the International System of Units (2019). The discharge line (7), the car and all the numbers of the exercises are made up for this lesson.
+**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The values of $e$ and of the Avogadro constant are those of the International System of Units (2019). The discharge line (7), the car and all the numbers of the exercises are made up for this lesson.

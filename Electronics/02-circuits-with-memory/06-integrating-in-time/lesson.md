@@ -240,4 +240,4 @@ printf('3.  factor %g: the voltage reaches zero in one step, the true one is %.0
 
 **Next:** [chapter 2.7](../07-companion-models/lesson.md) turns a capacitor into a resistor and a source, and the simulator of part 1 learns time.
 
-**Sources.** The three methods are standard numerical analysis; their use in circuit simulation follows the SPICE family of programs. The code is written for this lesson.
+**Further reading** (not consulted while writing this lesson). The three methods are standard numerical analysis; their use in circuit simulation follows the SPICE family of programs. The code is written for this lesson.

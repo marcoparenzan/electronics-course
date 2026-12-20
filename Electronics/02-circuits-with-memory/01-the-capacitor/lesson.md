@@ -213,4 +213,4 @@ printf('3.  %.1f mA\n', 1000*1e-6*5*2*pi*1000)
 
 **Next:** [chapter 2.2](../02-the-inductor/lesson.md) does the same with the roles of voltage and current exchanged.
 
-**Sources.** P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The camera is a typical example, not a specific model.
+**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The camera is a typical example, not a specific model.

@@ -407,4 +407,4 @@ Exercise 2 is a surprise: feedback did not only fix the gain, it also made the o
 
 **End of part 1.** We can solve any circuit that does not change in time. Part 2 gives circuits a memory.
 
-**Sources.** Modified nodal analysis was published by C.-W. Ho, A. Ruehli and P. Brennan, *The modified nodal approach to network analysis*, IEEE Transactions on Circuits and Systems, 1975. The letters of the parts follow SPICE. The code is written for this lesson.
+**Further reading** (not consulted while writing this lesson). Modified nodal analysis was published by C.-W. Ho, A. Ruehli and P. Brennan, *The modified nodal approach to network analysis*, IEEE Transactions on Circuits and Systems, 1975. The letters of the parts follow SPICE. The code is written for this lesson.

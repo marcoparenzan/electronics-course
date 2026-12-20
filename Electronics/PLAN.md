@@ -373,7 +373,7 @@ Map of *Practical Electronics for Inventors*:
 
 **Still without a source.** A text search of that book finds no root locus, phase margin or Laplace transform, names Nyquist only as a simulator feature, and has no maximum power point tracking. Parts 4, 9, 13, 15 and 16 need a text on signals and control and one on power electronics.
 
-**Rule for published lessons.** Derivations, text, figures and exercises are our own. Books are cited, not copied, and their files stay out of the repository.
+**Rule for published lessons.** Derivations, text, figures and exercises are our own. Books are cited, not copied, and their files stay out of the repository. Examples and values are invented for the lesson, and the lesson says so. A work named at the end of a lesson is "further reading (not consulted while writing this lesson)" unless the sections concerned were really read; only then is it called a source (decided 2026-12-20).
 
 ## Technical basis
 
