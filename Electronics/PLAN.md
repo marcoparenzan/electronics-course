@@ -130,6 +130,7 @@ Status on 2026-12-20:
 | [15.3](15-power-electronics/03-the-buck-converter/lesson.ipynb) | yes | not yet |
 | [15.4](15-power-electronics/04-boost-and-buck-boost/lesson.ipynb) | yes | not yet |
 | [15.5](15-power-electronics/05-discontinuous-conduction/lesson.ipynb) | yes | not yet |
+| [15.6](15-power-electronics/06-ripple-and-component-sizing/lesson.ipynb) | yes | not yet |
 | [15.7](15-power-electronics/07-simulating-switched-circuits/lesson.ipynb) | yes | not yet |
 | [15.8](15-power-electronics/08-the-averaged-model/lesson.ipynb) | yes | not yet |
 | [15.9](15-power-electronics/09-controlling-a-converter/lesson.ipynb) | yes | not yet |
@@ -140,7 +141,6 @@ Status on 2026-12-20:
 | [15.14](15-power-electronics/14-three-phase-systems/lesson.ipynb) | yes | not yet |
 | [15.15](15-power-electronics/15-clarke-park-and-space-vectors/lesson.ipynb) | yes | not yet |
 | [15.16](15-power-electronics/16-heat/lesson.ipynb) | yes | not yet |
-| [15.6](15-power-electronics/06-ripple-and-component-sizing/lesson.ipynb) | yes | not yet |
 | [16.1](16-photovoltaic-systems/01-the-sun-as-a-source/lesson.ipynb) | yes | not yet |
 | [16.2](16-photovoltaic-systems/02-the-solar-cell/lesson.ipynb) | yes | not yet |
 | [16.3](16-photovoltaic-systems/03-from-cell-to-module/lesson.ipynb) | yes | not yet |
@@ -152,6 +152,11 @@ Status on 2026-12-20:
 | [16.9](16-photovoltaic-systems/09-power-quality-and-protection/lesson.ipynb) | yes | not yet |
 | [16.10](16-photovoltaic-systems/10-a-year-of-energy/lesson.ipynb) | yes | not yet |
 | [16.11](16-photovoltaic-systems/11-storage-and-self-consumption/lesson.ipynb) | yes | not yet |
+| [17.1](17-putting-it-together/01-audio-amplifier-part-1/lesson.ipynb) | yes | not yet |
+| [17.2](17-putting-it-together/02-audio-amplifier-part-2/lesson.ipynb) | yes | not yet |
+| [17.3](17-putting-it-together/03-a-linear-regulator-is-a-control-loop/lesson.ipynb) | yes | not yet |
+| [17.4](17-putting-it-together/04-photovoltaic-plant-part-1/lesson.ipynb) | yes | not yet |
+| [17.5](17-putting-it-together/05-photovoltaic-plant-part-2/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -554,6 +559,8 @@ Circuits with diodes, BJTs, MOSFETs and JFETs (rows 5.3 and 6.9) are **done** in
 | 1.1 | | | | Executed notebook to Markdown with figures: done on 2026-12-20 |
 
 Added while writing parts 12 and 14 (2026-12-20): logic gate symbols (PlotSharp 0.1.1-net11-preview.6); `audiowrite`, `audioread`, `sound`, `soundsc`, `hann`, `hamming`, `blackman` (MatSharp kernel 0.1.0-net11-preview.12 or later); WAV files in the Markdown export (JupyterSharp tool 0.3.1-net11-preview.10). Parts 11 to 14 compute filter prototypes, root locus, state space, discretisation, spectrograms, FIR design and biquads in the lessons themselves: the matching library functions in the table above are **not done**.
+
+Added while writing parts 15 to 17 (2026-12-20): `readmatrix` (MatSharp kernel 0.1.0-net11-preview.15 or later, needed by 17.5); line plots of long series draw in linear time (NDSharp.Plot 2.6.3-net11-preview.7; before, 131,072 points took about 80 s). All 149 lessons are written and run; "not yet" in the status table means a lesson has not been reviewed by a person. 17.5 uses a copy of the synthetic data of MathemaSharp scenario D (`plant-hourly.csv`).
 
 Each simulator step is first written in full, in MatSharp, inside its own lesson. The suite version follows and is checked against the lesson. Later lessons call the suite version.
 
