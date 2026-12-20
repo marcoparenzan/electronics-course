@@ -50,6 +50,15 @@ Status on 2026-12-20:
 | [5.5](05-diodes/05-zener-clippers-clamps-leds/lesson.ipynb) | yes | not yet |
 | [5.6](05-diodes/06-small-signals/lesson.ipynb) | yes | not yet |
 | [5.7](05-diodes/07-workshop-a-linear-power-supply/lesson.ipynb) | yes | not yet |
+| [6.1](06-transistors/01-the-bipolar-transistor/lesson.ipynb) | yes | not yet |
+| [6.2](06-transistors/02-characteristic-curves/lesson.ipynb) | yes | not yet |
+| [6.3](06-transistors/03-the-transistor-as-a-switch/lesson.ipynb) | yes | not yet |
+| [6.4](06-transistors/04-biasing/lesson.ipynb) | yes | not yet |
+| [6.5](06-transistors/05-the-jfet/lesson.ipynb) | yes | not yet |
+| [6.6](06-transistors/06-the-mosfet/lesson.ipynb) | yes | not yet |
+| [6.7](06-transistors/07-mosfet-switch-and-cmos-inverter/lesson.ipynb) | yes | not yet |
+| [6.8](06-transistors/08-small-signal-models/lesson.ipynb) | yes | not yet |
+| [6.9](06-transistors/09-transistors-in-the-simulator/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
