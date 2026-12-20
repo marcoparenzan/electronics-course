@@ -13,7 +13,7 @@ else
     <PageTitle>@lesson.Id · @lesson.Title</PageTitle>
     <div class="lesson-layout">
         <aside class="lesson-sidebar">
-            <a class="back" href="/#syllabus">← Syllabus</a>
+            <a class="back" href="/#syllabus"><CourseIcon Name="left" /> Syllabus</a>
             <nav aria-label="Course lessons">
                 @foreach (var part in Catalog.Parts)
                 {
@@ -31,13 +31,13 @@ else
             <p class="eyebrow">Electronics / Lesson @lesson.Id</p>
             <h1>@lesson.Title</h1>
             <nav class="tabs" aria-label="Lesson views">
-                <a href="@lesson.Url" aria-current="@(ActiveView == "lesson" ? "page" : null)">Lesson</a>
+                <a href="@lesson.Url" aria-current="@(ActiveView == "lesson" ? "page" : null)"><CourseIcon Name="book" /> Lesson</a>
                 @if (lesson.Id == "2.3")
                 {
                     <a href="@(lesson.Url + "?view=theory")" aria-current="@(ActiveView == "theory" ? "page" : null)">Theory</a>
-                    <a href="@(lesson.Url + "?view=lab")" aria-current="@(ActiveView == "lab" ? "page" : null)">Lab</a>
+                    <a href="@(lesson.Url + "?view=lab")" aria-current="@(ActiveView == "lab" ? "page" : null)"><CourseIcon Name="lab" /> Lab</a>
                 }
-                <a href="@(lesson.Url + "?view=notebook")" aria-current="@(ActiveView == "notebook" ? "page" : null)">Notebook</a>
+                <a href="@(lesson.Url + "?view=notebook")" aria-current="@(ActiveView == "notebook" ? "page" : null)"><CourseIcon Name="notebook" /> Notebook</a>
             </nav>
 
             @switch (ActiveView)

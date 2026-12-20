@@ -1,11 +1,16 @@
 @inherits LayoutComponentBase
 
-<header class="site-header">
-    <a class="brand" href="/"><span aria-hidden="true">∿</span> ScienceSharp <small>Courses</small></a>
-    <nav aria-label="Main navigation">
-        <a href="/#syllabus">Syllabus</a>
-        <a href="/lessons/2.3?view=lab">RC lab</a>
-    </nav>
+<header class="border-b border-slate-200 bg-white">
+    <div class="mx-auto flex min-h-16 max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-8">
+        <a class="brand" href="/">
+            <span class="brand-icon"><CourseIcon Name="wave" /></span>
+            <span>ScienceSharp <small class="hidden font-medium text-slate-500 sm:inline">Courses</small></span>
+        </a>
+        <nav class="flex items-center gap-1 sm:gap-4" aria-label="Main navigation">
+            <a class="header-link" href="/#syllabus"><CourseIcon Name="syllabus" /> Syllabus</a>
+            <a class="header-link" href="/lessons/2.3?view=lab"><CourseIcon Name="lab" /> RC lab</a>
+        </nav>
+    </div>
 </header>
 
 <main id="main">@Body</main>

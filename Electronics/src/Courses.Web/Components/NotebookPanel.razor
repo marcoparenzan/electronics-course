@@ -7,19 +7,19 @@
 @if (lesson is not null)
 {
     <div class="actions notebook-actions">
-        <a class="button secondary" href="/notebooks/@LessonId" download>Download .ipynb</a>
         @if (Runner.Enabled)
         {
-            <button type="button" class="button primary" disabled="@(running || !RendererInfo.IsInteractive)" @onclick="Run">Run all</button>
+            <button type="button" class="button primary" disabled="@(running || !RendererInfo.IsInteractive)" @onclick="Run"><CourseIcon Name="play" /> Run all</button>
             @if (running)
             {
-                <button type="button" class="button secondary" @onclick="Stop">Stop</button>
+                <button type="button" class="button secondary" @onclick="Stop"><CourseIcon Name="stop" /> Stop</button>
             }
         }
         else
         {
             <p class="muted">Notebook execution is disabled on this server.</p>
         }
+        <a class="button secondary" href="/notebooks/@LessonId" download><CourseIcon Name="download" /> Download .ipynb</a>
     </div>
     <p role="status" class="run-status">@(running ? "Running notebook with JupyterSharp…" : result?.Message)</p>
     @if (result?.Html is { } html)
@@ -40,7 +40,7 @@
             }
             else
             {
-                <pre><code>@cell.Source</code></pre>
+                <pre><code class="language-@cell.Language">@cell.Source</code></pre>
                 @foreach (var output in cell.Output)
                 {
                     <pre class="output"><code>@output</code></pre>
@@ -93,9 +93,15 @@
                 : [];
             return new Cell(index, isMarkdown,
                 isMarkdown ? Markdown.Render(source, lesson, removeTitle: index == 0) : source, output,
-                files.Where(name => name.StartsWith($"cell-{index:000}-", StringComparison.Ordinal)).ToArray());
+                files.Where(name => name.StartsWith($"cell-{index:000}-", StringComparison.Ordinal)).ToArray(),
+                CellLanguage(cell));
         }).ToArray();
     }
+
+    // The editor language of a cell (vscode.languageId): matsharp, csharp, pysharp.
+    private static string CellLanguage(JsonElement cell) =>
+        cell.TryGetProperty("metadata", out var metadata) && metadata.TryGetProperty("vscode", out var vscode) &&
+        vscode.TryGetProperty("languageId", out var id) && id.GetString() is { Length: > 0 } language ? language : "matsharp";
 
     private static string OutputText(JsonElement output)
     {
@@ -147,6 +153,6 @@
         Stop();
     }
 
-    private sealed record Cell(int Index, bool IsMarkdown, string Source, string[] Output, string[] Media);
+    private sealed record Cell(int Index, bool IsMarkdown, string Source, string[] Output, string[] Media, string Language);
 }
 

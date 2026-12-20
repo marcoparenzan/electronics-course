@@ -1,0 +1,12 @@
+{
+  "name": "sciencesharp-electronics-web",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./tailwind.css -o ./wwwroot/app.css --minify",
+    "watch:css": "tailwindcss -i ./tailwind.css -o ./wwwroot/app.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}

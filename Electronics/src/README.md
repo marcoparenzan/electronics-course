@@ -27,3 +27,7 @@ Execution defaults to disabled when the local launch profile is absent. Enable i
 Lesson 2.3 includes an original theory note and a live RC lab. The lab evaluates the ideal charging equation directly in Blazor. The notebook runs the published exercise through MatSharp.
 
 A run is stopped after 300 seconds; `Course__TimeoutSeconds` changes the limit.
+
+## Editing the stylesheet
+
+Tailwind CSS 4 scans the Razor components and compiles `wwwroot/app.css` from `tailwind.css`. The generated CSS is included in Git, so running or publishing the .NET app requires no Node.js. From `src/Courses.Web`, install the pinned packages with `npm ci`, then use `npm run build:css` before committing a style change. Use `npm run watch:css` while editing.

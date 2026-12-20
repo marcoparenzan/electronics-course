@@ -3,33 +3,49 @@
 
 <PageTitle>Electronics, step by step · ScienceSharp</PageTitle>
 
-<section class="hero">
-    <div class="hero-copy">
-        <p class="eyebrow">ScienceSharp course</p>
-        <h1>Electronics,<br />step by step.</h1>
-        <p class="lede">Work through circuits from first principles, then test the equations in a MatSharp notebook.</p>
+<section class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-8 sm:py-18 lg:grid-cols-[1.2fr_1fr] lg:gap-18">
+    <div>
+        <p class="eyebrow mb-4">ScienceSharp course</p>
+        <h1 class="max-w-3xl text-[clamp(2.8rem,8vw,5.75rem)] font-semibold leading-[0.98] tracking-[-0.06em]">
+            Electronics,<br /><span class="text-blue-700">step by step.</span>
+        </h1>
+        <p class="my-6 max-w-lg text-lg leading-relaxed text-slate-600">Work through circuits from first principles, then test the equations in a MatSharp notebook.</p>
         <div class="actions">
-            <a class="button primary" href="@Catalog.All[0].Url">Start with lesson @Catalog.All[0].Id <span aria-hidden="true">→</span></a>
+            <a class="button primary" href="@Catalog.All[0].Url">Start with lesson @Catalog.All[0].Id <CourseIcon Name="right" /></a>
             <a class="button secondary" href="#syllabus">Browse the syllabus</a>
         </div>
     </div>
-    <figure class="hero-circuit">
-        <img src="/media/2.3/cell-002-1.svg" alt="A voltage source charges a capacitor through a switch and resistor." width="316" height="216" />
-        <figcaption><a href="/lessons/2.3">Explore the RC circuit <span aria-hidden="true">↗</span></a></figcaption>
+    <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+        <div class="schematic-grid grid min-h-64 place-items-center px-6 py-5">
+            <img class="block h-auto w-full max-w-sm" src="/media/2.3/cell-002-1.svg" alt="A voltage source charges a capacitor through a switch and resistor." width="316" height="216" />
+        </div>
+        <figcaption class="border-t border-slate-200 px-5 py-3.5 text-sm">
+            <a class="inline-flex items-center gap-2 font-semibold text-blue-700" href="/lessons/2.3">Explore the RC circuit <CourseIcon Name="right" /></a>
+        </figcaption>
     </figure>
 </section>
-<section class="syllabus" id="syllabus">
-    <div class="section-title"><h2>Syllabus</h2><p>@Catalog.All.Count lessons across @Catalog.Parts.Count parts</p></div>
-    @foreach (var part in Catalog.Parts)
-    {
-        <details class="part" open="@(part == Catalog.Parts[0])">
-            <summary><span class="part-number">@part.Number</span><strong>@part.Title</strong><small>@part.Lessons.Count lessons</small></summary>
-            <ol>
-                @foreach (var lesson in part.Lessons)
-                {
-                    <li><a href="@lesson.Url"><span>@lesson.Id</span>@lesson.Title</a></li>
-                }
-            </ol>
-        </details>
-    }
+<section class="mx-auto max-w-7xl scroll-mt-6 px-4 pb-16 sm:px-8" id="syllabus">
+    <div class="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="text-3xl font-semibold tracking-tight">Syllabus</h2>
+        <p class="text-sm text-slate-600">@Catalog.All.Count lessons across @Catalog.Parts.Count parts</p>
+    </div>
+    <div class="divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200">
+        @foreach (var part in Catalog.Parts)
+        {
+            <details class="part" open="@(part == Catalog.Parts[0])">
+                <summary>
+                    <span class="part-number">@part.Number</span>
+                    <strong>@part.Title</strong>
+                    <small>@part.Lessons.Count lessons</small>
+                    <CourseIcon Name="chevron" />
+                </summary>
+                <ol>
+                    @foreach (var lesson in part.Lessons)
+                    {
+                        <li><a href="@lesson.Url"><span>@lesson.Id</span>@lesson.Title</a></li>
+                    }
+                </ol>
+            </details>
+        }
+    </div>
 </section>

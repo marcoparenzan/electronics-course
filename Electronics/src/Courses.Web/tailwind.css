@@ -1,0 +1,105 @@
+@import "tailwindcss" source(none);
+@source "./Components";
+
+@layer base {
+    html { @apply scroll-smooth; }
+    body { @apply bg-white text-slate-950 antialiased; }
+    a, button, summary, input { @apply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600; }
+    button:not(:disabled), summary { @apply cursor-pointer; }
+    button:disabled { @apply cursor-not-allowed opacity-55; }
+    h1[tabindex="-1"]:focus { outline: none; }
+    h2 { @apply text-xl font-semibold tracking-tight; }
+    h3 { @apply text-lg font-semibold; }
+}
+
+@layer components {
+    .course-icon { @apply size-[1.125rem] shrink-0; }
+    .brand { @apply inline-flex items-center gap-2 text-sm font-bold tracking-tight sm:text-base; }
+    .brand-icon { @apply grid size-8 place-items-center rounded-lg border border-blue-100 bg-blue-50 text-blue-700; }
+    .header-link { @apply inline-flex items-center gap-1.5 rounded-lg px-2 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-blue-700; }
+    .eyebrow { @apply font-mono text-xs font-semibold tracking-[0.13em] text-blue-700 uppercase; }
+    .schematic-grid {
+        background-image: radial-gradient(var(--color-slate-200) 0.8px, transparent 0.8px);
+        background-size: 15px 15px;
+    }
+    .actions { @apply flex flex-wrap items-center gap-2; }
+    .button { @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3.5 py-2 text-sm font-semibold transition-colors; }
+    .primary { @apply border-blue-700 bg-blue-700 text-white hover:border-blue-800 hover:bg-blue-800; }
+    .secondary { @apply border-slate-300 bg-white text-slate-800 hover:border-slate-400 hover:bg-slate-50; }
+    .part > summary { @apply grid grid-cols-[auto_1fr_auto] items-center gap-2.5 px-3 py-3.5 hover:bg-slate-50 sm:grid-cols-[auto_1fr_auto_auto] sm:gap-4 sm:px-5; }
+    .part[open] > summary { @apply bg-slate-50; }
+    .part summary strong { @apply text-sm font-semibold sm:text-base; }
+    .part summary small { @apply hidden text-sm whitespace-nowrap text-slate-600 sm:block; }
+    .part summary svg { @apply size-4 text-slate-500; }
+    .part[open] summary svg { @apply rotate-180; }
+    .part-number { @apply rounded-md border border-blue-100 bg-blue-50 px-1.5 py-0.5 font-mono text-xs text-blue-800; }
+    .part ol { @apply space-y-0.5 px-3 py-2 sm:px-5; }
+    .part li a { @apply flex items-baseline gap-2.5 rounded-md px-2 py-1.5 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-800; }
+    .part li span { @apply min-w-9 shrink-0 font-mono text-xs tabular-nums text-blue-700; }
+
+    .lesson-layout { @apply mx-auto grid max-w-7xl grid-cols-1 gap-0 px-4 sm:px-8 lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[16rem_minmax(0,1fr)] xl:gap-16; }
+    .lesson-sidebar { @apply py-4 lg:border-r lg:border-slate-200 lg:py-8 lg:pr-4; }
+    .lesson-sidebar nav { @apply hidden lg:block; }
+    .back { @apply mb-0 inline-flex items-center gap-1.5 rounded-md text-sm font-semibold text-blue-700 hover:underline lg:mb-5; }
+    .lesson-sidebar details { @apply border-b border-slate-200 py-2; }
+    .lesson-sidebar summary { @apply px-2 py-1 text-sm font-medium text-slate-700 hover:text-blue-700; }
+    .lesson-sidebar nav a { @apply block rounded-md px-2 py-1.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-slate-950; }
+    .lesson-sidebar nav a[aria-current] { @apply bg-blue-50 font-semibold text-blue-800; }
+    .reader { @apply min-w-0 max-w-4xl pb-12 lg:pt-8; }
+    .reader > h1 { @apply mt-2 mb-5 text-4xl leading-tight font-semibold tracking-tight sm:text-5xl; }
+    .tabs { @apply mb-7 flex flex-wrap gap-2 border-b border-slate-200 sm:gap-4; }
+    .tabs a { @apply inline-flex items-center gap-1.5 border-b-2 border-transparent px-1.5 py-2.5 text-sm font-medium whitespace-nowrap text-slate-600 hover:text-blue-700; }
+    .tabs a[aria-current] { @apply border-blue-700 font-semibold text-blue-800; }
+    .tabs .course-icon { @apply size-4; }
+    .lesson-pagination { @apply mt-10 flex flex-wrap justify-between gap-4 border-t border-slate-200 pt-4 text-sm font-medium text-blue-800; }
+    .lesson-pagination a:hover { @apply underline; }
+    .lesson-pagination small { @apply block text-sm text-slate-600; }
+
+    .prose { @apply leading-7 text-slate-800; }
+    .prose h2 { @apply mt-9 mb-3 text-2xl leading-tight text-slate-950; }
+    .prose h3 { @apply mt-6 mb-2 text-slate-950; }
+    .prose p, .prose ul, .prose ol, .prose blockquote { @apply mb-4; }
+    .prose ul { @apply list-disc pl-6; }
+    .prose ol { @apply list-decimal pl-6; }
+    .prose a { @apply font-medium text-blue-700 underline decoration-blue-200 underline-offset-3 hover:decoration-blue-600; }
+    .prose blockquote { @apply border-l-2 border-blue-200 pl-4 text-slate-700; }
+    .prose hr { @apply my-6 border-slate-200; }
+    .prose > :first-child { @apply mt-0; }
+    .prose img, .cell img { @apply my-4 block h-auto max-w-full; }
+    .prose audio, .cell audio { @apply my-3 block max-w-full; }
+    .prose table { @apply mb-5 block overflow-auto text-sm; }
+    .prose th, .prose td { @apply border-b border-slate-200 px-3 py-2 text-left; }
+    .prose th { @apply bg-slate-50 font-semibold text-slate-950; }
+    .prose div.math { @apply max-w-full overflow-x-auto; }
+    .prose mjx-container[display="true"] { @apply max-w-full overflow-x-auto overflow-y-hidden; }
+    .prose code { @apply break-words rounded bg-slate-100 px-1 text-[0.85em]; }
+    pre { @apply my-3 overflow-x-auto rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm leading-6 text-slate-900; }
+    pre code, .prose pre code { @apply bg-transparent p-0 text-inherit; }
+
+    .muted, .run-status { @apply text-sm text-slate-600; }
+    .notebook-actions { @apply rounded-xl border border-slate-200 p-3; }
+    .run-status { @apply mt-2 mb-5 whitespace-pre-wrap [overflow-wrap:anywhere] empty:hidden; }
+    .notebook-actions + .run-status + h2 { @apply mt-5; }
+    .run-result, .cell { @apply my-4 rounded-xl border border-slate-200 bg-white p-3 sm:p-4; }
+    .run-result summary, .cell-label { @apply mb-3 font-mono text-xs font-semibold tracking-wide text-blue-800; }
+    .cell .output { @apply border-0 border-l-2 border-slate-200 bg-white; }
+    .lab > p { @apply my-3 text-slate-700; }
+    .lab-controls { @apply grid grid-cols-1 gap-3 sm:grid-cols-2; }
+    .lab-controls label { @apply flex flex-wrap items-baseline justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm font-medium; }
+    .lab-controls input { @apply w-full accent-blue-700; }
+    .lab-controls output, .lab-result strong { @apply font-mono text-blue-900; }
+    .lab-result { @apply flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 py-4; }
+    .lab-result small { @apply block text-slate-600; }
+    .rc-chart { @apply my-5 block w-full; }
+    .rc-chart text { @apply fill-slate-600 font-mono text-[13px]; }
+    .chart-grid { @apply stroke-slate-200; }
+    .chart-axis { @apply fill-none stroke-slate-600; }
+    .charge-curve { @apply fill-none stroke-blue-700 stroke-[3]; }
+    .threshold-line { @apply stroke-amber-700; stroke-dasharray: 6 4; }
+    .threshold-point { @apply fill-amber-700; }
+    #blazor-error-ui { @apply fixed inset-x-0 bottom-0 z-20 hidden bg-amber-100 p-4 text-amber-950; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
