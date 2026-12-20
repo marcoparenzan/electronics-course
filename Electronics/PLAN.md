@@ -43,6 +43,13 @@ Status on 2026-12-20:
 | [4.8](04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.ipynb) | yes | not yet |
 | [4.9](04-poles-zeros-and-frequency-response/09-phase-delay-and-right-half-plane-zeros/lesson.ipynb) | yes | not yet |
 | [4.10](04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.ipynb) | yes | not yet |
+| [5.1](05-diodes/01-semiconductors-and-the-pn-junction/lesson.ipynb) | yes | not yet |
+| [5.2](05-diodes/02-the-diode-equation-and-the-load-line/lesson.ipynb) | yes | not yet |
+| [5.3](05-diodes/03-newtons-method/lesson.ipynb) | yes | not yet |
+| [5.4](05-diodes/04-rectifiers/lesson.ipynb) | yes | not yet |
+| [5.5](05-diodes/05-zener-clippers-clamps-leds/lesson.ipynb) | yes | not yet |
+| [5.6](05-diodes/06-small-signals/lesson.ipynb) | yes | not yet |
+| [5.7](05-diodes/07-workshop-a-linear-power-supply/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -403,6 +410,8 @@ There is no course library. Everything missing is added to the suite, so the cou
 - **JupyterSharp** runs and publishes the notebooks.
 
 Part 4 (2026-12-20) was written with `roots`, `polyval`, `conv`, `eig` and the equations spelled out in each lesson. The rows for 4.3 to 4.6 (`tf`, `zpk`, `pzmap`, `residue`, `step`, `bode` and so on) are **not done**; no written lesson depends on them. `eig(A,B)` was not needed in 4.10.
+
+Circuits with diodes, BJTs, MOSFETs and JFETs (rows 5.3 and 6.9) are **done** in `MathemaSharp.Circuits` 0.1.0-net11-preview.3 (2026-12-20), in DC, transient and small-signal AC. Lessons from part 5 need the MatSharp kernel preview.8 or later.
 
 | Needed from chapter | MathemaSharp | MatSharp | PlotSharp | JupyterSharp |
 |---|---|---|---|---|
