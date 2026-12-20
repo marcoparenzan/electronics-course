@@ -125,6 +125,22 @@ Status on 2026-12-20:
 | [14.7](14-sound-spectrum-equalisation/07-digital-filters/lesson.ipynb) | yes | not yet |
 | [14.8](14-sound-spectrum-equalisation/08-the-equaliser/lesson.ipynb) | yes | not yet |
 | [14.9](14-sound-spectrum-equalisation/09-the-room/lesson.ipynb) | yes | not yet |
+| [15.1](15-power-electronics/01-why-switch/lesson.ipynb) | yes | not yet |
+| [15.2](15-power-electronics/02-real-switches/lesson.ipynb) | yes | not yet |
+| [15.3](15-power-electronics/03-the-buck-converter/lesson.ipynb) | yes | not yet |
+| [15.4](15-power-electronics/04-boost-and-buck-boost/lesson.ipynb) | yes | not yet |
+| [15.5](15-power-electronics/05-discontinuous-conduction/lesson.ipynb) | yes | not yet |
+| [15.7](15-power-electronics/07-simulating-switched-circuits/lesson.ipynb) | yes | not yet |
+| [15.8](15-power-electronics/08-the-averaged-model/lesson.ipynb) | yes | not yet |
+| [15.9](15-power-electronics/09-controlling-a-converter/lesson.ipynb) | yes | not yet |
+| [15.10](15-power-electronics/10-isolated-converters/lesson.ipynb) | yes | not yet |
+| [15.11](15-power-electronics/11-half-bridge-and-h-bridge/lesson.ipynb) | yes | not yet |
+| [15.12](15-power-electronics/12-pulse-width-modulation/lesson.ipynb) | yes | not yet |
+| [15.13](15-power-electronics/13-the-single-phase-inverter/lesson.ipynb) | yes | not yet |
+| [15.14](15-power-electronics/14-three-phase-systems/lesson.ipynb) | yes | not yet |
+| [15.15](15-power-electronics/15-clarke-park-and-space-vectors/lesson.ipynb) | yes | not yet |
+| [15.16](15-power-electronics/16-heat/lesson.ipynb) | yes | not yet |
+| [15.6](15-power-electronics/06-ripple-and-component-sizing/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
