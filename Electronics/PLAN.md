@@ -67,6 +67,14 @@ Status on 2026-12-20:
 | [7.6](07-one-transistor-amplifiers/06-the-field-effect-stages/lesson.ipynb) | yes | not yet |
 | [7.7](07-one-transistor-amplifiers/07-distortion/lesson.ipynb) | yes | not yet |
 | [7.8](07-one-transistor-amplifiers/08-noise/lesson.ipynb) | yes | not yet |
+| [8.1](08-frequency-limits-and-multi-transistor-circuits/01-low-frequency-response/lesson.ipynb) | yes | not yet |
+| [8.2](08-frequency-limits-and-multi-transistor-circuits/02-high-frequency-response/lesson.ipynb) | yes | not yet |
+| [8.3](08-frequency-limits-and-multi-transistor-circuits/03-the-miller-effect/lesson.ipynb) | yes | not yet |
+| [8.4](08-frequency-limits-and-multi-transistor-circuits/04-open-circuit-time-constants/lesson.ipynb) | yes | not yet |
+| [8.5](08-frequency-limits-and-multi-transistor-circuits/05-multistage-amplifiers/lesson.ipynb) | yes | not yet |
+| [8.6](08-frequency-limits-and-multi-transistor-circuits/06-current-mirrors-and-active-loads/lesson.ipynb) | yes | not yet |
+| [8.7](08-frequency-limits-and-multi-transistor-circuits/07-the-differential-pair/lesson.ipynb) | yes | not yet |
+| [8.8](08-frequency-limits-and-multi-transistor-circuits/08-output-stages/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
