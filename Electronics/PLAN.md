@@ -1,17 +1,22 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-149 lessons in 17 parts. Every lesson is one notebook that can be published as a single lecture.
+149 lessons in 17 chapters. Every lesson is one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
-Status on 2026-12-20: [lesson 1](lessons/01-charge-current-voltage-power/lesson.ipynb) written and run ([page](lessons/01-charge-current-voltage-power/lesson.md)). Marco read it in VS Code on the same day: equations, schematics and plots display correctly.
+Status on 2026-12-20:
+
+| Lesson | Written and run | Read in VS Code |
+|---|---|---|
+| [1](01-circuits-constant-in-time/01-charge-current-voltage-power/lesson.ipynb) | yes | yes |
+| [2](01-circuits-constant-in-time/02-resistance-and-real-resistors/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
 Five threads run through the whole course. Each lesson advances at least one.
 
 1. **The amplifier.** A controlled source (lesson 6) becomes a transistor stage (53), a differential pair (66), an op-amp (79) and an audio amplifier (145-146).
-2. **Poles and zeros.** The same language describes a filter, an amplifier that oscillates and a motor under control. It is introduced once, in part 4, and used until the end.
+2. **Poles and zeros.** The same language describes a filter, an amplifier that oscillates and a motor under control. It is introduced once, in chapter 4, and used until the end.
 3. **The simulator.** We write our own small circuit simulator in MatSharp, one capability at a time. Nothing is a black box: when a lesson simulates a circuit, an earlier lesson explained how.
 4. **Energy.** From the power supply (42) to switching converters (120), inverters (130) and a photovoltaic plant, from sunlight to the grid (148-149). A solar cell is a diode, a converter is a loop to stabilise, an inverter is Fourier at work: this thread uses all the others.
 5. **Sound.** The thread you can hear: Fourier (25), distortion (58), noise (59), filters (84-88), then the spectrum, the equaliser and the room (109-117), up to the audio amplifier (145-146).
@@ -25,7 +30,7 @@ Five threads run through the whole course. Each lesson advances at least one.
 | v5, transistors | 51 | BJT, JFET and MOSFET models |
 | v6, switching | 124 | ideal switches, with events located in time |
 
-**Prerequisites for the audience:** school algebra and basic programming. Derivatives are used from lesson 9 and recalled there. Complex numbers are taught from zero in part 3.
+**Prerequisites for the audience:** school algebra and basic programming. Derivatives are used from lesson 9 and recalled there. Complex numbers are taught from zero in chapter 3.
 
 ## Shape of a lesson
 
@@ -51,7 +56,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 
 ## Lessons
 
-### Part 1. Circuits that do not change in time
+### Chapter 1. Circuits that do not change in time
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -64,7 +69,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 7 | Nodal analysis: the circuit becomes a matrix | Assemble the conductance matrix element by element |
 | 8 | Modified nodal analysis | **Simulator v1**: voltage sources and controlled sources; check power balance |
 
-### Part 2. Circuits with memory
+### Chapter 2. Circuits with memory
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -76,7 +81,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 14 | Integrating in time | Forward Euler, backward Euler, trapezoidal; accuracy and stability |
 | 15 | Capacitors and inductors as companion models | **Simulator v2**: transient analysis, checked against 11 and 13 |
 
-### Part 3. Complex numbers and alternating current
+### Chapter 3. Complex numbers and alternating current
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -91,7 +96,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 24 | Coupled inductors and transformers | Turns ratio, reflected impedance, leakage |
 | 25 | Fourier: every periodic signal is a sum of sines | Build a square wave, pass it through an RC, compare with lesson 15 |
 
-### Part 4. Poles, zeros and frequency response
+### Chapter 4. Poles, zeros and frequency response
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -106,7 +111,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 34 | Phase, delay and right-half-plane zeros | Same magnitude, different phase; minimum phase |
 | 35 | Poles of a circuit from its matrix | Poles as eigenvalues, compared with the polynomial roots |
 
-### Part 5. Diodes
+### Chapter 5. Diodes
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -118,7 +123,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 41 | Small signals | Linearise around an operating point; when the approximation breaks |
 | 42 | Workshop: a linear power supply | Transformer to regulated output, with ripple and dissipation budget |
 
-### Part 6. Transistors
+### Chapter 6. Transistors
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -132,7 +137,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 50 | Small-signal models | gm, input resistance, output resistance for BJT, JFET and MOSFET |
 | 51 | Transistors in the simulator | **Simulator v5**: BJT, JFET and MOSFET; reproduce the curves of 44, 47 and 48 |
 
-### Part 7. One-transistor amplifiers
+### Chapter 7. One-transistor amplifiers
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -145,7 +150,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 58 | Distortion | Harmonics from curvature; THD with the FFT |
 | 59 | Noise | Thermal and shot noise; signal-to-noise ratio of a stage |
 
-### Part 8. Frequency limits and multi-transistor circuits
+### Chapter 8. Frequency limits and multi-transistor circuits
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -158,7 +163,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 66 | The differential pair | Amplify the difference, reject what is common |
 | 67 | Output stages | Classes A, B and AB; crossover distortion and efficiency |
 
-### Part 9. Feedback and stability
+### Chapter 9. Feedback and stability
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -170,7 +175,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 73 | Gain margin and phase margin | Reading stability from Bode; margin against overshoot |
 | 74 | Compensation | Dominant pole, Miller compensation, pole splitting |
 
-### Part 10. Operational amplifiers
+### Chapter 10. Operational amplifiers
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -184,7 +189,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 82 | Comparators and the Schmitt trigger | Positive feedback and hysteresis |
 | 83 | Oscillators | Wien bridge and relaxation; poles placed on the axis on purpose |
 
-### Part 11. Active filters
+### Chapter 11. Active filters
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -194,7 +199,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 87 | Multiple feedback and state-variable filters | Three outputs from one circuit |
 | 88 | Sensitivity | Tolerances and op-amp limits, by Monte Carlo |
 
-### Part 12. Digital electronics
+### Chapter 12. Digital electronics
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -206,7 +211,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 94 | Digital to analogue | The R-2R ladder solved with simulator v1; errors from mismatch |
 | 95 | Analogue to digital | Quantisation and its noise; flash and successive approximation |
 
-### Part 13. Automatic control
+### Chapter 13. Automatic control
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -224,7 +229,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 107 | Frequency response of discrete systems | Bode and Nyquist on the unit circle; phase lost to sampling and delay |
 | 108 | Digital control | A discrete PID as a difference equation, against the analogue one of 103 |
 
-### Part 14. Sound, spectrum and equalisation
+### Chapter 14. Sound, spectrum and equalisation
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -238,7 +243,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 116 | The equaliser | Graphic and parametric: peak and shelf sections, total Bode plot, applied to a sound and played |
 | 117 | The room | Impulse response from a sweep; convolution, reverberation, correction and its limits |
 
-### Part 15. Power electronics
+### Chapter 15. Power electronics
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -259,7 +264,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 132 | Clarke, Park and space vectors | Three sinusoids become two constants |
 | 133 | Heat | Thermal resistance and capacitance as an RC circuit; junction temperature and heat sink |
 
-### Part 16. Photovoltaic systems
+### Chapter 16. Photovoltaic systems
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -275,7 +280,7 @@ One main idea per lesson. Each lesson lists its prerequisites by number, so that
 | 143 | A year of energy | Hourly yield, losses, performance ratio |
 | 144 | Storage and self-consumption | Energy balance of a house; what battery size changes |
 
-### Part 17. Putting it together
+### Chapter 17. Putting it together
 
 | # | Lesson | Notebook |
 |---|---|---|
@@ -320,7 +325,7 @@ Books in `D:\Books`, read on 2026-12-20 at the level of contents and searches, n
 | Book | Use in the course |
 |---|---|
 | Scherz, Monk, *Practical Electronics for Inventors*, 4th ed., 2016 | Main reference for components and practice; see the map below |
-| *Digital Electronics*, Made Easy Publications | Part 12: number systems (ch. 1), Boolean algebra (2), gates (3), combinational (4), sequential (5-7), logic families (8), converters (9). Scanned pages, no searchable text |
+| *Digital Electronics*, Made Easy Publications | Chapter 12: number systems (ch. 1 of the book), Boolean algebra (2), gates (3), combinational (4), sequential (5-7), logic families (8), converters (9). Scanned pages, no searchable text |
 | Nelson, *Essential Math for AI*, O'Reilly, 2023 | Mathematical background: convolution and impulse response (ch. 5), singular values and condition number (6), discretisation, Fourier and Laplace transforms (13) |
 | Baudin, Netland, *Introduction to Manufacturing*, 2023 | Not used. The file is a 71-page extract; the chapters nearest to the course, automation (6) and IT/OT (8), appear only in its contents |
 
@@ -341,7 +346,7 @@ Map of *Practical Electronics for Inventors*:
 | 12 digital electronics | 89-95 |
 | 15, 16 motors, audio | 97, 113, 145-146 |
 
-**Still without a source.** A text search of that book finds no root locus, phase margin or Laplace transform, names Nyquist only as a simulator feature, and has no maximum power point tracking. Parts 4, 9, 13, 15 and 16 need a text on signals and control and one on power electronics.
+**Still without a source.** A text search of that book finds no root locus, phase margin or Laplace transform, names Nyquist only as a simulator feature, and has no maximum power point tracking. Chapters 4, 9, 13, 15 and 16 need a text on signals and control and one on power electronics.
 
 **Rule for published lessons.** Derivations, text, figures and exercises are our own. Books are cited, not copied, and their files stay out of the repository.
 
@@ -417,19 +422,21 @@ A feature is added just before the first lesson that needs it, with tests, and c
 2. PlotSharp: schematics, needed by lesson 1. Done on 2026-12-20.
 3. JupyterSharp: one MatSharp notebook with equations opened and run in VS Code. Done on 2026-12-20 with extension 0.2.5 and lesson 1.
 
-### Planned layout
+### Layout
 
 ```text
 Courses/Electronics/
   PLAN.md                     this file
-  lessons/01-charge-current-voltage-power/
-    lesson.ipynb              the lesson: the only file edited by hand
-    lesson.md                 generated from the executed notebook
-    lesson_images/            its figures, generated
-  lessons/02-.../
+  01-circuits-constant-in-time/               one folder per chapter
+    README.md                                 the lessons of the chapter
+    01-charge-current-voltage-power/          one folder per lesson
+      lesson.ipynb                            the lesson: the only file edited by hand
+      lesson.md                               generated from the executed notebook
+      lesson_images/                          its figures, generated
+    02-resistance-and-real-resistors/
 ```
 
-One lesson is one notebook. The Markdown page is for publication and is never edited by hand:
+Lessons keep the numbers 1 to 149 across chapters. One lesson is one notebook. The Markdown page is for publication and is never edited by hand:
 
 ```powershell
 jupytersharp run lesson.ipynb --in-place --markdown lesson.md
@@ -456,4 +463,4 @@ Open:
 
 1. **Language of the text.** Assumed: English, as for all new documents. Italian lectures would change text and plots, not code.
 2. **Symbolic computation.** Assumed: equations are derived in the text and checked numerically. A symbolic engine (`syms`) would be a project of its own.
-3. **Physical circuits.** Assumed: simulation only. Measurements on a breadboard could be added to parts 5, 7 and 10. Parts 15 and 16 stay in simulation in any case: mains and module strings carry lethal voltages.
+3. **Physical circuits.** Assumed: simulation only. Measurements on a breadboard could be added to chapters 5, 7 and 10. Chapters 15 and 16 stay in simulation in any case: mains and module strings carry lethal voltages.

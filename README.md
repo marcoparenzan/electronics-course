@@ -4,16 +4,16 @@ Courses written as notebooks on the [ScienceSharp](https://github.com/marcoparen
 
 | Course | Lessons | State |
 |---|---|---|
-| [Electronics, step by step](Electronics/PLAN.md) | 149 planned, 1 written | in progress |
+| [Electronics, step by step](Electronics/PLAN.md) | 149 planned in 17 chapters, 2 written | in progress |
 
-Start with [Electronics, lesson 1: charge, current, voltage, power](Electronics/lessons/01-charge-current-voltage-power/lesson.md).
+Start with [Electronics, chapter 1](Electronics/01-circuits-constant-in-time/README.md). Each chapter is a folder, and each lesson has its own folder inside it.
 
 ## Run a lesson
 
 The lessons use MatSharp (MATLAB language) and run in JupyterSharp, in VS Code or from a terminal:
 
 ```powershell
-cd Electronics\lessons\01-charge-current-voltage-power
+cd Electronics\01-circuits-constant-in-time\01-charge-current-voltage-power
 jupytersharp run lesson.ipynb --in-place --markdown lesson.md
 ```
 
