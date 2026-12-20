@@ -116,6 +116,15 @@ Status on 2026-12-20:
 | [13.11](13-automatic-control/11-discretisation/lesson.ipynb) | yes | not yet |
 | [13.12](13-automatic-control/12-frequency-response-of-discrete-systems/lesson.ipynb) | yes | not yet |
 | [13.13](13-automatic-control/13-digital-control/lesson.ipynb) | yes | not yet |
+| [14.1](14-sound-spectrum-equalisation/01-sound-as-a-signal/lesson.ipynb) | yes | not yet |
+| [14.2](14-sound-spectrum-equalisation/02-from-fourier-to-the-fft/lesson.ipynb) | yes | not yet |
+| [14.3](14-sound-spectrum-equalisation/03-reading-a-spectrum/lesson.ipynb) | yes | not yet |
+| [14.4](14-sound-spectrum-equalisation/04-the-spectrogram/lesson.ipynb) | yes | not yet |
+| [14.5](14-sound-spectrum-equalisation/05-microphones-loudspeakers-crossovers/lesson.ipynb) | yes | not yet |
+| [14.6](14-sound-spectrum-equalisation/06-tone-controls/lesson.ipynb) | yes | not yet |
+| [14.7](14-sound-spectrum-equalisation/07-digital-filters/lesson.ipynb) | yes | not yet |
+| [14.8](14-sound-spectrum-equalisation/08-the-equaliser/lesson.ipynb) | yes | not yet |
+| [14.9](14-sound-spectrum-equalisation/09-the-room/lesson.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -516,6 +525,8 @@ Circuits with diodes, BJTs, MOSFETs and JFETs (rows 5.3 and 6.9) are **done** in
 | 15.15 | Clarke and Park transforms | transform functions | | |
 | 16.1 | Photovoltaics: solar position, cell and module | photovoltaic functions | | |
 | 1.1 | | | | Executed notebook to Markdown with figures: done on 2026-12-20 |
+
+Added while writing parts 12 and 14 (2026-12-20): logic gate symbols (PlotSharp 0.1.1-net11-preview.6); `audiowrite`, `audioread`, `sound`, `soundsc`, `hann`, `hamming`, `blackman` (MatSharp kernel 0.1.0-net11-preview.12 or later); WAV files in the Markdown export (JupyterSharp tool 0.3.1-net11-preview.10). Parts 11 to 14 compute filter prototypes, root locus, state space, discretisation, spectrograms, FIR design and biquads in the lessons themselves: the matching library functions in the table above are **not done**.
 
 Each simulator step is first written in full, in MatSharp, inside its own lesson. The suite version follows and is checked against the lesson. Later lessons call the suite version.
 
