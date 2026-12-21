@@ -78,6 +78,14 @@
     .prose code { @apply break-words rounded bg-slate-100 px-1 text-[0.85em]; }
     pre { @apply my-3 overflow-x-auto rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm leading-6 text-slate-900; }
     pre code, .prose pre code { @apply bg-transparent p-0 text-inherit; }
+    /* highlight.js marks the tokens; these are their colours (GitHub light). */
+    .hljs-keyword, .hljs-literal, .hljs-type, .hljs-meta .hljs-keyword { color: #cf222e; }
+    .hljs-string, .hljs-regexp { color: #0a3069; }
+    .hljs-number, .hljs-symbol, .hljs-attr, .hljs-variable.constant_ { color: #0550ae; }
+    .hljs-comment, .hljs-quote { color: #57606a; font-style: italic; }
+    .hljs-built_in { color: #953800; }
+    .hljs-title, .hljs-title.function_, .hljs-title.class_ { color: #8250df; }
+    .hljs-subst { color: inherit; }
 
     .muted, .run-status { @apply text-sm text-slate-600; }
     .notebook-actions { @apply rounded-xl border border-slate-200 p-3; }
