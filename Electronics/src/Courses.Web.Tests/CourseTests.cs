@@ -18,6 +18,11 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
         Assert.Equal(149, Catalog.All.Count);
         Assert.Equal("Sound, spectrum and equalisation", Catalog.Parts[13].Title);
         Assert.All(Catalog.All, lesson => Assert.True(File.Exists(lesson.Markdown), $"{lesson.Id} has no lesson.md"));
+        Assert.All(Catalog.All, lesson =>
+        {
+            Assert.True(lesson.HasPython, $"{lesson.Id} has no lesson.py.ipynb");
+            Assert.True(File.Exists(lesson.In(python: true).Markdown), $"{lesson.Id} has no lesson.py.md");
+        });
     }
 
     [Fact]
@@ -29,7 +34,7 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
         var links = new HashSet<string>();
 
         foreach (var lesson in Catalog.All)
-            foreach (var url in new[] { lesson.Url, lesson.Url + "?view=notebook" })
+            foreach (var url in new[] { lesson.Url, lesson.Url + "?view=notebook", lesson.Url + "?lang=py", lesson.Url + "?view=notebook&lang=py" })
             {
                 var response = await client.GetAsync(url);
                 if (response.StatusCode != HttpStatusCode.OK)
@@ -38,6 +43,8 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
                     continue;
                 }
                 var html = await response.Content.ReadAsStringAsync();
+                if (url.EndsWith("lang=py") && html.Contains($"src=\"/media/{lesson.Id}/cell-"))
+                    problems.Add($"{url}: shows a MatSharp figure");
                 if (html.Contains("href=\"\""))
                     problems.Add($"{url}: a link leads nowhere");
                 foreach (Match match in Regex.Matches(html, "(?:src|href)=\"(/media/[^\"]+)\""))
@@ -53,7 +60,8 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
                 problems.Add($"{url}: {(int)response.StatusCode}");
         }
 
-        Assert.True(media.Count > 300, $"only {media.Count} figures found");
+        Assert.True(media.Count(url => !url.Contains("/py/")) > 300, $"only {media.Count} figures found");
+        Assert.True(media.Count(url => url.Contains("/py/")) > 300, "too few PySharp figures");
         Assert.Empty(problems);
     }
 }

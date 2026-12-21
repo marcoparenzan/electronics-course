@@ -36,12 +36,12 @@ public sealed class CourseMarkdown(CourseCatalog catalog)
             var relative = Uri.UnescapeDataString(parts[0]);
             var anchor = parts.Length == 2 ? "#" + parts[1] : "";
             var name = Path.GetFileName(relative);
-            if (relative == "lesson_images/" + name && CourseCatalog.MediaType(name) is { } media)
+            if (relative == lesson.ImagesName + "/" + name && CourseCatalog.MediaType(name) is { } media)
             {
-                var generated = runFolder is null ? null : Path.Combine(runFolder, "lesson_images", name);
+                var generated = runFolder is null ? null : Path.Combine(runFolder, lesson.ImagesName, name);
                 link.Url = generated is not null && File.Exists(generated)
                     ? $"data:{media};base64,{Convert.ToBase64String(File.ReadAllBytes(generated))}"
-                    : $"/media/{lesson.Id}/{Uri.EscapeDataString(name)}";
+                    : lesson.MediaUrl(name);
                 continue;
             }
 
@@ -50,7 +50,7 @@ public sealed class CourseMarkdown(CourseCatalog catalog)
                 string.Equals(item.Markdown, destination, StringComparison.OrdinalIgnoreCase) ||
                 string.Equals(item.Notebook, destination, StringComparison.OrdinalIgnoreCase));
             // The plan of the course and the README of a part have no page of their own: both are the syllabus.
-            link.Url = linkedLesson is not null ? linkedLesson.Url + anchor
+            link.Url = linkedLesson is not null ? linkedLesson.Link(lesson.IsPython && linkedLesson.HasPython) + anchor
                 : name is "PLAN.md" or "README.md" ? "/#syllabus" : null;
         }
 

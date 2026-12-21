@@ -22,7 +22,7 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
             Directory.CreateDirectory(folder);
             // The notebook and the data it reads; the generated page and figures are made again by the run.
             foreach (var file in Directory.EnumerateFiles(lesson.Folder))
-                if (!string.Equals(Path.GetFileName(file), "lesson.md", StringComparison.OrdinalIgnoreCase))
+                if (!string.Equals(Path.GetExtension(file), ".md", StringComparison.OrdinalIgnoreCase))
                     File.Copy(file, Path.Combine(folder, Path.GetFileName(file)));
 
             var start = new ProcessStartInfo(config["Course:JupyterSharp"] ?? "jupytersharp")
@@ -33,14 +33,14 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
                 RedirectStandardError = true,
                 CreateNoWindow = true
             };
-            foreach (var argument in new[] { "run", "lesson.ipynb", "--markdown", "lesson.md", "--fail-fast" })
+            foreach (var argument in new[] { "run", lesson.Stem + ".ipynb", "--markdown", lesson.Stem + ".md", "--fail-fast" })
                 start.ArgumentList.Add(argument);
 
             var kernelPaths = config["Course:KernelPaths"];
             if (string.IsNullOrWhiteSpace(kernelPaths) && OperatingSystem.IsWindows())
             {
                 var installed = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                    "Programs", "JupyterSharp", "kernels", "matsharp");
+                    "Programs", "JupyterSharp", "kernels", lesson.IsPython ? "pysharp" : "matsharp");
                 if (Directory.Exists(installed))
                     kernelPaths = string.Join(Path.PathSeparator, new[] { installed,
                         Environment.GetEnvironmentVariable("JUPYTERSHARP_KERNEL_PATHS") }
@@ -77,12 +77,12 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
 
             var output = await stdout;
             var errors = await stderr;
-            var export = Path.Combine(folder, "lesson.md");
+            var export = Path.Combine(folder, lesson.Stem + ".md");
             if (process.ExitCode != 0 || !File.Exists(export))
             {
                 var diagnostic = string.IsNullOrWhiteSpace(errors) ? output : errors;
-                var hint = diagnostic.Contains("Undefined function or variable")
-                    ? "The MatSharp kernel may be older than this lesson needs: set Course:KernelPaths to a newer one.\n" : "";
+                var hint = diagnostic.Contains("Undefined function or variable") || diagnostic.Contains("ModuleNotFoundError")
+                    ? $"The {(lesson.IsPython ? "PySharp" : "MatSharp")} kernel may be older than this lesson needs: set Course:KernelPaths to a newer one.\n" : "";
                 return new(null, $"JupyterSharp exited with code {process.ExitCode}.\n{hint}{diagnostic[^Math.Min(diagnostic.Length, 2000)..]}");
             }
 

@@ -19,7 +19,7 @@
         {
             <p class="muted">Notebook execution is disabled on this server.</p>
         }
-        <a class="button secondary" href="/notebooks/@LessonId" download><CourseIcon Name="download" /> Download .ipynb</a>
+        <a class="button secondary" href="@($"/notebooks/{LessonId}{(Python ? "?lang=py" : "")}")" download><CourseIcon Name="download" /> Download .ipynb</a>
     </div>
     <p role="status" class="run-status">@(running ? "Running notebook with JupyterSharp…" : result?.Message)</p>
     @if (result?.Html is { } html)
@@ -33,7 +33,7 @@
     @foreach (var cell in cells)
     {
         <section class="cell">
-            <div class="cell-label">Cell @(cell.Index + 1) · @(cell.IsMarkdown ? "Markdown" : "MatSharp")</div>
+            <div class="cell-label">Cell @(cell.Index + 1) · @(cell.IsMarkdown ? "Markdown" : lesson.IsPython ? "PySharp" : "MatSharp")</div>
             @if (cell.IsMarkdown)
             {
                 <div class="prose">@((MarkupString)cell.Source)</div>
@@ -47,7 +47,7 @@
                 }
                 @foreach (var media in cell.Media)
                 {
-                    var url = $"/media/{LessonId}/{Uri.EscapeDataString(media)}";
+                    var url = lesson.MediaUrl(media);
                     if (CourseCatalog.MediaType(media) == "audio/wav")
                     {
                         <audio controls preload="none" src="@url"></audio>
@@ -64,6 +64,7 @@
 
 @code {
     [Parameter, EditorRequired] public string LessonId { get; set; } = "";
+    [Parameter] public bool Python { get; set; }
     private Lesson? lesson;
     private Cell[] cells = [];
     private bool running;
@@ -73,12 +74,12 @@
 
     protected override void OnInitialized()
     {
-        lesson = Catalog.Find(LessonId);
+        lesson = Catalog.Find(LessonId)?.In(Python);
         if (lesson is null)
             return;
 
         using var document = JsonDocument.Parse(File.ReadAllText(lesson.Notebook));
-        var mediaFolder = Path.Combine(lesson.Folder, "lesson_images");
+        var mediaFolder = lesson.Images;
         var files = Directory.Exists(mediaFolder)
             ? Directory.GetFiles(mediaFolder).Select(Path.GetFileName).OfType<string>()
                 .Where(name => CourseCatalog.MediaType(name) is not null).Order().ToArray()

@@ -9,7 +9,7 @@ dotnet run --project Courses/Electronics/src/Courses.Web
 dotnet test Courses/Electronics/src/Courses.slnx
 ```
 
-Open [the local course](http://localhost:5019). The syllabus is discovered from the numbered part and lesson directories in [Lectures](../Lectures); part titles come from each part's README. Restart the app after adding or moving lessons. The tests open every lesson page and its notebook view, and check figures and links. Build output goes to `D:\Dev\BuildArtifacts\Courses` (see `Directory.Build.props`).
+Open [the local course](http://localhost:5019). The syllabus is discovered from the numbered part and lesson directories in [Lectures](../Lectures); part titles come from each part's README. Restart the app after adding or moving lessons. The tests open every lesson page and its notebook view, and check figures and links, in both languages. Build output goes to `D:\Dev\BuildArtifacts\Courses` (see `Directory.Build.props`).
 
 To read the lessons from another folder, give the folder that holds the numbered parts:
 
@@ -26,6 +26,12 @@ Execution defaults to disabled when the local launch profile is absent. Enable i
 
 Lesson 2.3 includes an original theory note and a live RC lab. The lab evaluates the ideal charging equation directly in Blazor. The notebook runs the published exercise through MatSharp.
 
+## MatSharp and PySharp
+
+A switch next to the lesson tabs shows the lesson and its notebook in MatSharp or PySharp. The choice is the `lang=py` query parameter, kept by the sidebar, the previous and next links and the links between lessons. The PySharp files are `lesson.py.ipynb`, `lesson.py.md` and `lesson.py_images` in the same folder.
+
+Running a PySharp notebook needs the PySharp kernel (`PySharp.JupyterSharp.Kernel` 0.1.1-net11-preview.11 or later): the app looks in the standard JupyterSharp `kernels\pysharp` folder, or set `Course__KernelPaths` to the folder of the plugin (it can list several folders, separated by `;`).
+
 A run is stopped after 300 seconds; `Course__TimeoutSeconds` changes the limit.
 
 ## Editing the stylesheet
@@ -34,7 +40,7 @@ Tailwind CSS 4 scans the Razor components and compiles `wwwroot/app.css` from `t
 
 ## Published site
 
-The course is at <https://electronics-marcoparenzan.azurewebsites.net> (Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is off there: it needs JupyterSharp and the MatSharp kernel on the server.
+The course is at <https://electronics-marcoparenzan.azurewebsites.net> (Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is off there: it needs JupyterSharp and the kernels on the server.
 
 It was deployed once by hand; there is no pipeline. To publish a new version from `Courses/Electronics`:
 

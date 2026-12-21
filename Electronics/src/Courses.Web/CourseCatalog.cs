@@ -2,9 +2,27 @@ namespace Courses.Web;
 
 public sealed record Lesson(string Id, string Title, string Folder)
 {
+    /// <summary>File name without extension: "lesson" (MatSharp) or "lesson.py" (PySharp).</summary>
+    public string Stem { get; init; } = "lesson";
+
+    public bool IsPython => Stem == "lesson.py";
     public string Url => $"/lessons/{Id}";
-    public string Notebook => Path.Combine(Folder, "lesson.ipynb");
-    public string Markdown => Path.Combine(Folder, "lesson.md");
+    public string Notebook => Path.Combine(Folder, Stem + ".ipynb");
+    public string Markdown => Path.Combine(Folder, Stem + ".md");
+    public string ImagesName => Stem + "_images";
+    public string Images => Path.Combine(Folder, ImagesName);
+    public string MediaUrl(string name) => $"/media/{Id}/{(IsPython ? "py/" : "")}{Uri.EscapeDataString(name)}";
+    public bool HasPython => File.Exists(Path.Combine(Folder, "lesson.py.ipynb"));
+
+    /// <summary>The same lesson in the chosen language; MatSharp when it has no PySharp version.</summary>
+    public Lesson In(bool python) => this with { Stem = python && HasPython ? "lesson.py" : "lesson" };
+
+    /// <summary>Address of this lesson that keeps the language and, if given, the view.</summary>
+    public string Link(bool python, string? view = null)
+    {
+        var query = string.Join('&', new[] { view is null ? null : "view=" + view, python ? "lang=py" : null }.Where(part => part is not null));
+        return query.Length == 0 ? Url : $"{Url}?{query}";
+    }
 }
 
 public sealed record CoursePart(string Number, string Title, IReadOnlyList<Lesson> Lessons);

@@ -19,6 +19,18 @@ jupytersharp run lesson.ipynb --in-place --markdown lesson.md
 
 Needs `jupytersharp` 0.3.1-net11-preview.10 and the MatSharp kernel 0.1.0-net11-preview.15, or later. `lesson.md` and `lesson_images` are generated: edit only the notebook.
 
+## PySharp version
+
+Every lesson also has a Python notebook, `lesson.py.ipynb`, with the same text and the same cells translated to PySharp; `lesson.py.md` and `lesson.py_images` are generated from it.
+
+```powershell
+jupytersharp run lesson.py.ipynb --in-place --markdown lesson.py.md
+```
+
+It needs the PySharp kernel `PySharp.JupyterSharp.Kernel` 0.1.1-net11-preview.11 or later. Numbers that come from random generators (Monte Carlo, noise) differ from the MatSharp run, and some values are printed in another format.
+
+When a lesson changes, change both notebooks: nothing keeps them in step.
+
 ## Read it in the browser
 
 ```powershell
