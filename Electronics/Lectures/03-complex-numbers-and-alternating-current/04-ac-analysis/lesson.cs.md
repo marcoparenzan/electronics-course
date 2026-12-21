@@ -219,4 +219,4 @@ Console.WriteLine($"3.  {Zin.Magnitude:F2} ohm at {Zin.Phase*180/PI:F1} degrees:
 
 **Next:** [chapter 3.5](../05-power-in-ac/lesson.m.md) counts the energy, when voltage and current are not in step.
 
-**Further reading** (not consulted while writing this lesson). The method is that of the SPICE family of simulators. The loudspeaker values are round numbers chosen for this lesson.
+The method is that of the SPICE family of simulators. The loudspeaker values are round numbers chosen for this lesson.

@@ -138,5 +138,3 @@ Console.WriteLine($"3.  {1e3*Ic(-4, 0.65):F4} mA");
 - $\beta$ is large and unreliable.
 
 **Next:** [chapter 6.2](../02-characteristic-curves/lesson.m.md) draws the whole behaviour.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on bipolar transistors.

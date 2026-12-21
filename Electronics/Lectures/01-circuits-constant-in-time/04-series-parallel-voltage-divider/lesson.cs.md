@@ -246,4 +246,4 @@ Console.WriteLine($"    100 kohm:  {result[0]:F3} V at 25 C,  {result[1]:F3} V a
 
 **Next:** [chapter 1.5](../05-thevenin-norton-maximum-power/lesson.m.md) shows that this was no coincidence: every linear circuit looks like that.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The radio and the temperature sensor are made up for this lesson.
+The radio and the temperature sensor are made up for this lesson.

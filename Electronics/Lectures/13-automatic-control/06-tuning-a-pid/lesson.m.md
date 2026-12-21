@@ -151,5 +151,3 @@ printf('3.  a step of the reference would otherwise give an impulse at the actua
 - Saturation and integrators do not mix without care.
 
 **Next:** [chapter 13.7](../07-lead-and-lag-design/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

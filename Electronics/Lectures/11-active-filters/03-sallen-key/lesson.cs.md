@@ -152,5 +152,3 @@ Console.WriteLine("3.  capacitors ten times smaller, but ten times more resistor
 - $C_1/C_2 = 4Q^2$, $\omega_0 = 1/R\sqrt{C_1C_2}$.
 
 **Next:** [chapter 11.4](../04-multiple-feedback-and-state-variable/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

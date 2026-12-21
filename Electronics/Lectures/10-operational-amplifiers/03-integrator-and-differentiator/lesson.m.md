@@ -139,5 +139,3 @@ printf('3.  %.0f Hz\n', 1/(2*pi*1e3*C))
 - $R_p$ for the integrator, $R_s$ for the differentiator.
 
 **Next:** [chapter 10.4](../04-inside-the-op-amp/lesson.m.md) opens the box.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

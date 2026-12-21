@@ -167,5 +167,3 @@ print(f'3.  1/s - 1/(s+1), so 1 - exp(-t);  check at s = 0.7: {1/(s*(s+1)):.6f} 
 - Algebra, then split into known pieces.
 
 **Next:** [chapter 4.3](../03-the-transfer-function/lesson.m.md) keeps only what belongs to the circuit: the transfer function.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to signals and systems; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, for the circuits.

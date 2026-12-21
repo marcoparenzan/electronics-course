@@ -213,5 +213,3 @@ printf('3.  %.3f mA\n', 1000*r.current(strcmp('D1', r.names)))
 - Limit the voltage steps.
 
 **Next:** [chapter 5.4](../04-rectifiers/lesson.m.md) puts diodes to work on alternating current.
-
-**Further reading** (not consulted while writing this lesson). Texts on the numerical methods of circuit simulation, for instance on SPICE.

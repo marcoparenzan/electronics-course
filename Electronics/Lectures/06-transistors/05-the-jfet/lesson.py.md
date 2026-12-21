@@ -138,5 +138,3 @@ print(f'3.  {1e3*drain_current/Vt:.0f} mA/V against {1e3*gm:.2f}')
 - A source resistor biases it from a grounded gate.
 
 **Next:** [chapter 6.6](../06-the-mosfet/lesson.m.md): the gate behind glass.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on field-effect transistors.

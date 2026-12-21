@@ -138,5 +138,3 @@ Console.WriteLine($"3.  {-3.6e-3*2.2e3:F1}");
 - $g_m \propto \sqrt{I_D}$.
 
 **Next:** [chapter 7.7](../07-distortion/lesson.m.md) measures what these linear formulas leave out.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

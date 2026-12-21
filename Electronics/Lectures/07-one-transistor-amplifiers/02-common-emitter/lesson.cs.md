@@ -145,5 +145,3 @@ Console.WriteLine($"3.  {1/(1/47e3 + 1/10e3 + gm/400)/1e3:F2} kohm");
 - Input resistance is modest.
 
 **Next:** [chapter 7.3](../03-emitter-degeneration/lesson.m.md) trades gain for predictability.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

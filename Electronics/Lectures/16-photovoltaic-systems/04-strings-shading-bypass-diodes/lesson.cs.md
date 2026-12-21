@@ -155,5 +155,3 @@ Console.WriteLine("3.  to stop current flowing back into a weak string");
 - Series: same current. The weakest decides, unless bypassed.
 
 **Next:** [chapter 16.5](../05-maximum-power-point-tracking/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

@@ -199,5 +199,3 @@ print(f'3.  {np.max(vh[late] - Vhat*np.sin(2*np.pi*f*half.t[late])):.1f} V, abou
 - Diode currents are pulses many times the load current.
 
 **Next:** [chapter 5.5](../05-zener-clippers-clamps-leds/lesson.m.md) uses diodes to shape and protect.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on power supplies.

@@ -162,5 +162,3 @@ printf('1.  %.1f MHz\n2.  10 pF\n3.  %.0f MHz, on the right\n', gm1/Cc/(2*pi*1e6
 **End of part 9.** Part 10 is the operational amplifier.
 
 **Next:** part 10, operational amplifiers.
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

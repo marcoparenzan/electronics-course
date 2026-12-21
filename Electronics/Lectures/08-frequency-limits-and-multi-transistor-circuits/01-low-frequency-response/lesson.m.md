@@ -144,5 +144,3 @@ printf('3.  accept degeneration (chapter 7.3), or bias with two supplies or a di
 - The bypass capacitor usually dominates.
 
 **Next:** [chapter 8.2](../02-high-frequency-response/lesson.m.md): the other end.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

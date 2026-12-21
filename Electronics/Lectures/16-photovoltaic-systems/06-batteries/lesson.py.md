@@ -149,5 +149,3 @@ print('3.  the curve is flat: a few mV are many percent')
 - A battery is a source that depends on charge, with resistance and memory.
 
 **Next:** [chapter 16.7](../07-synchronising-with-the-grid/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

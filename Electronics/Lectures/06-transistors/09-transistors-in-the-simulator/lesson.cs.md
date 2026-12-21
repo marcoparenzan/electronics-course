@@ -195,5 +195,3 @@ Check(Abs(r.NodeVoltages["c"] - u2[2]) < 1e-5, "saturated solution");
 - The simulator of part 1, with a loop around it, now handles transistors.
 
 **End of part 6.** Part 7 builds amplifiers.
-
-**Further reading** (not consulted while writing this lesson). Texts on circuit simulation.

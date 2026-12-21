@@ -253,4 +253,4 @@ printf('3.  a resistor of %.0f ohm\n', 1/40e-3)
 
 **Next:** [chapter 1.7](../07-nodal-analysis/lesson.m.md) stops drawing loops, and lets the computer write the equations.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for superposition. The values of microphones and amplifier are round numbers chosen for this lesson.
+The values of microphones and amplifier are round numbers chosen for this lesson.

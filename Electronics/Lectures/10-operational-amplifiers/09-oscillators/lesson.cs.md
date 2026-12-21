@@ -175,5 +175,3 @@ Console.WriteLine($"3.  {2*Log(3):F3} RC");
 **End of part 10.** Part 11 is active filters.
 
 **Next:** part 11, active filters.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

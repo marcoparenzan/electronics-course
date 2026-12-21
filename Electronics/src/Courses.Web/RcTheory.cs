@@ -24,10 +24,6 @@ internal static class RcTheory
         ## A real capacitor leaks
 
         Model leakage as a resistance $R_L$ in parallel with the capacitor. The final capacitor voltage is $V R_L/(R+R_L)$ and the time constant is $C(R\parallel R_L)$. If the timer's threshold lies above that final voltage, the timer never trips. This matters when you use a large charging resistance to get a long delay.
-
-        ## Further reading
-
-        Paul Scherz and Simon Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016. See §2.23.8 and §3.6.4 for the RC time constant, and §3.6.6–3.6.7 for real capacitors and their specifications. Page numbers in the printed edition start at 105, 327, and 329 respectively.
         """;
 }
 

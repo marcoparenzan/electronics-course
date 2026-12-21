@@ -133,5 +133,3 @@ Console.WriteLine("3.  each high-resistance node adds a pole, and compensation g
 - $GBW = g_{m1}/2\pi C_c$, $SR = I_T/C_c$.
 
 **Next:** [chapter 10.5](../05-build-an-op-amp-from-transistors/lesson.m.md) builds it.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

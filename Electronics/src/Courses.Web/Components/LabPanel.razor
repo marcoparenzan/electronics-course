@@ -1,0 +1,102 @@
+@using System.Globalization
+@using Courses.Web.Labs
+
+@if (lab is not null && result is not null)
+{
+    <section class="lab">
+        <h2>@lab.Title</h2>
+        <p>@lab.Intro</p>
+        <p class="muted"><strong>Try this.</strong> @lab.Try</p>
+
+        <div class="lab-controls">
+            @for (var index = 0; index < lab.Parameters.Count; index++)
+            {
+                var i = index;
+                var parameter = lab.Parameters[i];
+                <label>
+                    <span>@parameter.Label</span>
+                    @if (parameter.Choices is { } choices)
+                    {
+                        <select disabled="@(!RendererInfo.IsInteractive)" @onchange="e => Set(i, e.Value)">
+                            @foreach (var choice in choices)
+                            {
+                                <option value="@Lab.Format(choice.Value)" selected="@(values[i] == choice.Value)">@choice.Label</option>
+                            }
+                        </select>
+                    }
+                    else
+                    {
+                        <output>@Lab.Format(values[i]) @parameter.Unit</output>
+                        <input type="range" aria-label="@parameter.Label" disabled="@(!RendererInfo.IsInteractive)"
+                               min="@Lab.Format(parameter.Min)" max="@Lab.Format(parameter.Max)" step="@Lab.Format(parameter.Step)"
+                               value="@Lab.Format(values[i])" @oninput="e => Set(i, e.Value)" />
+                    }
+                </label>
+            }
+        </div>
+
+        <div class="lab-result" aria-live="polite">
+            @foreach (var readout in result.Readouts)
+            {
+                <div><small>@readout.Label</small><strong>@readout.Value</strong></div>
+            }
+            <button type="button" class="button secondary" disabled="@(!RendererInfo.IsInteractive)" @onclick="Reset">Reset</button>
+        </div>
+
+        @if (result.Sounds.Count > 0)
+        {
+            <div class="lab-sounds">
+                <button type="button" class="button primary" disabled="@(!RendererInfo.IsInteractive)" @onclick="() => listening = true"><CourseIcon Name="play" /> Make the sounds</button>
+                @if (listening)
+                {
+                    @foreach (var sound in result.Sounds)
+                    {
+                        <div><small>@sound.Label</small><audio controls src="@("data:audio/wav;base64," + Convert.ToBase64String(Signals.Wav(sound.Samples, sound.Rate)))"></audio></div>
+                    }
+                }
+            </div>
+        }
+
+        @foreach (var chart in result.Charts)
+        {
+            <LabPlot @key="chart.Title" Chart="chart" />
+        }
+    </section>
+}
+
+@code {
+    [Parameter, EditorRequired] public string LessonId { get; set; } = "";
+
+    private Lab? lab;
+    private LabResult? result;
+    private double[] values = [];
+    private bool listening;
+
+    protected override void OnParametersSet()
+    {
+        if (lab?.LessonId == LessonId) return;
+        lab = LabCatalog.For(LessonId);
+        if (lab is not null) Reset();
+    }
+
+    private void Set(int index, object? text)
+    {
+        if (lab is null || !double.TryParse(text?.ToString(), NumberStyles.Float, CultureInfo.InvariantCulture, out var value)) return;
+        var parameter = lab.Parameters[index];
+        values[index] = Math.Clamp(value, parameter.Min, parameter.Max);
+        Update();
+    }
+
+    private void Reset()
+    {
+        values = lab!.Defaults;
+        Update();
+    }
+
+    // The sounds belong to the old values: they are made again only on request.
+    private void Update()
+    {
+        result = lab!.Compute(values);
+        listening = false;
+    }
+}

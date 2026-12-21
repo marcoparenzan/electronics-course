@@ -162,5 +162,3 @@ Console.WriteLine($"3.  {1000*PI/(1000*Sqrt(0.75)):F2} ms");
 - $\zeta = 0.707$ is the flattest response.
 
 **Next:** [chapter 4.9](../09-phase-delay-and-right-half-plane-zeros/lesson.m.md) looks at what magnitude does not show.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control.

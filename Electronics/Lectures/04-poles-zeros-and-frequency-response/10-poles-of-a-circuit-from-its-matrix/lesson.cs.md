@@ -176,5 +176,3 @@ Console.WriteLine($"3.  {a2[0]:F1} {a2[1]:F1}  and  {b2[0]:F1} {b2[1]:F1}");
 - No polynomial needs to be written.
 
 **End of part 4.** Part 5 leaves linear circuits: the diode.
-
-**Further reading** (not consulted while writing this lesson). Numerical treatments of circuit analysis, for instance on the SPICE pole-zero analysis.

@@ -131,5 +131,3 @@ Console.WriteLine("3.  two: each needs a gain of 10, and with a fixed gain-bandw
 - $n$ equal stages: $f_1\sqrt{2^{1/n}-1}$.
 
 **Next:** [chapter 8.6](../06-current-mirrors-and-active-loads/lesson.m.md) replaces resistors with transistors.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

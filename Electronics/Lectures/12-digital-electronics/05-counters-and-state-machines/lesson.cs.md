@@ -181,5 +181,3 @@ Console.WriteLine("3.  one half");
 - Counter + comparator = PWM.
 
 **Next:** [chapter 12.6](../06-digital-to-analogue/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

@@ -132,5 +132,3 @@ print(f'1.  equal resistors\n2.  {100/100:.0f} kohm\n3.  R1 open, R2 a wire: gai
 - $-R_2/R_1$ and $1 + R_2/R_1$.
 
 **Next:** [chapter 10.2](../02-sum-difference-instrumentation/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

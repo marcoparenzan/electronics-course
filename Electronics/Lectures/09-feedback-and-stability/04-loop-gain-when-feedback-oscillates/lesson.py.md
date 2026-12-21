@@ -121,5 +121,3 @@ print(f'3.  1/7 = {1/7:.3f} of the final value')
 - Phase $-180°$ with $\lvert L\rvert \ge 1$: instability.
 
 **Next:** [chapter 9.5](../05-the-nyquist-criterion/lesson.m.md): deciding it from a drawing.
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

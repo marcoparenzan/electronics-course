@@ -138,5 +138,3 @@ Console.WriteLine("3.  Rd/Rs = 20");
 - One stage per term, one component per gain.
 
 **Next:** [chapter 13.9](../09-state-space/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

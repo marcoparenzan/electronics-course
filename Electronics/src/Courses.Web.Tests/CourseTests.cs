@@ -47,6 +47,21 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
     }
 
     [Fact]
+    public async Task EveryLabHasItsPage()
+    {
+        var client = app.CreateClient();
+        var list = await client.GetStringAsync("/labs");
+        foreach (var lab in Courses.Web.Labs.LabCatalog.All)
+        {
+            var url = Catalog.Find(lab.LessonId)!.Link(CourseLanguage.MatSharp, "lab");
+            Assert.Contains($"href=\"{url}\"", list);
+            var html = await client.GetStringAsync(url);
+            Assert.Contains("lab-controls", html);
+            Assert.Contains("lab-chart", html);
+        }
+    }
+
+    [Fact]
     public async Task EveryLessonOpensWithItsFiguresAndLinks()
     {
         var client = app.CreateClient();

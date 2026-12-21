@@ -173,5 +173,3 @@ print(f'3.  {1e3*0.03/di:.0f} mohm')
 - $L$ from current ripple, $C$ and ESR from voltage ripple.
 
 **Next:** [chapter 15.7](../07-simulating-switched-circuits/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

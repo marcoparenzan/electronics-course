@@ -179,4 +179,4 @@ Console.WriteLine($"3.  {1000*(1 - 0.99*0.99):F1} mH");
 
 **Next:** [chapter 3.10](../10-fourier/lesson.m.md) takes any periodic signal apart into sines.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 3, for the subject. The transformer values are made up for this lesson.
+The transformer values are made up for this lesson.

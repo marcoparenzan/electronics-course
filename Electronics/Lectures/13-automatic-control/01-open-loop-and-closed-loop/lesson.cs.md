@@ -129,5 +129,3 @@ Console.WriteLine("3.  errors of the sensor: the loop follows what it measures")
 - Disturbances are divided by $1 + $ loop gain.
 
 **Next:** [chapter 13.2](../02-modelling-a-dc-motor/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

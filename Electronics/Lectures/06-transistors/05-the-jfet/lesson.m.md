@@ -131,5 +131,3 @@ printf('3.  %.0f mA/V against %.2f\n', 1e3*id/Vt, 1e3*gm)
 - A source resistor biases it from a grounded gate.
 
 **Next:** [chapter 6.6](../06-the-mosfet/lesson.m.md): the gate behind glass.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on field-effect transistors.

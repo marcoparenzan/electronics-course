@@ -170,5 +170,3 @@ Console.WriteLine("3.  first harmonics at twice the carrier, smaller filter");
 - PWM plus LC: a sine from a DC source.
 
 **Next:** [chapter 15.14](../14-three-phase-systems/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

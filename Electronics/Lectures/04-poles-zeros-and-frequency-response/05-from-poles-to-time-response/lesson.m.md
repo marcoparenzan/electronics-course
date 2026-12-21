@@ -159,5 +159,3 @@ printf('3.  t exp(-3t)\n')
 - Zeros change the weights, not the exponentials.
 
 **Next:** [chapter 4.6](../06-bode-plots-one-pole-one-zero/lesson.m.md) draws frequency responses by hand.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to signals and systems.

@@ -147,5 +147,3 @@ Console.WriteLine($"3.  {20*Log10(1e-3/(total*Sqrt(B))):F0} dB");
 **End of part 7.** Part 8 asks how fast.
 
 **Next:** part 8, frequency limits.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

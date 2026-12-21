@@ -184,5 +184,3 @@ print('3.  the capacitors: they dominate the spread')
 - Monte Carlo shows the spread; a simulation with a real amplifier shows the limits.
 
 **Next:** part 12, digital electronics.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

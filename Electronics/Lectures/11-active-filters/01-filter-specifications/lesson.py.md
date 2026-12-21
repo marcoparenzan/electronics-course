@@ -153,5 +153,3 @@ print('3.  poles come in conjugate pairs, so one of them is left alone, on the r
 - Build as a chain of second-order sections.
 
 **Next:** [chapter 11.2](../02-butterworth-chebyshev-bessel/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

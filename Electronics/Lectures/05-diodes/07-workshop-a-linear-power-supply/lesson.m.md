@@ -173,5 +173,3 @@ printf('3.  the Zener would have to stand the whole load current when the load i
 - A linear supply is quiet and inefficient; part 15 does the opposite trade.
 
 **End of part 5.** Part 6 is about transistors.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on power supplies.

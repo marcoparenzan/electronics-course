@@ -342,4 +342,4 @@ Console.WriteLine($"3.  {wExact/3.6e6:F3} kWh, {0.30*wExact/3.6e6:F2} euro");
 
 **Next:** [chapter 1.2](../02-resistance-and-real-resistors/lesson.m.md) asks what fixes the current when the voltage is given.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The values of $e$ and of the Avogadro constant are those of the International System of Units (2019). The discharge line (7), the car and all the numbers of the exercises are made up for this lesson.
+The values of $e$ and of the Avogadro constant are those of the International System of Units (2019). The discharge line (7), the car and all the numbers of the exercises are made up for this lesson.

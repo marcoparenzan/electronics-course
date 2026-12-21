@@ -123,5 +123,3 @@ Console.WriteLine($"1.  equal resistors\n2.  {100.0/100:F0} kohm\n3.  R1 open, R
 - $-R_2/R_1$ and $1 + R_2/R_1$.
 
 **Next:** [chapter 10.2](../02-sum-difference-instrumentation/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

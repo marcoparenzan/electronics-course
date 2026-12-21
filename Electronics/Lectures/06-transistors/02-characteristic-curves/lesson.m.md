@@ -129,5 +129,3 @@ printf('3.  %.0f kohm\n', (100 + 5)/1e-3/1e3)
 - The Early effect gives a finite output resistance.
 
 **Next:** [chapter 6.3](../03-the-transistor-as-a-switch/lesson.m.md) uses the two ends.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

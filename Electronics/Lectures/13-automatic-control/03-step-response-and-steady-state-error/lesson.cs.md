@@ -177,5 +177,3 @@ Console.WriteLine("3.  grows without bound");
 - Integrators remove steady error.
 
 **Next:** [chapter 13.4](../04-root-locus/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

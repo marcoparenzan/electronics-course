@@ -137,5 +137,3 @@ Console.WriteLine("3.  50 turns per second");
 - Clarke: two axes. Park: rotating axes.
 
 **Next:** [chapter 15.16](../16-heat/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

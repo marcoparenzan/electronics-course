@@ -147,5 +147,3 @@ printf('3.  it is set by voltages, L and the on-time only\n')
 - $K = 2L/RT$ against $1-D$.
 
 **Next:** [chapter 15.6](../06-ripple-and-component-sizing/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

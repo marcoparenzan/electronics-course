@@ -167,4 +167,4 @@ Console.WriteLine($"3.  {q.Magnitude:F2} ohm at {q.Phase*180/PI:F1} degrees");
 
 **Next:** [chapter 3.4](../04-ac-analysis/lesson.m.md) gives the whole method to a computer.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The lamp and capacitor values are made up for this lesson.
+The lamp and capacitor values are made up for this lesson.

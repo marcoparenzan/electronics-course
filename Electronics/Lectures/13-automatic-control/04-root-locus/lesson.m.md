@@ -170,5 +170,3 @@ printf('3.  -7: when two go right, the third goes left\n')
 - Too much gain: instability.
 
 **Next:** [chapter 13.5](../05-the-pid-controller/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

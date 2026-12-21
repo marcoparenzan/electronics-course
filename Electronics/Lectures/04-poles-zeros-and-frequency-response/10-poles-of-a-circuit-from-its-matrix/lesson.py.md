@@ -173,5 +173,3 @@ print(f'3.  {a[0]:.1f} {a[1]:.1f}  and  {b[0]:.1f} {b[1]:.1f}')
 - No polynomial needs to be written.
 
 **End of part 4.** Part 5 leaves linear circuits: the diode.
-
-**Further reading** (not consulted while writing this lesson). Numerical treatments of circuit analysis, for instance on the SPICE pole-zero analysis.

@@ -150,5 +150,3 @@ print(f'3.  {1e6*12/57e3:.0f} uA against {1e6*I/200:.0f} uA')
 - Test a design over the spread of parts, not for one.
 
 **Next:** [chapter 6.5](../05-the-jfet/lesson.m.md): a transistor driven by voltage alone.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

@@ -144,5 +144,3 @@ printf('3.  %.1f C\n', 30 + 25/800*1000)
 - Current from light, voltage from temperature.
 
 **Next:** [chapter 16.4](../04-strings-shading-bypass-diodes/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

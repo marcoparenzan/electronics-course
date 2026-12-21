@@ -212,5 +212,3 @@ Console.WriteLine("3.  the magnetising current must return to zero, or the core 
 - Flyback: $nD/(1-D)$. Forward: $nD$.
 
 **Next:** [chapter 15.11](../11-half-bridge-and-h-bridge/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

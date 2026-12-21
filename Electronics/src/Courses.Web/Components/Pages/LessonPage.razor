@@ -35,6 +35,9 @@ else
                 @if (lesson.Id == "2.3")
                 {
                     <a href="@lesson.Link(Language, "theory")" aria-current="@(ActiveView == "theory" ? "page" : null)">Theory</a>
+                }
+                @if (LabCatalog.For(lesson.Id) is not null)
+                {
                     <a href="@lesson.Link(Language, "lab")" aria-current="@(ActiveView == "lab" ? "page" : null)"><CourseIcon Name="lab" /> Lab</a>
                 }
                 <a href="@lesson.Link(Language, "notebook")" aria-current="@(ActiveView == "notebook" ? "page" : null)"><CourseIcon Name="notebook" /> Notebook</a>
@@ -52,7 +55,7 @@ else
                     <article class="prose">@((MarkupString)(Theory ?? ""))</article>
                     break;
                 case "lab":
-                    <RcLab @rendermode="InteractiveServer" />
+                    <LabPanel @key="lesson.Id" LessonId="@lesson.Id" @rendermode="InteractiveServer" />
                     break;
                 case "notebook":
                     <NotebookPanel @key="(lesson.Id, Language)" LessonId="@lesson.Id" Lang="@Language.Key" @rendermode="InteractiveServer" />
@@ -111,7 +114,8 @@ else
         ActiveView = View switch
         {
             "notebook" => "notebook",
-            "theory" or "lab" when lesson.Id == "2.3" => View,
+            "theory" when lesson.Id == "2.3" => View,
+            "lab" when LabCatalog.For(lesson.Id) is not null => View,
             _ => "lesson"
         };
 

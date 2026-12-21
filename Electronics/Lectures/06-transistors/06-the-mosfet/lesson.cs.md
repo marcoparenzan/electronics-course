@@ -126,5 +126,3 @@ Console.WriteLine($"3.  {1e3*Sqrt(2*k*10e-3):F0} mA/V");
 - Insulated gate: no DC current, only charge.
 
 **Next:** [chapter 6.7](../07-mosfet-switch-and-cmos-inverter/lesson.m.md): switching.
-
-**Further reading** (not consulted while writing this lesson). Any text on semiconductor devices or digital circuits.

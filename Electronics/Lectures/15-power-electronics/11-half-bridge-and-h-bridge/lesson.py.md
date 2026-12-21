@@ -169,5 +169,3 @@ print(f'3.  {2*td*100e3*V:.1f} V')
 - H bridge: $(2D-1)V$; dead time costs $2t_dV/T$.
 
 **Next:** [chapter 15.12](../12-pulse-width-modulation/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

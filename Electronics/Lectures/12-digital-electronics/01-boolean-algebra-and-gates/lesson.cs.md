@@ -144,5 +144,3 @@ Console.WriteLine("3.  NOR(a, a)");
 - NAND is universal.
 
 **Next:** [chapter 12.2](../02-gates-from-transistors/lesson.m.md) builds the gate.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

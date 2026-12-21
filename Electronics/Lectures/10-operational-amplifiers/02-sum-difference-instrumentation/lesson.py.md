@@ -157,5 +157,3 @@ print(f'3.  {2*49.5e3/499:.0f} ohm')
 - The instrumentation amplifier puts gain before the subtraction.
 
 **Next:** [chapter 10.3](../03-integrator-and-differentiator/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

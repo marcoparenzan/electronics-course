@@ -143,5 +143,3 @@ print('3.  a small capacitor makes a large one, and places a very low dominant p
 - The cascode cures it.
 
 **Next:** [chapter 8.4](../04-open-circuit-time-constants/lesson.m.md): estimating bandwidth by hand.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

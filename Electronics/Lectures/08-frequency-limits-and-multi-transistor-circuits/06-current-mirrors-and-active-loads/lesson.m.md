@@ -140,5 +140,3 @@ printf('3.  gm grows with the current as much as ro falls\n')
 - Active loads turn $r_o$ into gain.
 
 **Next:** [chapter 8.7](../07-the-differential-pair/lesson.m.md): the input stage of every op-amp.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

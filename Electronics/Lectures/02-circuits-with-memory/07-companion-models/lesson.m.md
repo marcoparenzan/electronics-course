@@ -279,4 +279,4 @@ printf('3.  first peak at %.1f us instead of %.1f us\n', 1e6*two.t(b), 1e6*r.t(a
 
 **End of part 2.** Part 3 treats sine waves, where all of this becomes algebra with complex numbers.
 
-**Further reading** (not consulted while writing this lesson). Companion models are the method of the SPICE family of simulators; the derivation and code are written for this lesson.
+Companion models are the method of the SPICE family of simulators; the derivation and code are written for this lesson.

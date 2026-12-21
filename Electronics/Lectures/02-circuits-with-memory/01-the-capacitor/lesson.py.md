@@ -220,4 +220,4 @@ print(f'3.  {1000*1e-6*5*2*np.pi*1000:.1f} mA')
 
 **Next:** [chapter 2.2](../02-the-inductor/lesson.m.md) does the same with the roles of voltage and current exchanged.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The camera is a typical example, not a specific model.
+The camera is a typical example, not a specific model.

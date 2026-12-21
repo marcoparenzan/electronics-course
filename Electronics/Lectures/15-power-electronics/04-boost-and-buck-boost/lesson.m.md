@@ -162,5 +162,3 @@ printf('3.  0.5\n')
 - Boost: $1/(1-D)$; buck-boost: $-D/(1-D)$; losses set the limit.
 
 **Next:** [chapter 15.5](../05-discontinuous-conduction/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

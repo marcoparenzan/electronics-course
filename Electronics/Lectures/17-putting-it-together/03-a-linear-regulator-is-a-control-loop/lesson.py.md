@@ -209,5 +209,3 @@ print(f'3.  {100*12/18:.0f} %')
 - A regulator is a feedback loop: judge it by its margin.
 
 **Next:** [chapter 17.4](../04-photovoltaic-plant-part-1/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). B. Cordell, *Designing Audio Power Amplifiers*, McGraw-Hill, 2011.

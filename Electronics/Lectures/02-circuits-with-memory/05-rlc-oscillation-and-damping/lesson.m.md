@@ -197,4 +197,4 @@ printf('3.  peak %.2f V\n', max(sim.v(strcmp('c', sim.nodes), :)))
 
 **Next:** [chapter 2.6](../06-integrating-in-time/lesson.m.md) opens the black box of `ode45` and of the simulator.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The line values are typical orders of size, chosen for this lesson.
+The line values are typical orders of size, chosen for this lesson.

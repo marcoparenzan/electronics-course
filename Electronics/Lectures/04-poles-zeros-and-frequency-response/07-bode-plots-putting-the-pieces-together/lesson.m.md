@@ -147,5 +147,3 @@ printf('3.  %.2f dB\n', 20*log10(abs(10/(1 + 10j))))
 - Sketch first, compute second.
 
 **Next:** [chapter 4.8](../08-second-order-systems/lesson.m.md) takes the complex pair that lines cannot follow.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control or to filter design.

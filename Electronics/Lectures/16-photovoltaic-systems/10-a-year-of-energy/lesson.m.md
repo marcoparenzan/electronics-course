@@ -164,5 +164,3 @@ printf('3.  colder cells\n')
 - Sum hours, account for every loss.
 
 **Next:** [chapter 16.11](../11-storage-and-self-consumption/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

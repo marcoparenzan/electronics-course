@@ -146,5 +146,3 @@ print(f'3.  they are in parallel with the large resistance of the base: {50:.0f}
 - $R_{out}$ is the source resistance divided by $\beta+1$, plus $1/g_m$.
 
 **Next:** [chapter 7.5](../05-common-base-and-cascode/lesson.m.md) grounds the base instead.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

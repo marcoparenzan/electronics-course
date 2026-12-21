@@ -161,5 +161,3 @@ Console.WriteLine($"3.  {100*2e-3/(4*Vt):F1}%");
 - Distortion grows in proportion to the amplitude.
 
 **Next:** [chapter 5.7](../07-workshop-a-linear-power-supply/lesson.m.md) builds a power supply.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics, on small-signal models.

@@ -133,5 +133,3 @@ Console.WriteLine($"3.  {99*Rs/1e3:F0} kohm");
 - Buffers trade voltage gain for drive.
 
 **Next:** [chapter 7.2](../02-common-emitter/lesson.m.md) builds a real one.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

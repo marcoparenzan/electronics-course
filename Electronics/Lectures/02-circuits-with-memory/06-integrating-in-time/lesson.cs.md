@@ -253,4 +253,4 @@ Console.WriteLine($"3.  factor {GFe(1):G6}: the voltage reaches zero in one step
 
 **Next:** [chapter 2.7](../07-companion-models/lesson.m.md) turns a capacitor into a resistor and a source, and the simulator of part 1 learns time.
 
-**Further reading** (not consulted while writing this lesson). The three methods are standard numerical analysis; their use in circuit simulation follows the SPICE family of programs. The code is written for this lesson.
+The three methods are standard numerical analysis; their use in circuit simulation follows the SPICE family of programs. The code is written for this lesson.

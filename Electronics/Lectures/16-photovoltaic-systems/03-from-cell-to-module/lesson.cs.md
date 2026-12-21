@@ -159,5 +159,3 @@ Console.WriteLine($"3.  {30 + 25.0/800*1000:F1} C");
 - Current from light, voltage from temperature.
 
 **Next:** [chapter 16.4](../04-strings-shading-bypass-diodes/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

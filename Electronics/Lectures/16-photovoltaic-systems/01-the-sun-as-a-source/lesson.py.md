@@ -142,5 +142,3 @@ print(f'3.  {100*(1 - year[0]/best):.1f} % less than the best tilt')
 - Geometry gives the angle, the atmosphere the strength.
 
 **Next:** [chapter 16.2](../02-the-solar-cell/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

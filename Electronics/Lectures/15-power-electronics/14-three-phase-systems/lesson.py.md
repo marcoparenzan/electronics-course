@@ -140,5 +140,3 @@ print(f'3.  {400*np.sqrt(2):.0f} V')
 - Three phases: constant power, $\sqrt3$ between lines.
 
 **Next:** [chapter 15.15](../15-clarke-park-and-space-vectors/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

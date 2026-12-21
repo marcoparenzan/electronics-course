@@ -148,5 +148,3 @@ printf('3.  %.0f MHz\n', M(1)*true_fH/1e6)
 - The biggest term is the one to reduce.
 
 **Next:** [chapter 8.5](../05-multistage-amplifiers/lesson.m.md) puts stages in series.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

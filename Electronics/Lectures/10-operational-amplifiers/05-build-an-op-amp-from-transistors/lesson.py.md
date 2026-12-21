@@ -186,5 +186,3 @@ print(f'3.  about {1e9*100e-6/150:.0f} nA')
 - The simulator confirms the estimates.
 
 **Next:** [chapter 10.6](../06-dc-errors/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

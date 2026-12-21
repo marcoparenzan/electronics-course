@@ -164,5 +164,3 @@ print(f'3.  {1000*np.pi/(1000*np.sqrt(0.75)):.2f} ms')
 - $\zeta = 0.707$ is the flattest response.
 
 **Next:** [chapter 4.9](../09-phase-delay-and-right-half-plane-zeros/lesson.m.md) looks at what magnitude does not show.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control.

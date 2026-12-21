@@ -366,4 +366,4 @@ Console.WriteLine($"3.  {R3:G6} ohm, from {3300*0.99/(R3*1.01):F3} to {3300*1.01
 
 **Next:** [chapter 1.3](../03-kirchhoffs-two-laws/lesson.m.md) connects more than two components, and needs two laws to keep track of them.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapters 2 and 3, for the subject. The E series are those of the standard IEC 60063. The resistivity of copper is the usual handbook value at 20 °C. The sensor, its limits and the tolerances of the supply are made up for this lesson.
+The E series are those of the standard IEC 60063. The resistivity of copper is the usual handbook value at 20 °C. The sensor, its limits and the tolerances of the supply are made up for this lesson.

@@ -183,5 +183,3 @@ Console.WriteLine("3.  it credits to its step a change due to the sun");
 - MPPT: hill climbing on the power curve.
 
 **Next:** [chapter 16.6](../06-batteries/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

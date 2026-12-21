@@ -186,5 +186,3 @@ printf('3.  %.0f\n', d5/0.95/5000)
 - Storage shifts energy within a day, not across seasons.
 
 **Next:** part 17, putting it together.
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

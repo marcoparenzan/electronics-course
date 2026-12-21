@@ -160,5 +160,3 @@ printf('3.  %.2f ms\n', 1000*pi/(1000*sqrt(0.75)))
 - $\zeta = 0.707$ is the flattest response.
 
 **Next:** [chapter 4.9](../09-phase-delay-and-right-half-plane-zeros/lesson.m.md) looks at what magnitude does not show.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control.

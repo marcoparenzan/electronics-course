@@ -172,5 +172,3 @@ print(f'3.  {1/K:.2f} s: the pole is at z = 0')
 - The hold costs phase.
 
 **Next:** [chapter 13.13](../13-digital-control/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

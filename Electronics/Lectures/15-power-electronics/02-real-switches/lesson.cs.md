@@ -145,5 +145,3 @@ Console.WriteLine("3.  high voltage, high current, moderate frequency");
 - Conduction grows with current, switching with frequency.
 
 **Next:** [chapter 15.3](../03-the-buck-converter/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

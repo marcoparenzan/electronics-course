@@ -166,5 +166,3 @@ print('3.  yes: zero at -5 and pole at -10 are both on the left')
 - Group delay is the slope of the phase.
 
 **Next:** [chapter 4.10](../10-poles-of-a-circuit-from-its-matrix/lesson.m.md) gets the poles straight from the circuit matrix.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control or to signals and systems.

@@ -171,5 +171,3 @@ print(f'3.  {1000*(V - 2*v2)/R:.3f} mA')
 - Alternating between the two equations converges here.
 
 **Next:** [chapter 5.3](../03-newtons-method/lesson.m.md) solves any circuit with diodes.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on diodes.

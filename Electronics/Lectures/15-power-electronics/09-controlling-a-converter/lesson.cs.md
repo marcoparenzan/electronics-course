@@ -151,5 +151,3 @@ Console.WriteLine($"3.  the current stops at {imax:G6} A, the voltage collapses,
 - Cascade control: inside fast, outside slow.
 
 **Next:** [chapter 15.10](../10-isolated-converters/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

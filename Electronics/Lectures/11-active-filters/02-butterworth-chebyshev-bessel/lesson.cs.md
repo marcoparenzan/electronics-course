@@ -172,5 +172,3 @@ Console.WriteLine("3.  Bessel: the pulse shape matters");
 - Sharpness in frequency is paid in time.
 
 **Next:** [chapter 11.3](../03-sallen-key/lesson.m.md) builds them.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

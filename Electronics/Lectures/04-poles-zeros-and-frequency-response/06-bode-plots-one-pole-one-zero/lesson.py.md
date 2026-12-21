@@ -146,5 +146,3 @@ print(f'3.  +{np.angle(1+1j)*180/np.pi:.0f} degrees')
 - Error at the corner: 3 dB.
 
 **Next:** [chapter 4.7](../07-bode-plots-putting-the-pieces-together/lesson.m.md) adds several of these.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control or to filter design.

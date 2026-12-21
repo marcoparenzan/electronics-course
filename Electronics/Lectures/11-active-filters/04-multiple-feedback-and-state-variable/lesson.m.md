@@ -155,5 +155,3 @@ printf('3.  at s = +- j w0: the low-pass and high-pass cancel\n')
 - State variable: integrators solve the differential equation.
 
 **Next:** [chapter 11.5](../05-sensitivity/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

@@ -243,5 +243,3 @@ Console.WriteLine("3.  diode, converter, loop and Fourier: the threads of the wh
 - Each model is checked against a finer one, and the coarsest against data.
 
 **End of the course.** Back to the [plan of the course](../../../PLAN.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

@@ -177,5 +177,3 @@ Console.WriteLine($"3.  {Vt*Log(100*NA*ND/(ni*ni)):F3} V");
 - Its width, and so its capacitance, follows the applied voltage.
 
 **Next:** [chapter 5.2](../02-the-diode-equation-and-the-load-line/lesson.m.md) gives the current.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on semiconductors; any text on semiconductor devices.

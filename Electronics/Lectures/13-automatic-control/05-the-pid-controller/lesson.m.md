@@ -161,5 +161,3 @@ printf('3.  Kd N = %d\n', 2*N)
 - P: present, I: past, D: trend.
 
 **Next:** [chapter 13.6](../06-tuning-a-pid/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

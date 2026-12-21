@@ -143,5 +143,3 @@ Console.WriteLine($"3.  {100.0/6:F1} W");
 - Mechanics shows up as a resonant circuit.
 
 **Next:** [chapter 14.6](../06-tone-controls/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

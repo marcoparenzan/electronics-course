@@ -130,5 +130,3 @@ printf('3.  T below %.0f ms\n', 1e3*2/100)
 - Check the radius of the poles.
 
 **Next:** [chapter 13.12](../12-frequency-response-of-discrete-systems/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

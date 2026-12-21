@@ -177,4 +177,4 @@ printf('3.  %.1f V\n', Qx)
 
 **Next:** [chapter 3.7](../07-decibels-and-logarithmic-scales/lesson.m.md) gives a scale on which such curves become readable.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The radio numbers are made up for this lesson.
+The radio numbers are made up for this lesson.

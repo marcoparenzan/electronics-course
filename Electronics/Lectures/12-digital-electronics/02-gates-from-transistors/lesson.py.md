@@ -197,5 +197,3 @@ print('3.  its series transistors are the n-channel ones, which have the higher 
 - Speed is current over capacitance.
 
 **Next:** [chapter 12.3](../03-combinational-circuits/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

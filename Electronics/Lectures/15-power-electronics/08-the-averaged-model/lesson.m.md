@@ -150,5 +150,3 @@ printf('3.  its switch connects the source to the output filter directly\n')
 - Average the states; linearise; watch for the RHP zero.
 
 **Next:** [chapter 15.9](../09-controlling-a-converter/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

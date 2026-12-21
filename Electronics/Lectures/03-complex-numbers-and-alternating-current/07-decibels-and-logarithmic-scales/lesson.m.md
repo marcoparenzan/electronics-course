@@ -156,5 +156,3 @@ printf('3.  %.2f dB\n', -20*log10(1600/100))
 - On log axes a power law is a straight line; a first-order low-pass falls 20 dB per decade.
 
 **Next:** [chapter 3.8](../08-real-components-over-frequency/lesson.m.md) shows that real parts are not the ideal ones.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject.

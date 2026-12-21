@@ -138,5 +138,3 @@ printf('3.  %.1f mA/V\n', 1e3*al*2e-3/(2*Vt))
 - The tail sets the rejection.
 
 **Next:** [chapter 8.8](../08-output-stages/lesson.m.md): delivering power.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

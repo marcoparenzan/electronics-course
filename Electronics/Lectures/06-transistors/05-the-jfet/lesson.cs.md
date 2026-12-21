@@ -130,5 +130,3 @@ Console.WriteLine($"3.  {1e3*drainCurrent/Vt:F0} mA/V against {1e3*gm:F2}");
 - A source resistor biases it from a grounded gate.
 
 **Next:** [chapter 6.6](../06-the-mosfet/lesson.m.md): the gate behind glass.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on field-effect transistors.

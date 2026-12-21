@@ -135,5 +135,3 @@ printf('3.  %.1f\n', 1 + gm*220)
 - Input resistance rises, gain spread falls.
 
 **Next:** [chapter 7.4](../04-the-emitter-follower/lesson.m.md) takes the output from the emitter.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

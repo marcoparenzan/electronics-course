@@ -170,5 +170,3 @@ Console.WriteLine($"3.  {d.Real:G6}{d.Imaginary:+0.######;-0.######}j, that is 2
 - Sums become sums of arrows, derivatives become a factor $j\omega$.
 
 **Next:** [chapter 3.3](../03-impedance/lesson.m.md) puts capacitors and inductors under one law.
-
-**Further reading** (not consulted while writing this lesson). Standard mathematics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the use in circuits.

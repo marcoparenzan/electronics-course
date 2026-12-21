@@ -232,5 +232,3 @@ print(f'3.  less loop gain at high audio frequencies, and the VAS cannot charge 
 - Margin, distortion, noise, heat: the four checks before building.
 
 **Next:** [chapter 17.3](../03-a-linear-regulator-is-a-control-loop/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). B. Cordell, *Designing Audio Power Amplifiers*, McGraw-Hill, 2011.

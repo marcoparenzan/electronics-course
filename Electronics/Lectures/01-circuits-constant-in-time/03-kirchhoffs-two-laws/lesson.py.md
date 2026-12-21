@@ -236,4 +236,4 @@ print(f'3.  n0 = {n0:.2f}, so {int(n0)} lamps')
 
 **Next:** [chapter 1.4](../04-series-parallel-voltage-divider/lesson.m.md) finds the shortcuts for the two most common connections, and the trap in the most common circuit of all.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The values of the car circuit are round numbers chosen for this lesson.
+The values of the car circuit are round numbers chosen for this lesson.

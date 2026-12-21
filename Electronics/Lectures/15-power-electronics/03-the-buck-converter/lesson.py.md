@@ -160,5 +160,3 @@ print(f'3.  L and C form a lightly damped resonance, Q = {R*np.sqrt(C/L):.1f}')
 - Balance of volt-seconds and of charge.
 
 **Next:** [chapter 15.4](../04-boost-and-buck-boost/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

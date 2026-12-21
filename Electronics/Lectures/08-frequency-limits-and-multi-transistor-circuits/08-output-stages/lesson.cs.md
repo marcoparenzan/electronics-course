@@ -148,5 +148,3 @@ Console.WriteLine($"3.  at 2 Vs/pi = {2*12/PI:F1} V");
 **End of part 8.** Part 9 puts feedback to work.
 
 **Next:** part 9, feedback and stability.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

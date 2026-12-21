@@ -209,5 +209,3 @@ printf('3.  to keep the string current steady while the inductor current ripples
 - Check the fast model, then trust the slow one.
 
 **Next:** [chapter 17.5](../05-photovoltaic-plant-part-2/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

@@ -133,5 +133,3 @@ printf('3.  harmonics must stay below fs/2: %d Hz is inside\n', 11*f0)
 - dB SPL, octaves, harmonics.
 
 **Next:** [chapter 14.2](../02-from-fourier-to-the-fft/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

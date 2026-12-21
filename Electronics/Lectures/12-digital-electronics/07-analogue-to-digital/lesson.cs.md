@@ -171,5 +171,3 @@ Console.WriteLine($"3.  {(62 - 1.76)/6.02:F1}");
 - SAR: $N$ steps; flash: $2^N-1$ comparators.
 
 **Next:** part 13, automatic control.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

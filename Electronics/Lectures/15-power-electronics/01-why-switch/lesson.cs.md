@@ -135,5 +135,3 @@ Console.WriteLine("3.  it loses even more, and the output moves with the load");
 - Switch plus filter: voltage conversion without inherent loss.
 
 **Next:** [chapter 15.2](../02-real-switches/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

@@ -160,5 +160,3 @@ printf('3.  %.1f ohm\n', 2*sqrt(L/C))
 - $\sigma$ says how fast it dies, $\omega$ how fast it swings.
 
 **Next:** [chapter 4.2](../02-the-laplace-transform/lesson.m.md) uses $e^{st}$ to turn differential equations into algebra.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on transients; any introduction to signals and systems.

@@ -38,6 +38,10 @@ A run is stopped after 300 seconds; `Course__TimeoutSeconds` changes the limit.
 
 Tailwind CSS 4 scans the Razor components and compiles `wwwroot/app.css` from `tailwind.css`. The generated CSS is included in Git, so running or publishing the .NET app requires no Node.js. From `src/Courses.Web`, install the pinned packages with `npm ci`, then use `npm run build:css` before committing a style change. Use `npm run watch:css` while editing.
 
+## Labs
+
+Some lessons have a **Lab** tab: sliders that redraw charts as they move, listed at `/labs`. The site computes them itself (`Courses.Web/Labs`), with no notebook and no kernel, so they also work where **Run all** is off. To add one, add a `Lab` to `LabCatalog`: the lesson it belongs to, its sliders and a function that returns charts, values and, if wanted, sounds. `LabTests` computes every lab at the ends of its sliders.
+
 ## Published site
 
 The course is at <https://electronics-marcoparenzan.azurewebsites.net> (Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is on there: any visitor can run the notebooks of the course (not code of their own), one at a time, on the CPU of the plan. The deployed site carries its own JupyterSharp with the MatSharp, PySharp and C# kernels in the `jupytersharp` folder, set with the app settings `Course__EnableExecution=true` and `Course__JupyterSharp=jupytersharp\JupyterSharp.Cli.exe`. Set `Course__EnableExecution=false` to turn it off.

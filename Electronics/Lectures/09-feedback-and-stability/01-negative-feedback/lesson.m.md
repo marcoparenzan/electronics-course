@@ -125,5 +125,3 @@ printf('3.  positive feedback: the denominator 1 - A beta; for A beta >= 1 there
 - Sensitivity divided by $1 + T$.
 
 **Next:** [chapter 9.2](../02-the-four-feedback-topologies/lesson.m.md): what feedback does to the resistances.
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

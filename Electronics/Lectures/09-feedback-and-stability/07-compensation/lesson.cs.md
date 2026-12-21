@@ -165,5 +165,3 @@ Console.WriteLine($"1.  {gm1/Cc/(2*PI*1e6):F1} MHz\n2.  10 pF\n3.  {gm2/Cc/(2*PI
 **End of part 9.** Part 10 is the operational amplifier.
 
 **Next:** part 10, operational amplifiers.
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

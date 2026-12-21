@@ -125,5 +125,3 @@ print(f'3.  {200 + 600*1.5:.0f} Hz')
 - Frames, windows, FFT, picture.
 
 **Next:** [chapter 14.5](../05-microphones-loudspeakers-crossovers/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

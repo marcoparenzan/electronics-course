@@ -137,5 +137,3 @@ printf('3.  +%.0f degrees\n', angle(1+1j)*180/pi)
 - Error at the corner: 3 dB.
 
 **Next:** [chapter 4.7](../07-bode-plots-putting-the-pieces-together/lesson.m.md) adds several of these.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control or to filter design.

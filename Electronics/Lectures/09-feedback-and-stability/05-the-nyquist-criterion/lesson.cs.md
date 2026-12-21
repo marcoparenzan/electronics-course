@@ -126,5 +126,3 @@ Console.WriteLine("3.  yes: |L| <= 0.5, the curve can never reach -1");
 - Stability margin is the distance from $-1$.
 
 **Next:** [chapter 9.6](../06-gain-margin-and-phase-margin/lesson.m.md) measures that distance.
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

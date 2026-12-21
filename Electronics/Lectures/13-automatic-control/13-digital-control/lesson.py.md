@@ -184,5 +184,3 @@ print('3.  without it the gain Kd/T multiplies the noise of the converter')
 - Three lines of code; the sampling period is a design choice.
 
 **Next:** part 14, sound, spectrum and equalisation.
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

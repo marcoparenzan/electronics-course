@@ -169,5 +169,3 @@ print('3.  s R C / (s^2 L C + s R C + 1)')
 - Cascaded sections load each other: solve the whole circuit.
 
 **Next:** [chapter 4.4](../04-poles-and-zeros/lesson.m.md) reads the circuit from the roots of those polynomials.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to signals and systems; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

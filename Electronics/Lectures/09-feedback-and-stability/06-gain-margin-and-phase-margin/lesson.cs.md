@@ -129,5 +129,3 @@ Console.WriteLine($"1.  K = 2\n2.  omega_c Td radians\n3.  {PM*PI/180/w[kc]:F2} 
 - Aim for 45° to 60°.
 
 **Next:** [chapter 9.7](../07-compensation/lesson.m.md): how to get the margin.
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

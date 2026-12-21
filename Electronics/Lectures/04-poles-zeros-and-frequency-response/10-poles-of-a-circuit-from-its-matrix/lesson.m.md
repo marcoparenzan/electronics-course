@@ -171,5 +171,3 @@ printf('3.  %.1f %.1f  and  %.1f %.1f\n', a, b)
 - No polynomial needs to be written.
 
 **End of part 4.** Part 5 leaves linear circuits: the diode.
-
-**Further reading** (not consulted while writing this lesson). Numerical treatments of circuit analysis, for instance on the SPICE pole-zero analysis.

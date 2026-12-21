@@ -140,5 +140,3 @@ printf('3.  the signal passes straight through C_mu, in the other direction: the
 - $f_T = g_m/2\pi(C_\pi + C_\mu)$.
 
 **Next:** [chapter 8.3](../03-the-miller-effect/lesson.m.md): why 4 pF can matter more than 60.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

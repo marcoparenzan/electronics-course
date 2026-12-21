@@ -159,4 +159,4 @@ Console.WriteLine($"3.  {atResonance/1e6:F2} Mohm (approximation {L/(Rw*Cp)/1e6:
 
 **Next:** [chapter 3.9](../09-coupled-inductors-and-transformers/lesson.m.md) lets two coils share their flux.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 3, for the subject. The parasitic values are typical orders of size chosen for this lesson.
+The parasitic values are typical orders of size chosen for this lesson.

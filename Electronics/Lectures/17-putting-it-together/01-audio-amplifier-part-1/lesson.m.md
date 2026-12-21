@@ -185,5 +185,3 @@ printf('3.  a Darlington output stage (chapter 6)\n')
 - Specify, split into stages, set the operating point, check at full power.
 
 **Next:** [chapter 17.2](../02-audio-amplifier-part-2/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). B. Cordell, *Designing Audio Power Amplifiers*, McGraw-Hill, 2011.

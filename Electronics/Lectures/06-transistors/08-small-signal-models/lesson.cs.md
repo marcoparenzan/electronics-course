@@ -132,5 +132,3 @@ Console.WriteLine($"3.  gm grows and ro falls in the same proportion: the produc
 - The linear model turns part 3 on transistor circuits.
 
 **Next:** [chapter 6.9](../09-transistors-in-the-simulator/lesson.m.md) writes them into our simulator.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

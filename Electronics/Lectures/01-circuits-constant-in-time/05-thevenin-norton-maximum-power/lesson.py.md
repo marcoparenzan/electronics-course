@@ -271,4 +271,4 @@ print(f'3.  {Rt:.3f} ohm; (5) gives {5.1**2/(4*Rt):.0f} W at {5.1/(2*Rt):.0f} A,
 
 **Next:** [chapter 1.6](../06-linearity-superposition-controlled-sources/lesson.m.md) uses linearity once more, and meets the component that makes amplifiers possible.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The measurements of the battery are made up for this lesson.
+The measurements of the battery are made up for this lesson.

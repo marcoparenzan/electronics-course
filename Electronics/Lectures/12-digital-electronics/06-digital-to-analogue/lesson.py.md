@@ -155,5 +155,3 @@ print('3.  R, whatever the code')
 - DNL below $-1$ means non-monotonic.
 
 **Next:** [chapter 12.7](../07-analogue-to-digital/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

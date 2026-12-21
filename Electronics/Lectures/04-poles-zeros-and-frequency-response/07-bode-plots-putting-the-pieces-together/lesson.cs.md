@@ -153,5 +153,3 @@ Console.WriteLine($"3.  {Db(10/new Complex(1, 10)):F2} dB");
 - Sketch first, compute second.
 
 **Next:** [chapter 4.8](../08-second-order-systems/lesson.m.md) takes the complex pair that lines cannot follow.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to control or to filter design.

@@ -197,5 +197,3 @@ Console.WriteLine("3.  two flip-flops in series give the first one a whole perio
 - Setup and hold keep the loop away from balance.
 
 **Next:** [chapter 12.5](../05-counters-and-state-machines/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

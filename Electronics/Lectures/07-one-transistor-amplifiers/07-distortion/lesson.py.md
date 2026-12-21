@@ -144,5 +144,3 @@ print('3.  its characteristic is symmetric, so even terms cancel')
 - Feedback reduces them.
 
 **Next:** [chapter 7.8](../08-noise/lesson.m.md): what comes out with no signal at all.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

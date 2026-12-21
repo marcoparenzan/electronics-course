@@ -1,0 +1,21 @@
+@page "/labs"
+@inject CourseCatalog Catalog
+
+<PageTitle>Labs · Electronics</PageTitle>
+
+<section class="mx-auto max-w-7xl px-4 py-12 sm:px-8">
+    <p class="eyebrow">Electronics</p>
+    <h1 class="mt-2 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">Labs</h1>
+    <p class="mt-4 text-lg text-slate-600">Move a value and see what changes. Each lab belongs to a lesson.</p>
+    <ul class="lab-list">
+        @foreach (var lab in LabCatalog.All)
+        {
+            var lesson = Catalog.Find(lab.LessonId)!;
+            <li>
+                <a href="@lesson.Link(CourseLanguage.MatSharp, "lab")">@lab.Title</a>
+                <span>@lab.Intro</span>
+                <small>Lesson @lesson.Id · @lesson.Title</small>
+            </li>
+        }
+    </ul>
+</section>

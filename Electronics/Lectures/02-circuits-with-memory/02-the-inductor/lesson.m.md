@@ -170,4 +170,4 @@ printf('3.  %.2f A\n', sqrt(1000e-6*10^2/10e-3))
 
 **Next:** [chapter 2.3](../03-rc-time-constant/lesson.m.md) puts a resistor next to the capacitor, and time appears in the answer.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The ignition values are round numbers chosen for this lesson.
+The ignition values are round numbers chosen for this lesson.

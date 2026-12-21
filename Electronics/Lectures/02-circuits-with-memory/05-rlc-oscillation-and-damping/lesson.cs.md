@@ -195,4 +195,4 @@ Console.WriteLine($"3.  peak {damped.NodeVoltages["c"].Max():F2} V");
 
 **Next:** [chapter 2.6](../06-integrating-in-time/lesson.m.md) opens the black box of `Ode` and of the simulator.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The line values are typical orders of size, chosen for this lesson.
+The line values are typical orders of size, chosen for this lesson.

@@ -312,4 +312,4 @@ Console.WriteLine($"3.  first peak at {1e6*two.T[second]:F1} us instead of {1e6*
 
 **End of part 2.** Part 3 treats sine waves, where all of this becomes algebra with complex numbers.
 
-**Further reading** (not consulted while writing this lesson). Companion models are the method of the SPICE family of simulators; the derivation and code are written for this lesson.
+Companion models are the method of the SPICE family of simulators; the derivation and code are written for this lesson.

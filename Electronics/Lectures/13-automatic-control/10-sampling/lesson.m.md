@@ -142,5 +142,3 @@ printf('3.  its rotation is above half the frame rate: it aliases to a negative 
 - Filter below $f_s/2$, then sample.
 
 **Next:** [chapter 13.11](../11-discretisation/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

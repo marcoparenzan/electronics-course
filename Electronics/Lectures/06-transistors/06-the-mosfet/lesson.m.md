@@ -129,5 +129,3 @@ printf('3.  %.0f mA/V\n', 1e3*sqrt(2*k*10e-3))
 - Insulated gate: no DC current, only charge.
 
 **Next:** [chapter 6.7](../07-mosfet-switch-and-cmos-inverter/lesson.m.md): switching.
-
-**Further reading** (not consulted while writing this lesson). Any text on semiconductor devices or digital circuits.

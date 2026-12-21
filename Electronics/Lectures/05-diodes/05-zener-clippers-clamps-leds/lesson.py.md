@@ -189,5 +189,3 @@ print(f'3.  {1000*VZ*(12 - VZ)/RS:.0f} mW')
 - An LED is set by its series resistor.
 
 **Next:** [chapter 5.6](../06-small-signals/lesson.m.md) treats a diode as a resistor, for small changes.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on diode circuits.

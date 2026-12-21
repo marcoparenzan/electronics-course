@@ -123,5 +123,3 @@ printf('3.  about SR tau = %.2f V at the output\n', SR*tau)
 - Small signals: $GBW/G$. Large: $SR/2\pi V_p$.
 
 **Next:** [chapter 10.8](../08-comparators-and-the-schmitt-trigger/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

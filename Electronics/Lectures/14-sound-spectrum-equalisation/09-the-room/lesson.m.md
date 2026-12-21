@@ -149,5 +149,3 @@ printf('3.  the sweep puts much more energy into the room: better signal to nois
 - $y = x * h$; measure $h$, understand before correcting.
 
 **Next:** part 15, power electronics.
-
-**Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

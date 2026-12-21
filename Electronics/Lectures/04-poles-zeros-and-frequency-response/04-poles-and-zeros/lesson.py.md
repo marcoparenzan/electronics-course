@@ -187,5 +187,3 @@ print(f'3.  near 10 rad/s, about {10/(2*np.pi):.2f} Hz')
 - Poles of a passive circuit lie in the left half plane.
 
 **Next:** [chapter 4.5](../05-from-poles-to-time-response/lesson.m.md) reads the time response from the poles.
-
-**Further reading** (not consulted while writing this lesson). Any introduction to signals and systems or to filter design.

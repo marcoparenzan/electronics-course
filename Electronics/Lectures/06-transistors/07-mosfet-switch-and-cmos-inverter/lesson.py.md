@@ -146,5 +146,3 @@ print(f'3.  {1e6*2e-15*1**2*1e9*0.1:.1f} W')
 - Dynamic power $CV^2f$.
 
 **Next:** [chapter 6.8](../08-small-signal-models/lesson.m.md) linearises all three transistors.
-
-**Further reading** (not consulted while writing this lesson). Any text on digital integrated circuits.

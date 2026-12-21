@@ -162,5 +162,3 @@ printf('3.  the time constant doubles, the final speed does not change\n')
 - Every physical plant can be written as an equivalent circuit.
 
 **Next:** [chapter 13.3](../03-step-response-and-steady-state-error/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

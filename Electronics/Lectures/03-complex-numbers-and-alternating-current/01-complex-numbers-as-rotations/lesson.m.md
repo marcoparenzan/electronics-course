@@ -157,4 +157,4 @@ q = 7.0000 + 1.0000i
 
 **Next:** [chapter 3.2](../02-eulers-formula-and-phasors/lesson.m.md) connects rotations to the exponential, and so to the sine wave.
 
-**Further reading** (not consulted while writing this lesson). Standard mathematics. The robot arm is made up for this lesson.
+The robot arm is made up for this lesson.

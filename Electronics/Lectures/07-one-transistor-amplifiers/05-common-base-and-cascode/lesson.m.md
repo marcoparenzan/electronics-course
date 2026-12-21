@@ -138,5 +138,3 @@ printf('3.  the base takes 1/(beta+1) of the emitter current: %.4f remains\n', 1
 - Cascode: the output resistance of one device multiplied by about $\beta$.
 
 **Next:** [chapter 7.6](../06-the-field-effect-stages/lesson.m.md) repeats the stages with field-effect transistors.
-
-**Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

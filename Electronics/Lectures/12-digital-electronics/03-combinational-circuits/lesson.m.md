@@ -172,5 +172,3 @@ printf('3.  %.1f ns\n', 32*0.1)
 - Overflow: carry into and out of the sign bit differ.
 
 **Next:** [chapter 12.4](../04-latches-and-flip-flops/lesson.m.md) adds memory.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

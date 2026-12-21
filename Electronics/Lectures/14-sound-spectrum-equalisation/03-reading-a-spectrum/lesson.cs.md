@@ -139,5 +139,3 @@ Console.WriteLine("3.  no: it only draws the same curve more finely");
 - Resolution comes from duration; windows control leakage.
 
 **Next:** [chapter 14.4](../04-the-spectrogram/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

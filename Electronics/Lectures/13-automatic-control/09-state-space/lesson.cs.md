@@ -152,5 +152,3 @@ Console.WriteLine("3.  when some mode is not reached by the input");
 - Poles are eigenvalues; feedback moves them.
 
 **Next:** [chapter 13.10](../10-sampling/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

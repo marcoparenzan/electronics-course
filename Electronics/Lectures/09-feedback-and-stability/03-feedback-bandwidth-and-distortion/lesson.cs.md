@@ -164,5 +164,3 @@ Console.WriteLine($"1.  10 kHz\n2.  it distorts most, and feedback divides what 
 - Distortion divided by $1+T$ while the amplifier is linear enough.
 
 **Next:** [chapter 9.4](../04-loop-gain-when-feedback-oscillates/lesson.m.md): the danger.
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

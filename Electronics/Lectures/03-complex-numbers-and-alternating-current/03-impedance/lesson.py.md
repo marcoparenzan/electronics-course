@@ -175,4 +175,4 @@ print(f'3.  {abs(q):.2f} ohm at {np.angle(q)*180/np.pi:.1f} degrees')
 
 **Next:** [chapter 3.4](../04-ac-analysis/lesson.m.md) gives the whole method to a computer.
 
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The lamp and capacitor values are made up for this lesson.
+The lamp and capacitor values are made up for this lesson.

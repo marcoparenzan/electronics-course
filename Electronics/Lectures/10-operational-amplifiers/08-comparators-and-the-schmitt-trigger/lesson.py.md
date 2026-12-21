@@ -150,5 +150,3 @@ print(f'1.  +6 and -6 V\n2.  several standard deviations peak to peak: about {6*
 - Hysteresis $2\beta V_{sat}$.
 
 **Next:** [chapter 10.9](../09-oscillators/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

@@ -134,5 +134,3 @@ Console.WriteLine("3.  the network is in the feedback of an amplifier: it can bo
 - Symmetric network in feedback: symmetric boost and cut.
 
 **Next:** [chapter 14.7](../07-digital-filters/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

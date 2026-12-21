@@ -153,5 +153,3 @@ Console.WriteLine($"3.  about {Rsa*Cs:F0} s");
 - Thermal Ohm's law; capacitances for pulses.
 
 **Next:** part 16, photovoltaic systems.
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

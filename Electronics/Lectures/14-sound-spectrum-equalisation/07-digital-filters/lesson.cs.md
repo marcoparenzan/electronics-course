@@ -143,5 +143,3 @@ Console.WriteLine("3.  Tustin compresses the frequency axis: prewarping puts the
 - FIR: stable, linear phase, long. IIR: short, recursive.
 
 **Next:** [chapter 14.8](../08-the-equaliser/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

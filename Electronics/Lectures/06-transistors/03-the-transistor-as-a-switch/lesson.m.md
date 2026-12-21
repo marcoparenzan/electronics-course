@@ -127,5 +127,3 @@ printf('3.  %.0f ohm\n', (3.3 - 0.75)/IB)
 - An inductive load needs a path for its current.
 
 **Next:** [chapter 6.4](../04-biasing/lesson.m.md) holds a transistor in the middle.
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on transistor switches and relays.

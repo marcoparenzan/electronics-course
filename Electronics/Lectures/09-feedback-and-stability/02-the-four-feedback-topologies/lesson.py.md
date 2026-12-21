@@ -162,5 +162,3 @@ print('1.  series-shunt\n2.  shunt-shunt\n3.  series sensing: a high output resi
 - Every change is by $1+T$.
 
 **Next:** [chapter 9.3](../03-feedback-bandwidth-and-distortion/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

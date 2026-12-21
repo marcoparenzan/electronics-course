@@ -143,5 +143,3 @@ printf('3.  to reach a useful voltage\n')
 - A solar cell is a diode with a current source driven by light.
 
 **Next:** [chapter 16.3](../03-from-cell-to-module/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

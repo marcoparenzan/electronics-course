@@ -225,5 +225,3 @@ Console.WriteLine("3.  to a lag with its pole at zero");
 - Lead raises phase, lag lowers gain.
 
 **Next:** [chapter 13.8](../08-a-controller-made-of-op-amps/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

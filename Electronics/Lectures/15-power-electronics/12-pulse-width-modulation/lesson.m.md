@@ -129,5 +129,3 @@ printf('3.  otherwise subharmonics appear\n')
 - PWM: the information is in the pulse widths.
 
 **Next:** [chapter 15.13](../13-the-single-phase-inverter/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

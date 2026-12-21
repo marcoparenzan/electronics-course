@@ -149,5 +149,3 @@ print(f'3.  {100*G/1e5:.1f}%')
 - Make a budget before choosing the part.
 
 **Next:** [chapter 10.7](../07-speed-limits/lesson.m.md).
-
-**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.
