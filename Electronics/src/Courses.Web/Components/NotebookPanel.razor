@@ -1,4 +1,3 @@
-@using System.Text.Json
 @implements IDisposable
 @inject CourseCatalog Catalog
 @inject CourseMarkdown Markdown
@@ -10,6 +9,11 @@
         @if (Runner.Enabled)
         {
             <button type="button" class="button primary" disabled="@(running || !RendererInfo.IsInteractive)" @onclick="Run"><CourseIcon Name="play" /> Run all</button>
+            <button type="button" class="button secondary" disabled="@(running || !RendererInfo.IsInteractive || view == Outputs.Cleared)" @onclick="Clear">Clear outputs</button>
+            @if (view != Outputs.Saved)
+            {
+                <button type="button" class="button secondary" disabled="@running" @onclick="ShowSaved">Saved outputs</button>
+            }
             @if (running)
             {
                 <button type="button" class="button secondary" @onclick="Stop"><CourseIcon Name="stop" /> Stop</button>
@@ -22,15 +26,8 @@
         <a class="button secondary" href="@($"/notebooks/{LessonId}{(Lang == "m" ? "" : "?lang=" + Lang)}")" download><CourseIcon Name="download" /> Download .ipynb</a>
     </div>
     <p role="status" class="run-status">@(running ? "Running notebook with JupyterSharp…" : result?.Message)</p>
-    @if (result?.Html is { } html)
-    {
-        <details open class="run-result">
-            <summary>Latest run</summary>
-            <article class="prose">@((MarkupString)html)</article>
-        </details>
-    }
-    <h2>Saved notebook</h2>
-    @foreach (var cell in cells)
+    <h2>@(view switch { Outputs.Fresh => "Notebook, just evaluated", Outputs.Cleared => "Notebook, outputs cleared", _ => "Saved notebook" })</h2>
+    @foreach (var cell in shown)
     {
         <section class="cell">
             <div class="cell-label">Cell @(cell.Index + 1) · @(cell.IsMarkdown ? "Markdown" : lesson.Language.Label)</div>
@@ -47,14 +44,13 @@
                 }
                 @foreach (var media in cell.Media)
                 {
-                    var url = lesson.MediaUrl(media);
-                    if (CourseCatalog.MediaType(media) == "audio/wav")
+                    if (media.IsAudio)
                     {
-                        <audio controls preload="none" src="@url"></audio>
+                        <audio controls preload="none" src="@media.Url"></audio>
                     }
                     else
                     {
-                        <img src="@url" loading="lazy" alt="Output from cell @(cell.Index + 1)" />
+                        <img src="@media.Url" loading="lazy" alt="Output from cell @(cell.Index + 1)" />
                     }
                 }
             }
@@ -65,8 +61,12 @@
 @code {
     [Parameter, EditorRequired] public string LessonId { get; set; } = "";
     [Parameter] public string Lang { get; set; } = "m";
+    private enum Outputs { Saved, Cleared, Fresh }
+
     private Lesson? lesson;
-    private Cell[] cells = [];
+    private NotebookCell[] saved = [];
+    private NotebookCell[] shown = [];
+    private Outputs view;
     private bool running;
     private RunResult? result;
     private CancellationTokenSource? runCancellation;
@@ -78,55 +78,35 @@
         if (lesson is null)
             return;
 
-        using var document = JsonDocument.Parse(File.ReadAllText(lesson.Notebook));
-        var mediaFolder = lesson.Images;
-        var files = Directory.Exists(mediaFolder)
-            ? Directory.GetFiles(mediaFolder).Select(Path.GetFileName).OfType<string>()
+        var files = Directory.Exists(lesson.Images)
+            ? Directory.GetFiles(lesson.Images).Select(Path.GetFileName).OfType<string>()
                 .Where(name => CourseCatalog.MediaType(name) is not null).Order().ToArray()
             : [];
 
-        cells = document.RootElement.GetProperty("cells").EnumerateArray().Select((cell, index) =>
+        saved = NotebookCells.Read(File.ReadAllText(lesson.Notebook)).Select(cell => Rendered(cell) with
         {
-            var isMarkdown = Read(cell, "cell_type") == "markdown";
-            var source = Read(cell, "source");
-            var output = cell.TryGetProperty("outputs", out var outputs)
-                ? outputs.EnumerateArray().Select(OutputText).Where(value => value.Length > 0).ToArray()
-                : [];
-            return new Cell(index, isMarkdown,
-                isMarkdown ? Markdown.Render(source, lesson, removeTitle: index == 0) : source, output,
-                files.Where(name => name.StartsWith($"cell-{index:000}-", StringComparison.Ordinal)).ToArray(),
-                CellLanguage(cell));
+            Media = files.Where(name => name.StartsWith($"cell-{cell.Index:000}-", StringComparison.Ordinal))
+                .Select(name => new CellMedia(lesson.MediaUrl(name), CourseCatalog.MediaType(name) == "audio/wav")).ToArray()
         }).ToArray();
+        shown = saved;
     }
 
-    // The editor language of a cell (vscode.languageId): matsharp, ndsharp (C#), pysharp.
-    private static string CellLanguage(JsonElement cell) =>
-        cell.TryGetProperty("metadata", out var metadata) && metadata.TryGetProperty("vscode", out var vscode) &&
-        vscode.TryGetProperty("languageId", out var id) && id.GetString() is { Length: > 0 } language ? language : "matsharp";
+    private NotebookCell Rendered(NotebookCell cell) => cell.IsMarkdown
+        ? cell with { Source = Markdown.Render(cell.Source, lesson!, removeTitle: cell.Index == 0) }
+        : cell;
 
-    private static string OutputText(JsonElement output)
+    private void Clear()
     {
-        if (output.TryGetProperty("data", out var data))
-        {
-            if (data.TryGetProperty("image/png", out _) || data.TryGetProperty("text/html", out _))
-                return "";
-            return Read(data, "text/plain");
-        }
-        if (Read(output, "output_type") == "error")
-            return Read(output, "ename") + ": " + Read(output, "evalue");
-        return Read(output, "text");
+        shown = saved.Select(cell => cell with { Output = [], Media = [] }).ToArray();
+        view = Outputs.Cleared;
+        result = null;
     }
 
-    private static string Read(JsonElement element, string property)
+    private void ShowSaved()
     {
-        if (!element.TryGetProperty(property, out var value))
-            return "";
-        return value.ValueKind switch
-        {
-            JsonValueKind.String => value.GetString() ?? "",
-            JsonValueKind.Array => string.Concat(value.EnumerateArray().Select(item => item.GetString())),
-            _ => ""
-        };
+        shown = saved;
+        view = Outputs.Saved;
+        result = null;
     }
 
     private async Task Run()
@@ -134,11 +114,20 @@
         if (running || lesson is null || disposed)
             return;
 
+        // Empty the cells first, so that what appears afterwards is what this run computed.
+        Clear();
         running = true;
-        result = null;
         using var cancellation = new CancellationTokenSource();
         runCancellation = cancellation;
-        try { result = await Runner.RunAsync(lesson, cancellation.Token); }
+        try
+        {
+            result = await Runner.RunAsync(lesson, cancellation.Token);
+            if (result.Cells is { } cells)
+            {
+                shown = cells.Select(Rendered).ToArray();
+                view = Outputs.Fresh;
+            }
+        }
         finally
         {
             runCancellation = null;
@@ -154,6 +143,5 @@
         Stop();
     }
 
-    private sealed record Cell(int Index, bool IsMarkdown, string Source, string[] Output, string[] Media, string Language);
 }
 

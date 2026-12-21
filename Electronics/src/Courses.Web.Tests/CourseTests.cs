@@ -26,6 +26,27 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
     }
 
     [Fact]
+    public void AnExecutedNotebookGivesItsTextPicturesAndSounds()
+    {
+        const string json = """
+            {"cells":[{"cell_type":"code","source":["1"],"metadata":{"vscode":{"languageId":"ndsharp"}},"outputs":[
+              {"output_type":"display_data","data":{"text/plain":"x = 1"}},
+              {"output_type":"display_data","data":{"image/png":"AAAA"}},
+              {"output_type":"display_data","data":{"text/html":"<svg xmlns='http://www.w3.org/2000/svg'></svg>"}},
+              {"output_type":"display_data","data":{"text/html":"<audio controls src=\"data:audio/wav;base64,UklGRg==\"></audio>"}},
+              {"output_type":"display_data","data":{"text/html":"<script>alert(1)</script>"}}]}]}
+            """;
+
+        var cell = Assert.Single(NotebookCells.Read(json, embeddedMedia: true));
+
+        Assert.Equal(["x = 1"], cell.Output);
+        Assert.Equal("ndsharp", cell.Language);
+        Assert.Equal([false, false, true], cell.Media.Select(media => media.IsAudio));
+        Assert.All(cell.Media, media => Assert.StartsWith("data:", media.Url));
+        Assert.Empty(Assert.Single(NotebookCells.Read(json)).Media);
+    }
+
+    [Fact]
     public async Task EveryLessonOpensWithItsFiguresAndLinks()
     {
         var client = app.CreateClient();

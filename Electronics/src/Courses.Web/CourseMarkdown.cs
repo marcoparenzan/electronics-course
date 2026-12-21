@@ -9,7 +9,7 @@ public sealed class CourseMarkdown(CourseCatalog catalog)
     private static readonly MarkdownPipeline Pipeline = new MarkdownPipelineBuilder()
         .UsePipeTables().UseAutoIdentifiers().UseMathematics().DisableHtml().Build();
 
-    public string Render(string markdown, Lesson lesson, bool removeTitle = false, string? runFolder = null)
+    public string Render(string markdown, Lesson lesson, bool removeTitle = false)
     {
         var document = Markdown.Parse(markdown, Pipeline);
         if (removeTitle && document.FirstOrDefault() is HeadingBlock { Level: 1 } heading)
@@ -38,10 +38,7 @@ public sealed class CourseMarkdown(CourseCatalog catalog)
             var name = Path.GetFileName(relative);
             if (relative == lesson.ImagesName + "/" + name && CourseCatalog.MediaType(name) is { } media)
             {
-                var generated = runFolder is null ? null : Path.Combine(runFolder, lesson.ImagesName, name);
-                link.Url = generated is not null && File.Exists(generated)
-                    ? $"data:{media};base64,{Convert.ToBase64String(File.ReadAllBytes(generated))}"
-                    : lesson.MediaUrl(name);
+                link.Url = lesson.MediaUrl(name);
                 continue;
             }
 

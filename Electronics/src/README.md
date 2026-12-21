@@ -20,9 +20,9 @@ dotnet run --project Courses/Electronics/src/Courses.Web
 
 The lesson reader uses the saved `lesson.m.md` export, with a fallback to the notebook view when the export is absent. Keep `lesson.m.ipynb`, `lesson.m.md`, and `lesson.m_images` together. MathJax loads from jsDelivr to display TeX.
 
-The local launch profile enables **Run all** for the notebooks in the course catalog. The app copies the selected notebook, and the data files next to it, to a temporary directory, runs JupyterSharp, and displays the newly generated output in the browser. The saved course files remain intact. If `jupytersharp` is missing from the server's PATH, set `Course__JupyterSharp` to its executable path. Set `Course__KernelPaths` to the MatSharp plugin directory when using a custom installation. The app otherwise checks the standard Windows MatSharp installation, then uses JupyterSharp's normal kernel discovery.
+The local launch profile enables **Run all** for the notebooks in the course catalog. The app copies the selected notebook, and the data files next to it, to a temporary directory, runs JupyterSharp on the copy, and puts the fresh outputs into the cells, with the time of the run. The saved course files remain intact. **Clear outputs** empties the cells on the page, so that it is visible that what appears next has just been computed; **Saved outputs** brings the published ones back. If `jupytersharp` is missing from the server's PATH, set `Course__JupyterSharp` to its executable path. Set `Course__KernelPaths` to the MatSharp plugin directory when using a custom installation. The app otherwise checks the standard Windows MatSharp installation, then uses JupyterSharp's normal kernel discovery.
 
-Execution defaults to disabled when the local launch profile is absent. Enable it only on a trusted local server. The temporary directory separates files for each run. JupyterSharp still executes under the server's account.
+Execution defaults to disabled when the local launch profile is absent. A server with it enabled lets every visitor start a run. The temporary directory separates files for each run. JupyterSharp still executes under the server's account.
 
 Lesson 2.3 includes an original theory note and a live RC lab. The lab evaluates the ideal charging equation directly in Blazor. The notebook runs the published exercise through MatSharp.
 
@@ -40,13 +40,14 @@ Tailwind CSS 4 scans the Razor components and compiles `wwwroot/app.css` from `t
 
 ## Published site
 
-The course is at <https://electronics-marcoparenzan.azurewebsites.net> (Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is off there: it needs JupyterSharp and the kernels on the server.
+The course is at <https://electronics-marcoparenzan.azurewebsites.net> (Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is on there: any visitor can run the notebooks of the course (not code of their own), one at a time, on the CPU of the plan. The deployed site carries its own JupyterSharp with the MatSharp, PySharp and C# kernels in the `jupytersharp` folder, set with the app settings `Course__EnableExecution=true` and `Course__JupyterSharp=jupytersharp\JupyterSharp.Cli.exe`. Set `Course__EnableExecution=false` to turn it off.
 
 It was deployed once by hand; there is no pipeline. To publish a new version from `Courses/Electronics`:
 
 ```powershell
 dotnet publish src/Courses.Web -c Release -o D:\Dev\BuildArtifacts\tmp\courses-publish-<date>
 Copy-Item Lectures D:\Dev\BuildArtifacts\tmp\courses-publish-<date>\Lectures -Recurse
+python src/bundle-jupytersharp.py D:\Dev\Science D:\Dev\BuildArtifacts\tmp\jupytersharp-<date> D:\Dev\BuildArtifacts\tmp\courses-publish-<date>\jupytersharp
 # zip the folder, then upload the zip to Kudu (az webapp deploy dropped the connection; zipdeploy with a bearer token worked)
 curl -X POST -H "Authorization: Bearer $(az account get-access-token --subscription 'Azure subscription 1' --query accessToken -o tsv)" -H "Content-Type: application/zip" --data-binary @courses.zip "https://electronics-marcoparenzan.scm.azurewebsites.net/api/zipdeploy?isAsync=true"
 ```

@@ -1,9 +1,10 @@
 using System.ComponentModel;
 using System.Diagnostics;
+using System.Globalization;
 
 namespace Courses.Web;
 
-public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
+public sealed class NotebookRun(IConfiguration config)
 {
     private readonly SemaphoreSlim slot = new(1, 1);
 
@@ -20,12 +21,13 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
         try
         {
             Directory.CreateDirectory(folder);
-            // The notebook and the data it reads; the generated page and figures are made again by the run.
+            // The notebook and the data it reads. The run works on this copy: the course files stay as they are.
             foreach (var file in Directory.EnumerateFiles(lesson.Folder))
                 if (!string.Equals(Path.GetExtension(file), ".md", StringComparison.OrdinalIgnoreCase))
                     File.Copy(file, Path.Combine(folder, Path.GetFileName(file)));
 
-            var start = new ProcessStartInfo(config["Course:JupyterSharp"] ?? "jupytersharp")
+            var jupytersharp = Locate(config["Course:JupyterSharp"] ?? "jupytersharp");
+            var start = new ProcessStartInfo(jupytersharp)
             {
                 WorkingDirectory = folder,
                 UseShellExecute = false,
@@ -33,11 +35,14 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
                 RedirectStandardError = true,
                 CreateNoWindow = true
             };
-            foreach (var argument in new[] { "run", lesson.Stem + ".ipynb", "--markdown", lesson.Stem + ".md", "--fail-fast" })
+            foreach (var argument in new[] { "run", lesson.Stem + ".ipynb", "--output", "executed.ipynb", "--fail-fast" })
                 start.ArgumentList.Add(argument);
 
             var kernelPaths = config["Course:KernelPaths"];
-            if (string.IsNullOrWhiteSpace(kernelPaths) && OperatingSystem.IsWindows())
+            // A JupyterSharp that carries the kernel in its own kernels folder needs no other.
+            var bundled = Path.GetDirectoryName(jupytersharp) is { Length: > 0 } home
+                && Directory.Exists(Path.Combine(home, "kernels", lesson.Language.Kernel));
+            if (string.IsNullOrWhiteSpace(kernelPaths) && !bundled && OperatingSystem.IsWindows())
             {
                 var installed = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                     "Programs", "JupyterSharp", "kernels", lesson.Language.Kernel);
@@ -46,6 +51,9 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
                         Environment.GetEnvironmentVariable("JUPYTERSHARP_KERNEL_PATHS") }
                         .Where(path => !string.IsNullOrWhiteSpace(path)));
             }
+            // JUPYTERSHARP_KERNEL_PATHS would replace the bundled kernels with the ones installed on the machine.
+            if (bundled)
+                start.Environment.Remove("JUPYTERSHARP_KERNEL_PATHS");
             if (!string.IsNullOrWhiteSpace(kernelPaths))
             {
                 start.ArgumentList.Add("--kernel-paths");
@@ -55,6 +63,7 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
             var limit = TimeSpan.FromSeconds(config.GetValue("Course:TimeoutSeconds", 300));
             timeout.CancelAfter(limit);
+            var clock = Stopwatch.StartNew();
             using var process = Process.Start(start)!;
             var stdout = process.StandardOutput.ReadToEndAsync();
             var stderr = process.StandardError.ReadToEndAsync();
@@ -77,18 +86,19 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
 
             var output = await stdout;
             var errors = await stderr;
-            var export = Path.Combine(folder, lesson.Stem + ".md");
-            if (process.ExitCode != 0 || !File.Exists(export))
+            var executed = Path.Combine(folder, "executed.ipynb");
+            var cells = File.Exists(executed)
+                ? NotebookCells.Read(await File.ReadAllTextAsync(executed, cancellationToken), embeddedMedia: true) : null;
+            if (process.ExitCode != 0 || cells is null)
             {
                 var diagnostic = string.IsNullOrWhiteSpace(errors) ? output : errors;
                 var hint = diagnostic.Contains("Undefined function or variable") || diagnostic.Contains("ModuleNotFoundError") || diagnostic.Contains("error CS0103")
                     ? $"The {lesson.Language.Label} kernel may be older than this lesson needs: set Course:KernelPaths to a newer one.\n" : "";
-                return new(null, $"JupyterSharp exited with code {process.ExitCode}.\n{hint}{diagnostic[^Math.Min(diagnostic.Length, 2000)..]}");
+                return new(cells, $"JupyterSharp exited with code {process.ExitCode}.\n{hint}{diagnostic[^Math.Min(diagnostic.Length, 2000)..]}");
             }
 
-            var html = markdown.Render(await File.ReadAllTextAsync(export, cancellationToken),
-                lesson, removeTitle: true, runFolder: folder);
-            return new(html, "Notebook completed.");
+            return new(cells, string.Create(CultureInfo.InvariantCulture,
+                $"Evaluated on a copy at {DateTime.Now:HH:mm:ss} in {clock.Elapsed.TotalSeconds:0.0} s."));
         }
         catch (Win32Exception)
         {
@@ -108,6 +118,11 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
             finally { slot.Release(); }
         }
     }
+
+    // A path with a folder in it is relative to the application, not to the temporary folder of the run.
+    private static string Locate(string command) =>
+        Path.GetFileName(command) == command ? command : Path.GetFullPath(command, AppContext.BaseDirectory);
 }
 
-public sealed record RunResult(string? Html, string Message);
+/// <summary>The cells as the run left them (null when there are none to show) and what happened.</summary>
+public sealed record RunResult(IReadOnlyList<NotebookCell>? Cells, string Message);
