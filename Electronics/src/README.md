@@ -26,9 +26,9 @@ Execution defaults to disabled when the local launch profile is absent. Enable i
 
 Lesson 2.3 includes an original theory note and a live RC lab. The lab evaluates the ideal charging equation directly in Blazor. The notebook runs the published exercise through MatSharp.
 
-## MatSharp and PySharp
+## MatSharp, PySharp and C#
 
-A switch next to the lesson tabs shows the lesson and its notebook in MatSharp or PySharp. The choice is the `lang=py` query parameter, kept by the sidebar, the previous and next links and the links between lessons. The PySharp files are `lesson.py.ipynb`, `lesson.py.md` and `lesson.py_images` in the same folder.
+A switch next to the lesson tabs shows the lesson and its notebook in MatSharp, PySharp or C#. The choice is the `lang` query parameter (`py` or `cs`; MatSharp when absent), kept by the sidebar, the previous and next links and the links between lessons. The PySharp files are `lesson.py.ipynb`, `lesson.py.md` and `lesson.py_images` in the same folder.
 
 Running a PySharp notebook needs the PySharp kernel (`PySharp.JupyterSharp.Kernel` 0.1.1-net11-preview.11 or later): the app looks in the standard JupyterSharp `kernels\pysharp` folder, or set `Course__KernelPaths` to the folder of the plugin (it can list several folders, separated by `;`).
 
@@ -52,3 +52,5 @@ curl -X POST -H "Authorization: Bearer $(az account get-access-token --subscript
 ```
 
 The app setting `Course__ContentRoot=Lectures` makes the site read the `Lectures` folder that sits next to the application.
+
+The C# files are `lesson.cs.ipynb`, `lesson.cs.md` and `lesson.cs_images`. Running them needs the C# kernel of NDSharp (`NDSharp.JupyterSharp.Kernel` 0.1.0-net11-preview.4 or later, the first with the functions of `NDSharp.Science`), in the standard JupyterSharp `kernels\ndsharp` folder or listed in `Course__KernelPaths`.

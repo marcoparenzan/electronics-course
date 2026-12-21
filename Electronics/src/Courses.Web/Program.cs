@@ -17,9 +17,12 @@ app.UseStatusCodePagesWithReExecute("/not-found", createScopeForStatusCodePages:
 app.UseAntiforgery();
 
 app.MapGet("/notebooks/{id}", (string id, string? lang) =>
-    catalog.Find(id)?.In(lang == "py") is { } lesson
-        ? Results.File(lesson.Notebook, "application/x-ipynb+json", $"electronics-{id}{(lesson.IsPython ? "-python" : "")}.ipynb")
-        : Results.NotFound());
+{
+    if (catalog.Find(id)?.In(CourseLanguage.From(lang)) is not { } lesson)
+        return Results.NotFound();
+    var suffix = lesson.Language.Key switch { "py" => "-python", "cs" => "-csharp", _ => "" };
+    return Results.File(lesson.Notebook, "application/x-ipynb+json", $"electronics-{id}{suffix}.ipynb");
+});
 
 IResult Media(Lesson? lesson, string name, HttpContext context)
 {
@@ -37,8 +40,13 @@ IResult Media(Lesson? lesson, string name, HttpContext context)
 }
 
 app.MapGet("/media/{id}/{name}", (string id, string name, HttpContext context) => Media(catalog.Find(id), name, context));
-app.MapGet("/media/{id}/py/{name}", (string id, string name, HttpContext context) =>
-    Media(catalog.Find(id) is { HasPython: true } lesson ? lesson.In(python: true) : null, name, context));
+app.MapGet("/media/{id}/{lang}/{name}", (string id, string lang, string name, HttpContext context) =>
+{
+    var language = CourseLanguage.From(lang);
+    var lesson = catalog.Find(id);
+    var found = language.Key == lang && lesson?.Has(language) == true;
+    return Media(found ? lesson!.In(language) : null, name, context);
+});
 
 app.MapStaticAssets();
 app.MapRazorComponents<App>().AddInteractiveServerRenderMode();

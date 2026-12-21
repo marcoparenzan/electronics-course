@@ -1,26 +1,47 @@
 namespace Courses.Web;
 
+/// <summary>
+/// A language the lessons are written in. The key is the second part of the file name (lesson.{key}.ipynb) and, except for
+/// MatSharp, the <c>lang</c> query parameter; the kernel is the JupyterSharp one that runs it.
+/// </summary>
+public sealed record CourseLanguage(string Key, string Label, string Kernel)
+{
+    public static CourseLanguage MatSharp { get; } = new("m", "MatSharp", "matsharp");
+    public static CourseLanguage PySharp { get; } = new("py", "PySharp", "pysharp");
+    public static CourseLanguage CSharp { get; } = new("cs", "C#", "ndsharp");
+
+    public static IReadOnlyList<CourseLanguage> All { get; } = [MatSharp, PySharp, CSharp];
+
+    /// <summary>The language of a <c>lang</c> query parameter; MatSharp when it is missing or unknown.</summary>
+    public static CourseLanguage From(string? key) => All.FirstOrDefault(language => language.Key == key) ?? MatSharp;
+}
+
 public sealed record Lesson(string Id, string Title, string Folder)
 {
-    /// <summary>File name without extension: "lesson.m" (MatSharp) or "lesson.py" (PySharp).</summary>
-    public string Stem { get; init; } = "lesson.m";
+    public CourseLanguage Language { get; init; } = CourseLanguage.MatSharp;
 
-    public bool IsPython => Stem == "lesson.py";
+    /// <summary>File name without extension, such as "lesson.m" or "lesson.cs".</summary>
+    public string Stem => "lesson." + Language.Key;
+
     public string Url => $"/lessons/{Id}";
     public string Notebook => Path.Combine(Folder, Stem + ".ipynb");
     public string Markdown => Path.Combine(Folder, Stem + ".md");
     public string ImagesName => Stem + "_images";
     public string Images => Path.Combine(Folder, ImagesName);
-    public string MediaUrl(string name) => $"/media/{Id}/{(IsPython ? "py/" : "")}{Uri.EscapeDataString(name)}";
-    public bool HasPython => File.Exists(Path.Combine(Folder, "lesson.py.ipynb"));
+    public string MediaUrl(string name) => $"/media/{Id}/{(Language == CourseLanguage.MatSharp ? "" : Language.Key + "/")}{Uri.EscapeDataString(name)}";
+    public bool Has(CourseLanguage language) => File.Exists(Path.Combine(Folder, $"lesson.{language.Key}.ipynb"));
 
-    /// <summary>The same lesson in the chosen language; MatSharp when it has no PySharp version.</summary>
-    public Lesson In(bool python) => this with { Stem = python && HasPython ? "lesson.py" : "lesson.m" };
+    /// <summary>The same lesson in the chosen language; MatSharp when it has no version in that language.</summary>
+    public Lesson In(CourseLanguage language) => this with { Language = Has(language) ? language : CourseLanguage.MatSharp };
 
     /// <summary>Address of this lesson that keeps the language and, if given, the view.</summary>
-    public string Link(bool python, string? view = null)
+    public string Link(CourseLanguage language, string? view = null)
     {
-        var query = string.Join('&', new[] { view is null ? null : "view=" + view, python ? "lang=py" : null }.Where(part => part is not null));
+        var query = string.Join('&', new[]
+        {
+            view is null ? null : "view=" + view,
+            language == CourseLanguage.MatSharp ? null : "lang=" + language.Key
+        }.Where(part => part is not null));
         return query.Length == 0 ? Url : $"{Url}?{query}";
     }
 }

@@ -40,7 +40,7 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
             if (string.IsNullOrWhiteSpace(kernelPaths) && OperatingSystem.IsWindows())
             {
                 var installed = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                    "Programs", "JupyterSharp", "kernels", lesson.IsPython ? "pysharp" : "matsharp");
+                    "Programs", "JupyterSharp", "kernels", lesson.Language.Kernel);
                 if (Directory.Exists(installed))
                     kernelPaths = string.Join(Path.PathSeparator, new[] { installed,
                         Environment.GetEnvironmentVariable("JUPYTERSHARP_KERNEL_PATHS") }
@@ -81,8 +81,8 @@ public sealed class NotebookRun(IConfiguration config, CourseMarkdown markdown)
             if (process.ExitCode != 0 || !File.Exists(export))
             {
                 var diagnostic = string.IsNullOrWhiteSpace(errors) ? output : errors;
-                var hint = diagnostic.Contains("Undefined function or variable") || diagnostic.Contains("ModuleNotFoundError")
-                    ? $"The {(lesson.IsPython ? "PySharp" : "MatSharp")} kernel may be older than this lesson needs: set Course:KernelPaths to a newer one.\n" : "";
+                var hint = diagnostic.Contains("Undefined function or variable") || diagnostic.Contains("ModuleNotFoundError") || diagnostic.Contains("error CS0103")
+                    ? $"The {lesson.Language.Label} kernel may be older than this lesson needs: set Course:KernelPaths to a newer one.\n" : "";
                 return new(null, $"JupyterSharp exited with code {process.ExitCode}.\n{hint}{diagnostic[^Math.Min(diagnostic.Length, 2000)..]}");
             }
 

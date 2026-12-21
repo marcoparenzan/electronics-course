@@ -19,12 +19,14 @@ function updateCourseContent() {
         link.after(audio);
     });
 
-    // Source code: MatSharp is MATLAB, PySharp is Python. Output blocks (language-text) stay plain.
+    // Source code: MatSharp is MATLAB, PySharp is Python, the ndsharp kernel runs C#. Output blocks (language-text) stay plain.
     if (window.hljs) {
         if (!window.hljs.getLanguage("matsharp") && window.hljs.getLanguage("matlab"))
             window.hljs.registerAliases(["matsharp"], { languageName: "matlab" });
         if (!window.hljs.getLanguage("pysharp"))
             window.hljs.registerAliases(["pysharp"], { languageName: "python" });
+        if (!window.hljs.getLanguage("ndsharp"))
+            window.hljs.registerAliases(["ndsharp"], { languageName: "csharp" });
         document.querySelectorAll('pre code[class*="language-"]:not(.language-text):not([data-highlighted])').forEach(block => {
             const language = [...block.classList].find(name => name.startsWith("language-")).slice(9);
             if (window.hljs.getLanguage(language))

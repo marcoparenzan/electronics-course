@@ -21,7 +21,7 @@ else
                         <summary>@part.Number · @part.Title</summary>
                         @foreach (var item in part.Lessons)
                         {
-                            <a href="@item.Link(Python)" aria-current="@(item == lesson ? "page" : null)">@item.Id · @item.Title</a>
+                            <a href="@item.Link(Language)" aria-current="@(item == lesson ? "page" : null)">@item.Id · @item.Title</a>
                         }
                     </details>
                 }
@@ -31,20 +31,19 @@ else
             <p class="eyebrow">Electronics / Lesson @lesson.Id</p>
             <h1>@lesson.Title</h1>
             <nav class="tabs" aria-label="Lesson views">
-                <a href="@lesson.Link(Python)" aria-current="@(ActiveView == "lesson" ? "page" : null)"><CourseIcon Name="book" /> Lesson</a>
+                <a href="@lesson.Link(Language)" aria-current="@(ActiveView == "lesson" ? "page" : null)"><CourseIcon Name="book" /> Lesson</a>
                 @if (lesson.Id == "2.3")
                 {
-                    <a href="@lesson.Link(Python, "theory")" aria-current="@(ActiveView == "theory" ? "page" : null)">Theory</a>
-                    <a href="@lesson.Link(Python, "lab")" aria-current="@(ActiveView == "lab" ? "page" : null)"><CourseIcon Name="lab" /> Lab</a>
+                    <a href="@lesson.Link(Language, "theory")" aria-current="@(ActiveView == "theory" ? "page" : null)">Theory</a>
+                    <a href="@lesson.Link(Language, "lab")" aria-current="@(ActiveView == "lab" ? "page" : null)"><CourseIcon Name="lab" /> Lab</a>
                 }
-                <a href="@lesson.Link(Python, "notebook")" aria-current="@(ActiveView == "notebook" ? "page" : null)"><CourseIcon Name="notebook" /> Notebook</a>
-                @if (lesson.HasPython)
-                {
-                    <span class="languages" role="group" aria-label="Programming language">
-                        <a href="@lesson.Link(false, View)" aria-current="@(Python ? null : "true")">MatSharp</a>
-                        <a href="@lesson.Link(true, View)" aria-current="@(Python ? "true" : null)">PySharp</a>
-                    </span>
-                }
+                <a href="@lesson.Link(Language, "notebook")" aria-current="@(ActiveView == "notebook" ? "page" : null)"><CourseIcon Name="notebook" /> Notebook</a>
+                <span class="languages" role="group" aria-label="Programming language">
+                    @foreach (var language in CourseLanguage.All.Where(lesson.Has))
+                    {
+                        <a href="@lesson.Link(language, View)" aria-current="@(language == Language ? "true" : null)">@language.Label</a>
+                    }
+                </span>
             </nav>
 
             @switch (ActiveView)
@@ -56,7 +55,7 @@ else
                     <RcLab @rendermode="InteractiveServer" />
                     break;
                 case "notebook":
-                    <NotebookPanel @key="(lesson.Id, Python)" LessonId="@lesson.Id" Python="Python" @rendermode="InteractiveServer" />
+                    <NotebookPanel @key="(lesson.Id, Language)" LessonId="@lesson.Id" Lang="@Language.Key" @rendermode="InteractiveServer" />
                     break;
                 default:
                     <article class="prose">
@@ -66,7 +65,7 @@ else
                         }
                         else
                         {
-                            <p>This lesson has a notebook. <a href="@lesson.Link(Python, "notebook")">Open its cells</a>.</p>
+                            <p>This lesson has a notebook. <a href="@lesson.Link(Language, "notebook")">Open its cells</a>.</p>
                         }
                     </article>
                     break;
@@ -75,11 +74,11 @@ else
             <nav class="lesson-pagination" aria-label="Adjacent lessons">
                 @if (Previous is { } previous)
                 {
-                    <a href="@previous.Link(Python)"><small>← Previous</small>@previous.Id · @previous.Title</a>
+                    <a href="@previous.Link(Language)"><small>← Previous</small>@previous.Id · @previous.Title</a>
                 }
                 @if (Next is { } next)
                 {
-                    <a href="@next.Link(Python)"><small>Next →</small>@next.Id · @next.Title</a>
+                    <a href="@next.Link(Language)"><small>Next →</small>@next.Id · @next.Title</a>
                 }
             </nav>
         </section>
@@ -90,7 +89,7 @@ else
     [Parameter] public string? Id { get; set; }
     [SupplyParameterFromQuery] public string? View { get; set; }
     [SupplyParameterFromQuery] public string? Lang { get; set; }
-    private bool Python;
+    private CourseLanguage Language = CourseLanguage.MatSharp;
     private Lesson? Current;
     private Lesson? Previous;
     private Lesson? Next;
@@ -107,8 +106,8 @@ else
             return;
         }
 
-        Python = Lang == "py";
-        var shown = lesson.In(Python);
+        Language = CourseLanguage.From(Lang);
+        var shown = lesson.In(Language);
         ActiveView = View switch
         {
             "notebook" => "notebook",

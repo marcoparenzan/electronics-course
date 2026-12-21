@@ -19,7 +19,7 @@
         {
             <p class="muted">Notebook execution is disabled on this server.</p>
         }
-        <a class="button secondary" href="@($"/notebooks/{LessonId}{(Python ? "?lang=py" : "")}")" download><CourseIcon Name="download" /> Download .ipynb</a>
+        <a class="button secondary" href="@($"/notebooks/{LessonId}{(Lang == "m" ? "" : "?lang=" + Lang)}")" download><CourseIcon Name="download" /> Download .ipynb</a>
     </div>
     <p role="status" class="run-status">@(running ? "Running notebook with JupyterSharp…" : result?.Message)</p>
     @if (result?.Html is { } html)
@@ -33,7 +33,7 @@
     @foreach (var cell in cells)
     {
         <section class="cell">
-            <div class="cell-label">Cell @(cell.Index + 1) · @(cell.IsMarkdown ? "Markdown" : lesson.IsPython ? "PySharp" : "MatSharp")</div>
+            <div class="cell-label">Cell @(cell.Index + 1) · @(cell.IsMarkdown ? "Markdown" : lesson.Language.Label)</div>
             @if (cell.IsMarkdown)
             {
                 <div class="prose">@((MarkupString)cell.Source)</div>
@@ -64,7 +64,7 @@
 
 @code {
     [Parameter, EditorRequired] public string LessonId { get; set; } = "";
-    [Parameter] public bool Python { get; set; }
+    [Parameter] public string Lang { get; set; } = "m";
     private Lesson? lesson;
     private Cell[] cells = [];
     private bool running;
@@ -74,7 +74,7 @@
 
     protected override void OnInitialized()
     {
-        lesson = Catalog.Find(LessonId)?.In(Python);
+        lesson = Catalog.Find(LessonId)?.In(CourseLanguage.From(Lang));
         if (lesson is null)
             return;
 
@@ -99,7 +99,7 @@
         }).ToArray();
     }
 
-    // The editor language of a cell (vscode.languageId): matsharp, csharp, pysharp.
+    // The editor language of a cell (vscode.languageId): matsharp, ndsharp (C#), pysharp.
     private static string CellLanguage(JsonElement cell) =>
         cell.TryGetProperty("metadata", out var metadata) && metadata.TryGetProperty("vscode", out var vscode) &&
         vscode.TryGetProperty("languageId", out var id) && id.GetString() is { Length: > 0 } language ? language : "matsharp";

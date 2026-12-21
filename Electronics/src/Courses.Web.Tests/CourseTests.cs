@@ -18,11 +18,11 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
         Assert.Equal(149, Catalog.All.Count);
         Assert.Equal("Sound, spectrum and equalisation", Catalog.Parts[13].Title);
         Assert.All(Catalog.All, lesson => Assert.True(File.Exists(lesson.Markdown), $"{lesson.Id} has no lesson.m.md"));
-        Assert.All(Catalog.All, lesson =>
+        Assert.All(Catalog.All, lesson => Assert.All(CourseLanguage.All, language =>
         {
-            Assert.True(lesson.HasPython, $"{lesson.Id} has no lesson.py.ipynb");
-            Assert.True(File.Exists(lesson.In(python: true).Markdown), $"{lesson.Id} has no lesson.py.md");
-        });
+            Assert.True(lesson.Has(language), $"{lesson.Id} has no lesson.{language.Key}.ipynb");
+            Assert.True(File.Exists(lesson.In(language).Markdown), $"{lesson.Id} has no lesson.{language.Key}.md");
+        }));
     }
 
     [Fact]
@@ -34,7 +34,7 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
         var links = new HashSet<string>();
 
         foreach (var lesson in Catalog.All)
-            foreach (var url in new[] { lesson.Url, lesson.Url + "?view=notebook", lesson.Url + "?lang=py", lesson.Url + "?view=notebook&lang=py" })
+            foreach (var url in CourseLanguage.All.SelectMany(language => new[] { lesson.Link(language), lesson.Link(language, "notebook") }))
             {
                 var response = await client.GetAsync(url);
                 if (response.StatusCode != HttpStatusCode.OK)
@@ -43,8 +43,8 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
                     continue;
                 }
                 var html = await response.Content.ReadAsStringAsync();
-                if (url.EndsWith("lang=py") && html.Contains($"src=\"/media/{lesson.Id}/cell-"))
-                    problems.Add($"{url}: shows a MatSharp figure");
+                if (url.Contains("lang=") && html.Contains($"src=\"/media/{lesson.Id}/cell-"))
+                    problems.Add($"{url}: shows a MatSharp figure in another language");
                 if (html.Contains("href=\"\""))
                     problems.Add($"{url}: a link leads nowhere");
                 foreach (Match match in Regex.Matches(html, "(?:src|href)=\"(/media/[^\"]+)\""))
@@ -60,8 +60,9 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
                 problems.Add($"{url}: {(int)response.StatusCode}");
         }
 
-        Assert.True(media.Count(url => !url.Contains("/py/")) > 300, $"only {media.Count} figures found");
+        Assert.True(media.Count(url => !url.Contains("/py/") && !url.Contains("/cs/")) > 300, $"only {media.Count} figures found");
         Assert.True(media.Count(url => url.Contains("/py/")) > 300, "too few PySharp figures");
+        Assert.True(media.Count(url => url.Contains("/cs/")) > 300, "too few C# figures");
         Assert.Empty(problems);
     }
 }

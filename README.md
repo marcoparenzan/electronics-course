@@ -42,3 +42,9 @@ See [the application](Electronics/src/README.md).
 ## License
 
 MIT, Copyright (c) 2026 Marco Parenzan; see [LICENSE](LICENSE).
+
+## C# version
+
+Every lesson also has a C# notebook, `lesson.cs.ipynb`, with the same text and the same cells; `lesson.cs.md` and `lesson.cs_images` are generated from it.
+It runs on the `ndsharp` kernel (`NDSharp.JupyterSharp.Kernel` 0.1.0-net11-preview.4 or later), which imports the short functions of `NDSharp.Science`: the cells need no `#r` and no `using`.
+The C# notebooks were translated from the PySharp ones and use the same numerical methods and random generator, so the numbers they print agree with the PySharp run.
