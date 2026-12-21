@@ -2,7 +2,7 @@
 
 **Question.** Why does the stage of chapter 7.2 lose the bass, and which capacitor is to blame?
 
-**You need:** [chapter 7.2](../../07-one-transistor-amplifiers/02-common-emitter/lesson.md) and [chapter 4.6](../../04-poles-zeros-and-frequency-response/06-bode-plots-one-pole-one-zero/lesson.md). **You get:** each coupling and bypass capacitor as a pole, and how to size them.
+**You need:** [chapter 7.2](../../07-one-transistor-amplifiers/02-common-emitter/lesson.m.md) and [chapter 4.6](../../04-poles-zeros-and-frequency-response/06-bode-plots-one-pole-one-zero/lesson.m.md). **You get:** each coupling and bypass capacitor as a pole, and how to size them.
 
 ## The circuit
 
@@ -159,6 +159,6 @@ print('3.  accept degeneration (chapter 7.3), or bias with two supplies or a dif
 - Series capacitors are high-pass poles.
 - The bypass capacitor usually dominates.
 
-**Next:** [chapter 8.2](../02-high-frequency-response/lesson.md): the other end.
+**Next:** [chapter 8.2](../02-high-frequency-response/lesson.m.md): the other end.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

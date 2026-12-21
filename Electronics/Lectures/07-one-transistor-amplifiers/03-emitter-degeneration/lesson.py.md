@@ -2,7 +2,7 @@
 
 **Question.** The gain of chapter 7.2 depends on the current and the temperature. Can we have a gain set by two resistors?
 
-**You need:** [chapter 7.2](../02-common-emitter/lesson.md). **You get:** feedback in its simplest form, before its name (part 9).
+**You need:** [chapter 7.2](../02-common-emitter/lesson.m.md). **You get:** feedback in its simplest form, before its name (part 9).
 
 ## The circuit
 
@@ -133,6 +133,6 @@ print(f'3.  {1 + gm*220:.1f}')
 - $A_v pprox -R_C/R_e$.
 - Input resistance rises, gain spread falls.
 
-**Next:** [chapter 7.4](../04-the-emitter-follower/lesson.md) takes the output from the emitter.
+**Next:** [chapter 7.4](../04-the-emitter-follower/lesson.m.md) takes the output from the emitter.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

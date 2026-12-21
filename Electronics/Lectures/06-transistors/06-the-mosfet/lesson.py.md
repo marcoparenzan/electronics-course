@@ -2,7 +2,7 @@
 
 **Question.** With an insulated gate, what decides whether current flows, and how much?
 
-**You need:** [chapter 6.5](../05-the-jfet/lesson.md). **You get:** threshold, the two conducting regions and where the square law fails.
+**You need:** [chapter 6.5](../05-the-jfet/lesson.m.md). **You get:** threshold, the two conducting regions and where the square law fails.
 
 ## The circuit
 
@@ -130,6 +130,6 @@ print(f'3.  {1e3*np.sqrt(2*k*10e-3):.0f} mA/V')
 - Threshold, triode, saturation.
 - Insulated gate: no DC current, only charge.
 
-**Next:** [chapter 6.7](../07-mosfet-switch-and-cmos-inverter/lesson.md): switching.
+**Next:** [chapter 6.7](../07-mosfet-switch-and-cmos-inverter/lesson.m.md): switching.
 
 **Further reading** (not consulted while writing this lesson). Any text on semiconductor devices or digital circuits.

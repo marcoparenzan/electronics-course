@@ -2,7 +2,7 @@
 
 **Question.** Why measure the result, if we can compute the input that produces it?
 
-**You need:** [chapter 9.1](../../09-feedback-and-stability/01-negative-feedback/lesson.md). **You get:** a heater driven blind and driven by its error, under a disturbance.
+**You need:** [chapter 9.1](../../09-feedback-and-stability/01-negative-feedback/lesson.m.md). **You get:** a heater driven blind and driven by its error, under a disturbance.
 
 ## The circuit
 
@@ -146,6 +146,6 @@ print('3.  errors of the sensor: the loop follows what it measures')
 - Open loop trusts the model; closed loop trusts the measurement.
 - Disturbances are divided by $1 + $ loop gain.
 
-**Next:** [chapter 13.2](../02-modelling-a-dc-motor/lesson.md).
+**Next:** [chapter 13.2](../02-modelling-a-dc-motor/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

@@ -2,7 +2,7 @@
 
 **Question.** A third-order filter is switched on with a step. What does the output do, and which pole decides how long it takes?
 
-**You need:** [chapter 4.4](../04-poles-and-zeros/lesson.md). **You get:** partial fractions, the meaning of each pole in time, and the idea of the dominant pole.
+**You need:** [chapter 4.4](../04-poles-and-zeros/lesson.m.md). **You get:** partial fractions, the meaning of each pole in time, and the idea of the dominant pole.
 
 ## The circuit
 
@@ -155,6 +155,6 @@ print('3.  t exp(-3t)')
 - The pole nearest the imaginary axis lasts longest.
 - Zeros change the weights, not the exponentials.
 
-**Next:** [chapter 4.6](../06-bode-plots-one-pole-one-zero/lesson.md) draws frequency responses by hand.
+**Next:** [chapter 4.6](../06-bode-plots-one-pole-one-zero/lesson.m.md) draws frequency responses by hand.
 
 **Further reading** (not consulted while writing this lesson). Any introduction to signals and systems.

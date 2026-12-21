@@ -2,7 +2,7 @@
 
 **Question.** How much information is lost when a voltage becomes a number?
 
-**You need:** [chapter 12.6](../06-digital-to-analogue/lesson.md). **You get:** quantisation noise, the successive-approximation converter, the flash converter.
+**You need:** [chapter 12.6](../06-digital-to-analogue/lesson.m.md). **You get:** quantisation noise, the successive-approximation converter, the flash converter.
 
 ## The circuit
 

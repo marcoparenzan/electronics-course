@@ -1,0 +1,233 @@
+# 1.3 Kirchhoff's two laws
+
+**Question.** In a running car, the alternator and the battery feed the lamps together. How many lamps can we switch on before the battery starts to drain?
+
+**You need:** [chapter 1.1](../01-charge-current-voltage-power/lesson.m.md) (signs, power) and [chapter 1.2](../02-resistance-and-real-resistors/lesson.m.md) (Ohm's law). **You get:** the two laws that hold in every circuit of this course, and a way to turn a circuit into a linear system.
+
+## The circuit
+
+The alternator and the battery are modelled as a voltage with a small resistance in series. The lamps are equal and connected side by side.
+
+| Symbol | Meaning | Value |
+|---|---|---|
+| $E_1,\ R_1$ | alternator: voltage and resistance | 14 V, 0.1 Ω |
+| $E_2,\ R_2$ | battery: voltage and resistance | 12.6 V, 0.05 Ω |
+| $R$ | all the lamps together | $6/n$ Ω |
+| $n$ | number of lamps switched on | |
+| $i_1,\ i_2,\ i_3$ | currents in the three branches | unknown, A |
+| $v$ | voltage of $a$ with respect to $b$ | unknown, V |
+
+Why $6/n$? Each lamp has 6 Ω and sees the same voltage $v$, so it takes $v/6$. Together they take $n\,v/6$, as one resistor of $6/n$ would.
+
+The arrow of $i_2$ points out of the battery. If $i_2$ comes out negative, the battery is being charged.
+
+```matlab
+schematic({
+  'vsource 0,5 0,0 @left E_1'
+  'resistor 0,5 2.2,5 R_1'
+  'current 2.2,5 4,5 i_1'
+  'battery 4,1.7 4,0 @left E_2'
+  'resistor 4,1.7 4,3.4 @left R_2'
+  'current 4,3.4 4,5 @left i_2'
+  'current 4,5 7,5 i_3'
+  'resistor 7,5 7,0 @left R'
+  'wire 7,0 4,0'
+  'wire 4,0 0,0'
+  'text 4,5.5 a'
+  'text 4,-0.5 b'
+  'voltage 8,4.6 8,0.4 v'
+}, 'Alternator, battery and lamps')
+```
+
+![Figure 1](lesson.m_images/cell-002-1.svg)
+
+## Equations
+
+Some words first. A **branch** is a path with a single current. A **node** is a point where branches meet. A **loop** is a closed walk along the branches. Here there are 3 branches, 2 nodes ($a$ and $b$) and 3 loops: left, right and the outer one.
+
+### The current law
+
+Charge is neither created nor destroyed, and a node has no room to store it. What enters in a second must leave in the same second:
+
+$$\sum_{\text{entering}} i = \sum_{\text{leaving}} i \tag{1}$$
+
+At node $a$:
+
+$$i_1 + i_2 - i_3 = 0 \tag{2}$$
+
+Node $b$ gives the same equation with all the signs changed. It says nothing new. In general, $N$ nodes give $N-1$ independent equations.
+
+### The voltage law
+
+Voltage is energy per coulomb. Carry one coulomb around a loop: it returns to the start with the energy it had. The gains and the losses cancel:
+
+$$\sum_{\text{loop}} v = 0 \tag{3}$$
+
+Walk along the left loop clockwise. We gain $E_1$ and lose $R_1 i_1$. Then we go down the battery branch, whose voltage from $a$ to $b$ is $E_2 - R_2 i_2$. In the right loop we go up the battery branch and down through the lamps:
+
+$$E_1 - R_1 i_1 - (E_2 - R_2 i_2) = 0 \tag{4}$$
+
+$$(E_2 - R_2 i_2) - R\,i_3 = 0 \tag{5}$$
+
+The outer loop gives $E_1 - R_1 i_1 - R\,i_3 = 0$. It is the sum of (4) and (5): nothing new again. With $B$ branches and $N$ nodes in one piece, the independent loops are $B - N + 1$. So the total is always
+
+$$(N-1) + (B-N+1) = B \tag{6}$$
+
+As many equations as unknown currents: exactly what we need.
+
+### By hand
+
+Every branch joins $a$ and $b$, so each current can be written with $v$:
+
+$$i_1 = \frac{E_1 - v}{R_1}, \qquad i_2 = \frac{E_2 - v}{R_2}, \qquad i_3 = \frac{v}{R} \tag{7}$$
+
+Put them in (2) and solve for $v$:
+
+$$v = \frac{E_1/R_1 + E_2/R_2}{1/R_1 + 1/R_2 + 1/R} \tag{8}$$
+
+### As a linear system
+
+Without any trick, (2), (4) and (5) are three linear equations. Constants go to the right:
+
+$$\begin{bmatrix} 1 & 1 & -1 \\ R_1 & -R_2 & 0 \\ 0 & R_2 & R \end{bmatrix}
+\begin{bmatrix} i_1 \\ i_2 \\ i_3 \end{bmatrix} =
+\begin{bmatrix} 0 \\ E_1 - E_2 \\ E_2 \end{bmatrix} \tag{9}$$
+
+The hand method needs a good idea for every new circuit. The matrix needs only patience, and patience is what computers have.
+
+## Compute
+
+Three lamps, with the matrix.
+
+```matlab
+E1 = 14;    R1 = 0.1;
+E2 = 12.6;  R2 = 0.05;
+Rlamp = 6;
+
+function i = branch_currents(E1, R1, E2, R2, R)
+  M = [1 1 -1; R1 -R2 0; 0 R2 R];              % (9)
+  i = M \ [0; E1 - E2; E2];
+end
+
+n = 3;
+i = branch_currents(E1, R1, E2, R2, Rlamp/n);
+printf('alternator %.2f A, battery %.2f A, lamps %.2f A\n', i)
+```
+
+```text
+alternator 11.48 A, battery -5.05 A, lamps 6.43 A
+```
+
+The battery current is negative: with three lamps the alternator feeds them **and** charges the battery. We did not have to know that when we drew the arrow. A wrong guess only changes a sign.
+
+Now switch on one lamp after the other.
+
+```matlab
+lamps = 1:12;
+currents = zeros(3, numel(lamps));
+for n = lamps
+  currents(:,n) = branch_currents(E1, R1, E2, R2, Rlamp/n);
+end
+
+figure; hold on
+plot(lamps, currents(3,:), 'k-', 'LineWidth', 1)
+plot(lamps, currents(1,:), 'o-', 'Color', [0.165 0.471 0.839], 'LineWidth', 2)
+plot(lamps, currents(2,:), 's-', 'Color', [0.922 0.408 0.204], 'LineWidth', 2)
+plot([0 13], [0 0], 'k:')
+legend('lamps', 'alternator', 'battery', 'Location', 'northwest')
+xlim([0.5 12.5]); xlabel('lamps switched on'); ylabel('current (A)')
+title('Who feeds the lamps')
+```
+
+![Figure 2](lesson.m_images/cell-007-1.png)
+
+The battery current crosses zero between six and seven lamps. The exact point needs no plot. When $i_2 = 0$, (7) gives $v = E_2$, so the alternator gives $(E_1-E_2)/R_1$ and each lamp takes $E_2/R_{lamp}$:
+
+$$n_0 = \frac{(E_1 - E_2)/R_1}{E_2/R_{lamp}} \tag{10}$$
+
+```matlab
+n0 = ((E1 - E2)/R1) / (E2/Rlamp)               % (10)
+printf('battery with 6 lamps: %.2f A,  with 7 lamps: %.2f A\n', currents(2,6), currents(2,7))
+```
+
+```text
+n0 = 6.6667
+battery with 6 lamps: -0.90 A,  with 7 lamps: 0.45 A
+```
+
+## Check
+
+**First check: two methods.** The matrix (9) and the formula (8) must give the same currents for every number of lamps.
+
+**Second check: energy.** In chapter 1.1 the powers of a circuit added up to zero. The two sources give $E_1 i_1 + E_2 i_2$, and each resistance absorbs $R\,i^2$. A battery that charges gives a negative power, that is, it absorbs.
+
+**Third check: the equation we threw away.** The outer loop must add no information: the matrix with all four equations must still have rank 3.
+
+```matlab
+R = Rlamp ./ lamps;
+v = (E1/R1 + E2/R2) ./ (1/R1 + 1/R2 + 1./R);   % (8)
+byhand = [(E1 - v)/R1; (E2 - v)/R2; v./R];     % (7)
+assert(max(max(abs(byhand - currents))) < 1e-10, 'matrix and hand formula disagree')
+
+given    = E1*currents(1,:) + E2*currents(2,:);
+absorbed = R1*currents(1,:).^2 + R2*currents(2,:).^2 + R.*currents(3,:).^2;
+assert(max(abs(given - absorbed)) < 1e-9, 'energy is not conserved')
+
+all_four = [1 1 -1; R1 -R2 0; 0 R2 R(1); R1 0 R(1)];
+assert(rank(all_four) == 3, 'the outer loop should add nothing')
+assert(currents(2,6) < 0 && currents(2,7) > 0 && n0 > 6 && n0 < 7)
+disp('all checks passed')
+```
+
+```text
+all checks passed
+```
+
+### Answer
+
+Six lamps. With the seventh, the alternator alone cannot hold the voltage above the 12.6 V of the battery, and the battery starts to give current.
+
+## Limits
+
+- **The models are simple.** The resistance of a battery changes with its charge, its age and the temperature. A real alternator has a regulator that moves $E_1$. Our number is right for our values, not for your car.
+- **A lamp is not a fixed resistance** (chapter 1.2). Here $v$ changes by less than 1 V, so a constant is acceptable.
+- **The current law needs a node that stores no charge.** Two metal plates facing each other do store it. They become a component of their own, the capacitor (chapter 2.1), and then the law holds again.
+- **The voltage law needs a loop with no changing magnetic field through it.** Near a transformer, two voltmeters on the same two points can disagree.
+- **Both laws need a small circuit.** Electric signals travel at about 20 cm per nanosecond in a cable. If a signal changes faster than it crosses the circuit, the current is not the same at the two ends of a wire.
+
+## Exercises
+
+1. Four wires meet at a node. Currents of 3 A and 0.5 A enter from two of them, 1.2 A leaves from the third. What happens in the fourth?
+2. Someone connects a second battery, equal to $E_2, R_2$, with the poles **exchanged**. What current flows in the loop of the two batteries, and what power becomes heat?
+3. The alternator gets old and gives 13.5 V. How many lamps now?
+
+### Solutions
+
+```matlab
+% 1: current law
+printf('1.  %.1f A leaves\n', 3 + 0.5 - 1.2)
+
+% 2: voltage law; the two voltages push the same way round the loop
+i_loop = (E2 + E2) / (R2 + R2);
+printf('2.  %.0f A, %.0f W: never try it\n', i_loop, 2*R2*i_loop^2)
+
+% 3: equation (10)
+n0 = ((13.5 - E2)/R1) / (E2/Rlamp);
+printf('3.  n0 = %.2f, so %d lamps\n', n0, floor(n0))
+```
+
+```text
+1.  2.3 A leaves
+2.  252 A, 6350 W: never try it
+3.  n0 = 4.29, so 4 lamps
+```
+
+## Summary
+
+- At a node the currents add up to zero, because charge is conserved. Around a loop the voltages add up to zero, because energy is.
+- $N-1$ nodes and $B-N+1$ loops give exactly $B$ independent equations for $B$ currents.
+- The arrows are free. A negative result means that the current flows the other way.
+
+**Next:** [chapter 1.4](../04-series-parallel-voltage-divider/lesson.m.md) finds the shortcuts for the two most common connections, and the trap in the most common circuit of all.
+
+**Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The values of the car circuit are round numbers chosen for this lesson.

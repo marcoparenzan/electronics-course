@@ -2,7 +2,7 @@
 
 **Question.** Where must a transistor sit to amplify, and where to act as a switch?
 
-**You need:** [chapter 6.1](../01-the-bipolar-transistor/lesson.md). **You get:** the output curves, the three regions and the Early effect.
+**You need:** [chapter 6.1](../01-the-bipolar-transistor/lesson.m.md). **You get:** the output curves, the three regions and the Early effect.
 
 ## The circuit
 
@@ -135,6 +135,6 @@ print(f'3.  {(100 + 5)/1e-3/1e3:.0f} kohm')
 - Three regions: cutoff, active, saturation.
 - The Early effect gives a finite output resistance.
 
-**Next:** [chapter 6.3](../03-the-transistor-as-a-switch/lesson.md) uses the two ends.
+**Next:** [chapter 6.3](../03-the-transistor-as-a-switch/lesson.m.md) uses the two ends.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

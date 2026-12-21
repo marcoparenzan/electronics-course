@@ -2,7 +2,7 @@
 
 **Question.** A relay coil of 100 mH and 120 Ω works on 12 V. A transistor switches it off. What voltage does the transistor see, and how do we keep it alive?
 
-**You need:** [chapter 2.2](../02-the-inductor/lesson.md) (the inductor) and [chapter 2.3](../03-rc-time-constant/lesson.md) (exponentials). **You get:** the RL time constant, and why every relay has a diode next to it.
+**You need:** [chapter 2.2](../02-the-inductor/lesson.m.md) (the inductor) and [chapter 2.3](../03-rc-time-constant/lesson.m.md) (exponentials). **You get:** the RL time constant, and why every relay has a diode next to it.
 
 ## The circuit
 
@@ -176,6 +176,6 @@ print(f'3.  {1000*0.1*0.1**2/2:.1f} mJ')
 - A coil keeps its current at any cost in voltage.
 - A diode gives the current a way out; extra resistance trades voltage for speed.
 
-**Next:** [chapter 2.5](../05-rlc-oscillation-and-damping/lesson.md) puts both memories in one circuit, and the response starts to swing.
+**Next:** [chapter 2.5](../05-rlc-oscillation-and-damping/lesson.m.md) puts both memories in one circuit, and the response starts to swing.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The relay values are typical, chosen for this lesson.

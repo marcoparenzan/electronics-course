@@ -2,7 +2,7 @@
 
 **Question.** An amplifier with a gain of 100 is placed between a microphone of 10 kΩ and a load of 8 Ω. Why does almost nothing come out?
 
-**You need:** [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.md) and [chapter 1.6](../../01-circuits-constant-in-time/06-linearity-superposition-controlled-sources/lesson.md). **You get:** gain, input and output resistance, and the four kinds of amplifier.
+**You need:** [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.m.md) and [chapter 1.6](../../01-circuits-constant-in-time/06-linearity-superposition-controlled-sources/lesson.m.md). **You get:** gain, input and output resistance, and the four kinds of amplifier.
 
 ## The circuit
 
@@ -141,6 +141,6 @@ print(f'3.  {99*Rs/1e3:.0f} kohm')
 - Gain alone says little: $R_{in}$ and $R_{out}$ decide what is left.
 - Buffers trade voltage gain for drive.
 
-**Next:** [chapter 7.2](../02-common-emitter/lesson.md) builds a real one.
+**Next:** [chapter 7.2](../02-common-emitter/lesson.m.md) builds a real one.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

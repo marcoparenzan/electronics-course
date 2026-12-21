@@ -2,7 +2,7 @@
 
 **Question.** How does a chip produce an adjustable average voltage with only two output levels?
 
-**You need:** [chapter 12.4](../04-latches-and-flip-flops/lesson.md) and [chapter 4.1](../../04-poles-zeros-and-frequency-response/01-complex-frequency-s/lesson.md). **You get:** state tables, a counter and a comparator as a PWM generator, its filtered output.
+**You need:** [chapter 12.4](../04-latches-and-flip-flops/lesson.m.md) and [chapter 4.1](../../04-poles-zeros-and-frequency-response/01-complex-frequency-s/lesson.m.md). **You get:** state tables, a counter and a comparator as a PWM generator, its filtered output.
 
 ## The circuit
 
@@ -182,6 +182,6 @@ print('3.  one half')
 - State, next-state logic, output logic.
 - Counter + comparator = PWM.
 
-**Next:** [chapter 12.6](../06-digital-to-analogue/lesson.md).
+**Next:** [chapter 12.6](../06-digital-to-analogue/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

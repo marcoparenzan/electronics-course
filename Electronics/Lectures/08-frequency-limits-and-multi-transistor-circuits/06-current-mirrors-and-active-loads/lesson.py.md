@@ -2,7 +2,7 @@
 
 **Question.** Integrated circuits have few resistors. How do they set currents and get high gain?
 
-**You need:** [chapter 6.2](../../06-transistors/02-characteristic-curves/lesson.md). **You get:** the current mirror, its errors, and the gain with a transistor as load.
+**You need:** [chapter 6.2](../../06-transistors/02-characteristic-curves/lesson.m.md). **You get:** the current mirror, its errors, and the gain with a transistor as load.
 
 ## The circuit
 
@@ -153,6 +153,6 @@ print('3.  gm grows with the current as much as ro falls')
 - Same $v_{BE}$, same current.
 - Active loads turn $r_o$ into gain.
 
-**Next:** [chapter 8.7](../07-the-differential-pair/lesson.md): the input stage of every op-amp.
+**Next:** [chapter 8.7](../07-the-differential-pair/lesson.m.md): the input stage of every op-amp.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

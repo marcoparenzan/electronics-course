@@ -2,7 +2,7 @@
 
 **Question.** Why does the output of a boost first go down when we ask for more?
 
-**You need:** [chapter 4.9](../../04-poles-zeros-and-frequency-response/09-phase-delay-and-right-half-plane-zeros/lesson.md) and [chapter 15.4](../04-boost-and-buck-boost/lesson.md). **You get:** the averaged model, its small-signal transfer function and the right-half-plane zero.
+**You need:** [chapter 4.9](../../04-poles-zeros-and-frequency-response/09-phase-delay-and-right-half-plane-zeros/lesson.m.md) and [chapter 15.4](../04-boost-and-buck-boost/lesson.m.md). **You get:** the averaged model, its small-signal transfer function and the right-half-plane zero.
 
 ## The circuit
 
@@ -179,6 +179,6 @@ print('3.  its switch connects the source to the output filter directly')
 
 - Average the states; linearise; watch for the RHP zero.
 
-**Next:** [chapter 15.9](../09-controlling-a-converter/lesson.md).
+**Next:** [chapter 15.9](../09-controlling-a-converter/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

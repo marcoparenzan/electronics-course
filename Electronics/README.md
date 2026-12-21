@@ -1,6 +1,6 @@
 # Electronics, step by step
 
-149 lessons in 17 parts, each with a MatSharp notebook (`lesson.ipynb`) and a PySharp one (`lesson.py.ipynb`). Written and run; not yet reviewed.
+149 lessons in 17 parts, each with a MatSharp notebook (`lesson.m.ipynb`) and a PySharp one (`lesson.py.ipynb`). Written and run; not yet reviewed.
 
 | Where | What |
 |---|---|

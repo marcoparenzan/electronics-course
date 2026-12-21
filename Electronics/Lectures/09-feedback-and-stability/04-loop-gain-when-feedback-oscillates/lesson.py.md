@@ -2,7 +2,7 @@
 
 **Question.** The more loop gain, the better. Why not take as much as possible?
 
-**You need:** [chapter 4.4](../../04-poles-zeros-and-frequency-response/04-poles-and-zeros/lesson.md) and [chapter 9.3](../03-feedback-bandwidth-and-distortion/lesson.md). **You get:** closed-loop poles moving with the gain, and the limit of stability.
+**You need:** [chapter 4.4](../../04-poles-zeros-and-frequency-response/04-poles-and-zeros/lesson.m.md) and [chapter 9.3](../03-feedback-bandwidth-and-distortion/lesson.m.md). **You get:** closed-loop poles moving with the gain, and the limit of stability.
 
 ## The circuit
 
@@ -120,6 +120,6 @@ print(f'3.  1/7 = {1/7:.3f} of the final value')
 - Closed-loop poles: $1 + L(s) = 0$.
 - Phase $-180°$ with $\lvert L\rvert \ge 1$: instability.
 
-**Next:** [chapter 9.5](../05-the-nyquist-criterion/lesson.md): deciding it from a drawing.
+**Next:** [chapter 9.5](../05-the-nyquist-criterion/lesson.m.md): deciding it from a drawing.
 
 **Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

@@ -2,7 +2,7 @@
 
 **Question.** Two microphones give a few thousandths of a volt each. We want both voices from one loudspeaker of 8 Ω. Why can't we just connect the wires, and what must the box in the middle do?
 
-**You need:** [chapter 1.4](../04-series-parallel-voltage-divider/lesson.md) (dividers) and [chapter 1.5](../05-thevenin-norton-maximum-power/lesson.md) (Thévenin). **You get:** a method to treat one source at a time, and the first model of an amplifier.
+**You need:** [chapter 1.4](../04-series-parallel-voltage-divider/lesson.m.md) (dividers) and [chapter 1.5](../05-thevenin-norton-maximum-power/lesson.m.md) (Thévenin). **You get:** a method to treat one source at a time, and the first model of an amplifier.
 
 ## The circuit
 
@@ -270,6 +270,6 @@ print(f'3.  a resistor of {1/40e-3:.0f} ohm')
 - A controlled source stays on always. Its constant belongs to the matrix, not to the right side.
 - First model of an amplifier: input resistance, gain, output resistance. All three decide what the load gets.
 
-**Next:** [chapter 1.7](../07-nodal-analysis/lesson.md) stops drawing loops, and lets the computer write the equations.
+**Next:** [chapter 1.7](../07-nodal-analysis/lesson.m.md) stops drawing loops, and lets the computer write the equations.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for superposition. The values of microphones and amplifier are round numbers chosen for this lesson.

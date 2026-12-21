@@ -2,7 +2,7 @@
 
 **Question.** We know the voltage now and the rule for its slope. How do we step forward in time, and can the steps be too large?
 
-**You need:** [chapter 2.3](../03-rc-time-constant/lesson.md) (RC) and [chapter 2.5](../05-rlc-oscillation-and-damping/lesson.md) (RLC). **You get:** three integration methods, how accurate and how stable each one is, and why a circuit simulator uses the third.
+**You need:** [chapter 2.3](../03-rc-time-constant/lesson.m.md) (RC) and [chapter 2.5](../05-rlc-oscillation-and-damping/lesson.m.md) (RLC). **You get:** three integration methods, how accurate and how stable each one is, and why a circuit simulator uses the third.
 
 ## The circuit
 
@@ -254,6 +254,6 @@ print(f'3.  factor {g_fe(1):g}: the voltage reaches zero in one step, the true o
 - Backward Euler: implicit, first order, always stable, damps.
 - Trapezoidal: implicit, second order, always stable, keeps energy, can ring on jumps.
 
-**Next:** [chapter 2.7](../07-companion-models/lesson.md) turns a capacitor into a resistor and a source, and the simulator of part 1 learns time.
+**Next:** [chapter 2.7](../07-companion-models/lesson.m.md) turns a capacitor into a resistor and a source, and the simulator of part 1 learns time.
 
 **Further reading** (not consulted while writing this lesson). The three methods are standard numerical analysis; their use in circuit simulation follows the SPICE family of programs. The code is written for this lesson.

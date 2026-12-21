@@ -4,14 +4,14 @@ Negative feedback: what it buys, when it turns into oscillation, how to measure 
 
 | # | Chapter | Pages |
 |---|---|---|
-| 9.1 | Negative feedback | [read](01-negative-feedback/lesson.md), [notebook](01-negative-feedback/lesson.ipynb) |
-| 9.2 | The four feedback topologies | [read](02-the-four-feedback-topologies/lesson.md), [notebook](02-the-four-feedback-topologies/lesson.ipynb) |
-| 9.3 | Feedback, bandwidth and distortion | [read](03-feedback-bandwidth-and-distortion/lesson.md), [notebook](03-feedback-bandwidth-and-distortion/lesson.ipynb) |
-| 9.4 | Loop gain: when feedback oscillates | [read](04-loop-gain-when-feedback-oscillates/lesson.md), [notebook](04-loop-gain-when-feedback-oscillates/lesson.ipynb) |
-| 9.5 | The Nyquist criterion | [read](05-the-nyquist-criterion/lesson.md), [notebook](05-the-nyquist-criterion/lesson.ipynb) |
-| 9.6 | Gain margin and phase margin | [read](06-gain-margin-and-phase-margin/lesson.md), [notebook](06-gain-margin-and-phase-margin/lesson.ipynb) |
-| 9.7 | Compensation | [read](07-compensation/lesson.md), [notebook](07-compensation/lesson.ipynb) |
-| 9.1 | Interconnection | [read](01-negative-feedback/lesson.md), [notebook](01-negative-feedback/lesson.ipynb) |
-| 9.5 | Stability margins | [read](05-the-nyquist-criterion/lesson.md), [notebook](05-the-nyquist-criterion/lesson.ipynb) |
+| 9.1 | Negative feedback | [read](01-negative-feedback/lesson.m.md), [notebook](01-negative-feedback/lesson.m.ipynb) |
+| 9.2 | The four feedback topologies | [read](02-the-four-feedback-topologies/lesson.m.md), [notebook](02-the-four-feedback-topologies/lesson.m.ipynb) |
+| 9.3 | Feedback, bandwidth and distortion | [read](03-feedback-bandwidth-and-distortion/lesson.m.md), [notebook](03-feedback-bandwidth-and-distortion/lesson.m.ipynb) |
+| 9.4 | Loop gain: when feedback oscillates | [read](04-loop-gain-when-feedback-oscillates/lesson.m.md), [notebook](04-loop-gain-when-feedback-oscillates/lesson.m.ipynb) |
+| 9.5 | The Nyquist criterion | [read](05-the-nyquist-criterion/lesson.m.md), [notebook](05-the-nyquist-criterion/lesson.m.ipynb) |
+| 9.6 | Gain margin and phase margin | [read](06-gain-margin-and-phase-margin/lesson.m.md), [notebook](06-gain-margin-and-phase-margin/lesson.m.ipynb) |
+| 9.7 | Compensation | [read](07-compensation/lesson.m.md), [notebook](07-compensation/lesson.m.ipynb) |
+| 9.1 | Interconnection | [read](01-negative-feedback/lesson.m.md), [notebook](01-negative-feedback/lesson.m.ipynb) |
+| 9.5 | Stability margins | [read](05-the-nyquist-criterion/lesson.m.md), [notebook](05-the-nyquist-criterion/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

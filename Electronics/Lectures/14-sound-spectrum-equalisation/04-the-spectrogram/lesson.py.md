@@ -2,7 +2,7 @@
 
 **Question.** How can we see both when and at what frequency?
 
-**You need:** [chapter 14.3](../03-reading-a-spectrum/lesson.md). **You get:** the short-time transform and its time-frequency trade.
+**You need:** [chapter 14.3](../03-reading-a-spectrum/lesson.m.md). **You get:** the short-time transform and its time-frequency trade.
 
 ## The circuit
 
@@ -124,6 +124,6 @@ print(f'3.  {200 + 600*1.5:.0f} Hz')
 
 - Frames, windows, FFT, picture.
 
-**Next:** [chapter 14.5](../05-microphones-loudspeakers-crossovers/lesson.md).
+**Next:** [chapter 14.5](../05-microphones-loudspeakers-crossovers/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

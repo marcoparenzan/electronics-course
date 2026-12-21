@@ -2,7 +2,7 @@
 
 **Question.** How much does the four-resistor stage of chapter 6.4 amplify, and how large a signal can it deliver?
 
-**You need:** [chapter 6.4](../../06-transistors/04-biasing/lesson.md) and [chapter 6.8](../../06-transistors/08-small-signal-models/lesson.md). **You get:** gain, input and output resistance and output swing of the basic voltage amplifier.
+**You need:** [chapter 6.4](../../06-transistors/04-biasing/lesson.m.md) and [chapter 6.8](../../06-transistors/08-small-signal-models/lesson.m.md). **You get:** gain, input and output resistance and output swing of the basic voltage amplifier.
 
 ## The circuit
 
@@ -151,6 +151,6 @@ print(f'3.  {1/(1/47e3 + 1/10e3 + gm/400)/1e3:.2f} kohm')
 - Gain $-g_m(R_C\parallel R_L)$, set by the bias current.
 - Input resistance is modest.
 
-**Next:** [chapter 7.3](../03-emitter-degeneration/lesson.md) trades gain for predictability.
+**Next:** [chapter 7.3](../03-emitter-degeneration/lesson.m.md) trades gain for predictability.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

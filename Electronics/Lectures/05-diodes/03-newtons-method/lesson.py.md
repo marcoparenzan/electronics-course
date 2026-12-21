@@ -2,7 +2,7 @@
 
 **Question.** The nodal equations of chapter 1.8 were linear. With diodes they are not. How does a simulator solve them, and why does it sometimes fail?
 
-**You need:** [chapter 5.2](../02-the-diode-equation-and-the-load-line/lesson.md) and [chapter 1.8](../../01-circuits-constant-in-time/08-modified-nodal-analysis/lesson.md). **You get:** Newton's method, the companion model of a diode, voltage limiting, and **simulator v4**.
+**You need:** [chapter 5.2](../02-the-diode-equation-and-the-load-line/lesson.m.md) and [chapter 1.8](../../01-circuits-constant-in-time/08-modified-nodal-analysis/lesson.m.md). **You get:** Newton's method, the companion model of a diode, voltage limiting, and **simulator v4**.
 
 ## The circuit
 
@@ -235,6 +235,6 @@ print(f"3.  {1000*r.current['D1']:.3f} mA")
 - A diode becomes a conductance plus a source at each step.
 - Limit the voltage steps.
 
-**Next:** [chapter 5.4](../04-rectifiers/lesson.md) puts diodes to work on alternating current.
+**Next:** [chapter 5.4](../04-rectifiers/lesson.m.md) puts diodes to work on alternating current.
 
 **Further reading** (not consulted while writing this lesson). Texts on the numerical methods of circuit simulation, for instance on SPICE.

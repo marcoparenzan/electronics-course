@@ -2,7 +2,7 @@
 
 **Question.** An amplifier with no input delivers a sine, or a square wave. How is the frequency set?
 
-**You need:** [chapter 9.4](../../09-feedback-and-stability/04-loop-gain-when-feedback-oscillates/lesson.md) and [chapter 10.8](../08-comparators-and-the-schmitt-trigger/lesson.md). **You get:** the Wien bridge oscillator and the relaxation oscillator.
+**You need:** [chapter 9.4](../../09-feedback-and-stability/04-loop-gain-when-feedback-oscillates/lesson.m.md) and [chapter 10.8](../08-comparators-and-the-schmitt-trigger/lesson.m.md). **You get:** the Wien bridge oscillator and the relaxation oscillator.
 
 ## The circuit
 

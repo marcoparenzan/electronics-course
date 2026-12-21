@@ -2,7 +2,7 @@
 
 **Question.** A 900 Hz tone sampled 1000 times a second: what do we see?
 
-**You need:** [chapter 11.2](../../11-active-filters/02-butterworth-chebyshev-bessel/lesson.md). **You get:** aliasing, the sampling theorem, reconstruction and the anti-alias filter.
+**You need:** [chapter 11.2](../../11-active-filters/02-butterworth-chebyshev-bessel/lesson.m.md). **You get:** aliasing, the sampling theorem, reconstruction and the anti-alias filter.
 
 ## The circuit
 
@@ -153,6 +153,6 @@ print('3.  its rotation is above half the frame rate: it aliases to a negative f
 - Aliasing is irreversible.
 - Filter below $f_s/2$, then sample.
 
-**Next:** [chapter 13.11](../11-discretisation/lesson.md).
+**Next:** [chapter 13.11](../11-discretisation/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

@@ -2,7 +2,7 @@
 
 **Question.** Can we draw the frequency response of a first-order circuit with a ruler, and how wrong is it?
 
-**You need:** [chapter 4.4](../04-poles-and-zeros/lesson.md) and [chapter 3.7](../../03-complex-numbers-and-alternating-current/07-decibels-and-logarithmic-scales/lesson.md). **You get:** the asymptotes of one pole and one zero, for magnitude and phase.
+**You need:** [chapter 4.4](../04-poles-and-zeros/lesson.m.md) and [chapter 3.7](../../03-complex-numbers-and-alternating-current/07-decibels-and-logarithmic-scales/lesson.m.md). **You get:** the asymptotes of one pole and one zero, for magnitude and phase.
 
 ## The circuit
 
@@ -145,6 +145,6 @@ print(f'3.  +{np.angle(1+1j)*180/np.pi:.0f} degrees')
 - One zero: the mirror image.
 - Error at the corner: 3 dB.
 
-**Next:** [chapter 4.7](../07-bode-plots-putting-the-pieces-together/lesson.md) adds several of these.
+**Next:** [chapter 4.7](../07-bode-plots-putting-the-pieces-together/lesson.m.md) adds several of these.
 
 **Further reading** (not consulted while writing this lesson). Any introduction to control or to filter design.

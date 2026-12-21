@@ -2,7 +2,7 @@
 
 **Question.** How large a battery is worth having?
 
-**You need:** [chapter 16.6](../06-batteries/lesson.md) and [chapter 16.10](../10-a-year-of-energy/lesson.md). **You get:** the energy balance of a house with roof and battery, hour by hour.
+**You need:** [chapter 16.6](../06-batteries/lesson.m.md) and [chapter 16.10](../10-a-year-of-energy/lesson.m.md). **You get:** the energy balance of a house with roof and battery, hour by hour.
 
 ## The circuit
 

@@ -2,7 +2,7 @@
 
 **Question.** How is the current into the grid controlled?
 
-**You need:** [chapter 16.7](../07-synchronising-with-the-grid/lesson.md), [chapter 15.15](../../15-power-electronics/15-clarke-park-and-space-vectors/lesson.md) and [chapter 13.5](../../13-automatic-control/05-the-pid-controller/lesson.md). **You get:** the LCL filter with its resonance, and current control in the rotating frame.
+**You need:** [chapter 16.7](../07-synchronising-with-the-grid/lesson.m.md), [chapter 15.15](../../15-power-electronics/15-clarke-park-and-space-vectors/lesson.m.md) and [chapter 13.5](../../13-automatic-control/05-the-pid-controller/lesson.m.md). **You get:** the LCL filter with its resonance, and current control in the rotating frame.
 
 ## The circuit
 
@@ -196,6 +196,6 @@ print('3.  above the control band and below the ripple to be removed')
 
 - LCL filter; $dq$ current control with feed-forward.
 
-**Next:** [chapter 16.9](../09-power-quality-and-protection/lesson.md).
+**Next:** [chapter 16.9](../09-power-quality-and-protection/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

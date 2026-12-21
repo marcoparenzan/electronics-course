@@ -2,7 +2,7 @@
 
 **Question.** A tuned circuit is struck once and rings. How long does it ring, and how many oscillations do we see?
 
-**You need:** [chapter 3.2](../../03-complex-numbers-and-alternating-current/02-eulers-formula-and-phasors/lesson.md) (Euler's formula) and [chapter 2.5](../../02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.md) (RLC). **You get:** one number, $s$, that describes growth, decay and oscillation together.
+**You need:** [chapter 3.2](../../03-complex-numbers-and-alternating-current/02-eulers-formula-and-phasors/lesson.m.md) (Euler's formula) and [chapter 2.5](../../02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.m.md) (RLC). **You get:** one number, $s$, that describes growth, decay and oscillation together.
 
 ## The circuit
 
@@ -163,6 +163,6 @@ print(f'3.  {2*np.sqrt(L/C):.1f} ohm')
 - Natural frequencies are the roots of the circuit's polynomial.
 - $\sigma$ says how fast it dies, $\omega$ how fast it swings.
 
-**Next:** [chapter 4.2](../02-the-laplace-transform/lesson.md) uses $e^{st}$ to turn differential equations into algebra.
+**Next:** [chapter 4.2](../02-the-laplace-transform/lesson.m.md) uses $e^{st}$ to turn differential equations into algebra.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on transients; any introduction to signals and systems.

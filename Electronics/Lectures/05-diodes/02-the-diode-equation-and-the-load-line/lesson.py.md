@@ -2,7 +2,7 @@
 
 **Question.** A diode and a 1 kΩ resistor hang on 5 V. What current flows?
 
-**You need:** [chapter 5.1](../01-semiconductors-and-the-pn-junction/lesson.md) and [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.md). **You get:** the exponential law, the load line, and three ways to solve one circuit.
+**You need:** [chapter 5.1](../01-semiconductors-and-the-pn-junction/lesson.m.md) and [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.m.md). **You get:** the exponential law, the load line, and three ways to solve one circuit.
 
 ## The circuit
 
@@ -170,6 +170,6 @@ print(f'3.  {1000*(V - 2*v2)/R:.3f} mA')
 - The load line is the rest of the circuit.
 - Alternating between the two equations converges here.
 
-**Next:** [chapter 5.3](../03-newtons-method/lesson.md) solves any circuit with diodes.
+**Next:** [chapter 5.3](../03-newtons-method/lesson.m.md) solves any circuit with diodes.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on diodes.

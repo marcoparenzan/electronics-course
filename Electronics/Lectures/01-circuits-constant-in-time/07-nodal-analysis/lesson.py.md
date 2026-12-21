@@ -2,7 +2,7 @@
 
 **Question.** Solder twelve resistors of 1 kΩ along the edges of a cube. What resistance does an ohmmeter read between two opposite corners?
 
-**You need:** [chapter 1.3](../03-kirchhoffs-two-laws/lesson.md) (the current law) and some practice with matrices. **You get:** a procedure that writes the equations of any resistor network, with no loops to draw and no ideas to have.
+**You need:** [chapter 1.3](../03-kirchhoffs-two-laws/lesson.m.md) (the current law) and some practice with matrices. **You get:** a procedure that writes the equations of any resistor network, with no loops to draw and no ideas to have.
 
 ## The circuit
 
@@ -254,6 +254,6 @@ print(f'3.  {v:.3f} V; the battery gives {(12.6 - v)/0.05:.2f} A, that is, it ch
 - Each resistor stamps four numbers: $+G$ twice on the diagonal, $-G$ twice outside it.
 - Without a ground the matrix is singular, because only differences of voltage have a meaning.
 
-**Next:** [chapter 1.8](../08-modified-nodal-analysis/lesson.md) adds voltage sources and controlled sources, and the procedure becomes our first simulator.
+**Next:** [chapter 1.8](../08-modified-nodal-analysis/lesson.m.md) adds voltage sources and controlled sources, and the procedure becomes our first simulator.
 
 **Further reading** (not consulted while writing this lesson). The cube and the infinite net are classic puzzles of physics teaching. Nodal analysis by stamps is the method of the SPICE family of simulators; the derivation and the code are written for this lesson.

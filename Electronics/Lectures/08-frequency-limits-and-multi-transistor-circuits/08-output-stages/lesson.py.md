@@ -2,7 +2,7 @@
 
 **Question.** How do we drive a loudspeaker of 8 Ω without wasting most of the power?
 
-**You need:** [chapter 7.4](../../07-one-transistor-amplifiers/04-the-emitter-follower/lesson.md) and [chapter 7.7](../../07-one-transistor-amplifiers/07-distortion/lesson.md). **You get:** classes A, B and AB, crossover distortion and efficiency.
+**You need:** [chapter 7.4](../../07-one-transistor-amplifiers/04-the-emitter-follower/lesson.m.md) and [chapter 7.7](../../07-one-transistor-amplifiers/07-distortion/lesson.m.md). **You get:** classes A, B and AB, crossover distortion and efficiency.
 
 ## The circuit
 

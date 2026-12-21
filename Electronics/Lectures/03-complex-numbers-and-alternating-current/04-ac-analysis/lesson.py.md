@@ -2,7 +2,7 @@
 
 **Question.** A loudspeaker box has a woofer for low notes and a tweeter for high ones. A network of a coil and a capacitor sends each to the right place. At which frequency do they share equally?
 
-**You need:** [chapter 3.3](../03-impedance/lesson.md) (impedance) and [chapter 1.7](../../01-circuits-constant-in-time/07-nodal-analysis/lesson.md) (nodal analysis). **You get:** simulator v3, which computes a circuit at every frequency.
+**You need:** [chapter 3.3](../03-impedance/lesson.m.md) (impedance) and [chapter 1.7](../../01-circuits-constant-in-time/07-nodal-analysis/lesson.m.md) (nodal analysis). **You get:** simulator v3, which computes a circuit at every frequency.
 
 ## The circuit
 
@@ -210,6 +210,6 @@ print(f'3.  {abs(Zin):.2f} ohm at {np.angle(Zin)*180/np.pi:.1f} degrees: the sam
 - A crossover splits the spectrum between two dividers.
 - The library's `circuit_ac` does the same.
 
-**Next:** [chapter 3.5](../05-power-in-ac/lesson.md) counts the energy, when voltage and current are not in step.
+**Next:** [chapter 3.5](../05-power-in-ac/lesson.m.md) counts the energy, when voltage and current are not in step.
 
 **Further reading** (not consulted while writing this lesson). The method is that of the SPICE family of simulators. The loudspeaker values are round numbers chosen for this lesson.

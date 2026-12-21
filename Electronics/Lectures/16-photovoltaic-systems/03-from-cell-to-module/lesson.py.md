@@ -2,7 +2,7 @@
 
 **Question.** What does a module give on a hot afternoon?
 
-**You need:** [chapter 16.2](../02-the-solar-cell/lesson.md). **You get:** a 60-cell module, with irradiance and temperature.
+**You need:** [chapter 16.2](../02-the-solar-cell/lesson.m.md). **You get:** a 60-cell module, with irradiance and temperature.
 
 ## The circuit
 
@@ -150,6 +150,6 @@ print(f'3.  {30 + 25/800*1000:.1f} C')
 
 - Current from light, voltage from temperature.
 
-**Next:** [chapter 16.4](../04-strings-shading-bypass-diodes/lesson.md).
+**Next:** [chapter 16.4](../04-strings-shading-bypass-diodes/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

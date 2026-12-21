@@ -2,7 +2,7 @@
 
 **Question.** Can an op-amp integrate and differentiate, and why does the differentiator misbehave?
 
-**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.md) and [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.md). **You get:** both circuits, their real forms and their frequency responses.
+**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.m.md) and [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.m.md). **You get:** both circuits, their real forms and their frequency responses.
 
 ## The circuit
 
@@ -155,6 +155,6 @@ print(f'3.  {1/(2*np.pi*1e3*C):.0f} Hz')
 - $-1/sRC$ and $-sRC$.
 - $R_p$ for the integrator, $R_s$ for the differentiator.
 
-**Next:** [chapter 10.4](../04-inside-the-op-amp/lesson.md) opens the box.
+**Next:** [chapter 10.4](../04-inside-the-op-amp/lesson.m.md) opens the box.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

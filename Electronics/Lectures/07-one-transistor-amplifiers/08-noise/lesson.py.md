@@ -2,7 +2,7 @@
 
 **Question.** How small a signal can the stage of chapter 7.2 distinguish from its own noise?
 
-**You need:** [chapter 7.2](../02-common-emitter/lesson.md) and [chapter 3.10](../../03-complex-numbers-and-alternating-current/10-fourier/lesson.md). **You get:** thermal and shot noise, noise densities, how they add, and signal-to-noise ratio.
+**You need:** [chapter 7.2](../02-common-emitter/lesson.m.md) and [chapter 3.10](../../03-complex-numbers-and-alternating-current/10-fourier/lesson.m.md). **You get:** thermal and shot noise, noise densities, how they add, and signal-to-noise ratio.
 
 ## The circuit
 

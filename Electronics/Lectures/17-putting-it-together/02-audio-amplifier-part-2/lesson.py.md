@@ -2,7 +2,7 @@
 
 **Question.** Is it stable, how clean is it, and how hot does it get?
 
-**You need:** [chapter 17.1](../01-audio-amplifier-part-1/lesson.md), [chapter 9.6](../../09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.md) and [chapter 7.8](../../07-one-transistor-amplifiers/08-noise/lesson.md). **You get:** stability margin, distortion, noise and dissipation.
+**You need:** [chapter 17.1](../01-audio-amplifier-part-1/lesson.m.md), [chapter 9.6](../../09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.m.md) and [chapter 7.8](../../07-one-transistor-amplifiers/08-noise/lesson.m.md). **You get:** stability margin, distortion, noise and dissipation.
 
 ## The circuit
 
@@ -231,6 +231,6 @@ print(f'3.  less loop gain at high audio frequencies, and the VAS cannot charge 
 
 - Margin, distortion, noise, heat: the four checks before building.
 
-**Next:** [chapter 17.3](../03-a-linear-regulator-is-a-control-loop/lesson.md).
+**Next:** [chapter 17.3](../03-a-linear-regulator-is-a-control-loop/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). B. Cordell, *Designing Audio Power Amplifiers*, McGraw-Hill, 2011.

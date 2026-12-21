@@ -2,7 +2,7 @@
 
 **Question.** A 50 Hz supply of 230 V feeds a lamp through a capacitor. What current flows, and why is no heat made in the capacitor?
 
-**You need:** [chapter 3.2](../02-eulers-formula-and-phasors/lesson.md) (phasors) and [chapter 2.1](../../02-circuits-with-memory/01-the-capacitor/lesson.md). **You get:** one law for resistors, capacitors and inductors.
+**You need:** [chapter 3.2](../02-eulers-formula-and-phasors/lesson.m.md) (phasors) and [chapter 2.1](../../02-circuits-with-memory/01-the-capacitor/lesson.m.md). **You get:** one law for resistors, capacitors and inductors.
 
 ## The circuit
 
@@ -173,6 +173,6 @@ print(f'3.  {abs(q):.2f} ohm at {np.angle(q)*180/np.pi:.1f} degrees')
 - $Z_C = 1/(j\omega C)$, $Z_L = j\omega L$.
 - Ideal C and L take no average power.
 
-**Next:** [chapter 3.4](../04-ac-analysis/lesson.md) gives the whole method to a computer.
+**Next:** [chapter 3.4](../04-ac-analysis/lesson.m.md) gives the whole method to a computer.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The lamp and capacitor values are made up for this lesson.

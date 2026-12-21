@@ -2,7 +2,7 @@
 
 **Question.** A sensor gives 10 mV of difference riding on 2 V common to both wires. How do we amplify only the difference?
 
-**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.md) and [chapter 1.6](../../01-circuits-constant-in-time/06-linearity-superposition-controlled-sources/lesson.md). **You get:** adders, the difference amplifier, its sensitivity to resistors, and the instrumentation amplifier.
+**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.m.md) and [chapter 1.6](../../01-circuits-constant-in-time/06-linearity-superposition-controlled-sources/lesson.m.md). **You get:** adders, the difference amplifier, its sensitivity to resistors, and the instrumentation amplifier.
 
 ## The circuit
 
@@ -156,6 +156,6 @@ print(f'3.  {2*49.5e3/499:.0f} ohm')
 - Superposition gives (1); mismatch spoils the rejection.
 - The instrumentation amplifier puts gain before the subtraction.
 
-**Next:** [chapter 10.3](../03-integrator-and-differentiator/lesson.md).
+**Next:** [chapter 10.3](../03-integrator-and-differentiator/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

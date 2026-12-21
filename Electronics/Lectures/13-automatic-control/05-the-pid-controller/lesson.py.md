@@ -2,7 +2,7 @@
 
 **Question.** What does each of the three terms of a PID do?
 
-**You need:** [chapter 13.3](../03-step-response-and-steady-state-error/lesson.md). **You get:** P, PI, PD and PID on the same plant.
+**You need:** [chapter 13.3](../03-step-response-and-steady-state-error/lesson.m.md). **You get:** P, PI, PD and PID on the same plant.
 
 ## The circuit
 
@@ -165,6 +165,6 @@ print(f'3.  Kd N = {2*N:d}')
 
 - P: present, I: past, D: trend.
 
-**Next:** [chapter 13.6](../06-tuning-a-pid/lesson.md).
+**Next:** [chapter 13.6](../06-tuning-a-pid/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

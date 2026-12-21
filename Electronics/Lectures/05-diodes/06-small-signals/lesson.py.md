@@ -2,7 +2,7 @@
 
 **Question.** A diode carrying 1 mA receives a small extra sine. How large a signal can it take before "linear" stops being true?
 
-**You need:** [chapter 5.2](../02-the-diode-equation-and-the-load-line/lesson.md) and [chapter 3.3](../../03-complex-numbers-and-alternating-current/03-impedance/lesson.md). **You get:** linearisation at an operating point, the small-signal resistance, and the size of the distortion.
+**You need:** [chapter 5.2](../02-the-diode-equation-and-the-load-line/lesson.m.md) and [chapter 3.3](../../03-complex-numbers-and-alternating-current/03-impedance/lesson.m.md). **You get:** linearisation at an operating point, the small-signal resistance, and the size of the distortion.
 
 ## The circuit
 
@@ -165,6 +165,6 @@ print(f'3.  {100*2e-3/(4*Vt):.1f}%')
 - $r_d = V_t/I_Q$.
 - Distortion grows in proportion to the amplitude.
 
-**Next:** [chapter 5.7](../07-workshop-a-linear-power-supply/lesson.md) builds a power supply.
+**Next:** [chapter 5.7](../07-workshop-a-linear-power-supply/lesson.m.md) builds a power supply.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics, on small-signal models.

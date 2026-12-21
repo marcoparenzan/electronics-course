@@ -2,7 +2,7 @@
 
 **Question.** How much of what goes into a battery comes out?
 
-**You need:** [chapter 2.3](../../02-circuits-with-memory/03-rc-time-constant/lesson.md) and [chapter 15.3](../../15-power-electronics/03-the-buck-converter/lesson.md). **You get:** an equivalent circuit, the state of charge and the converter that goes both ways.
+**You need:** [chapter 2.3](../../02-circuits-with-memory/03-rc-time-constant/lesson.m.md) and [chapter 15.3](../../15-power-electronics/03-the-buck-converter/lesson.m.md). **You get:** an equivalent circuit, the state of charge and the converter that goes both ways.
 
 ## The circuit
 
@@ -148,6 +148,6 @@ print('3.  the curve is flat: a few mV are many percent')
 
 - A battery is a source that depends on charge, with resistance and memory.
 
-**Next:** [chapter 16.7](../07-synchronising-with-the-grid/lesson.md).
+**Next:** [chapter 16.7](../07-synchronising-with-the-grid/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

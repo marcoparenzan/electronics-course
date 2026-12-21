@@ -18,7 +18,7 @@ $env:Course__ContentRoot = 'D:\path\to\Lectures'
 dotnet run --project Courses/Electronics/src/Courses.Web
 ```
 
-The lesson reader uses the saved `lesson.md` export, with a fallback to the notebook view when the export is absent. Keep `lesson.ipynb`, `lesson.md`, and `lesson_images` together. MathJax loads from jsDelivr to display TeX.
+The lesson reader uses the saved `lesson.m.md` export, with a fallback to the notebook view when the export is absent. Keep `lesson.m.ipynb`, `lesson.m.md`, and `lesson.m_images` together. MathJax loads from jsDelivr to display TeX.
 
 The local launch profile enables **Run all** for the notebooks in the course catalog. The app copies the selected notebook, and the data files next to it, to a temporary directory, runs JupyterSharp, and displays the newly generated output in the browser. The saved course files remain intact. If `jupytersharp` is missing from the server's PATH, set `Course__JupyterSharp` to its executable path. Set `Course__KernelPaths` to the MatSharp plugin directory when using a custom installation. The app otherwise checks the standard Windows MatSharp installation, then uses JupyterSharp's normal kernel discovery.
 

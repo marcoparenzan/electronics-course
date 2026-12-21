@@ -2,7 +2,7 @@
 
 **Question.** Pass 1 kHz within 1 dB, attenuate 5 kHz by at least 40 dB. What order is needed?
 
-**You need:** [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.md) and [chapter 4.8](../../04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.md). **You get:** from four numbers to an order, poles and second-order sections.
+**You need:** [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.m.md) and [chapter 4.8](../../04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.m.md). **You get:** from four numbers to an order, poles and second-order sections.
 
 ## The circuit
 
@@ -152,6 +152,6 @@ print('3.  poles come in conjugate pairs, so one of them is left alone, on the r
 - The mask gives the order, the order gives the poles.
 - Build as a chain of second-order sections.
 
-**Next:** [chapter 11.2](../02-butterworth-chebyshev-bessel/lesson.md).
+**Next:** [chapter 11.2](../02-butterworth-chebyshev-bessel/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

@@ -2,7 +2,7 @@
 
 **Question.** A 5 V supply is switched onto a board. The wire has 1 µH and the board 10 µF of capacitance, with 0.05 Ω in all. The chips stand 7 V. Are they safe?
 
-**You need:** [chapter 2.3](../03-rc-time-constant/lesson.md) and [chapter 2.4](../04-rl-and-the-voltage-kick/lesson.md) (RC and RL). **You get:** the second-order circuit, its three behaviours, and the number that decides among them.
+**You need:** [chapter 2.3](../03-rc-time-constant/lesson.m.md) and [chapter 2.4](../04-rl-and-the-voltage-kick/lesson.m.md) (RC and RL). **You get:** the second-order circuit, its three behaviours, and the number that decides among them.
 
 ## The circuit
 
@@ -199,6 +199,6 @@ print(f"3.  peak {np.max(sim.v['c']):.2f} V")
 - $\zeta < 1$ rings, $\zeta \ge 1$ does not.
 - An undamped step overshoots to twice its value.
 
-**Next:** [chapter 2.6](../06-integrating-in-time/lesson.md) opens the black box of `solve_ivp` and of the simulator.
+**Next:** [chapter 2.6](../06-integrating-in-time/lesson.m.md) opens the black box of `solve_ivp` and of the simulator.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The line values are typical orders of size, chosen for this lesson.

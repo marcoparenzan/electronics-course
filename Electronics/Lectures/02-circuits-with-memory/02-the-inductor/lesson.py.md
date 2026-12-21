@@ -2,7 +2,7 @@
 
 **Question.** An ignition coil of 5 mH carries 4 A. A switch cuts the current in 10 µs. What voltage appears?
 
-**You need:** [chapter 2.1](../01-the-capacitor/lesson.md) (derivative, integral, stored energy). **You get:** the second component with a memory, and the symmetry that links it to the first.
+**You need:** [chapter 2.1](../01-the-capacitor/lesson.m.md) (derivative, integral, stored energy). **You get:** the second component with a memory, and the symmetry that links it to the first.
 
 ## The circuit
 
@@ -177,6 +177,6 @@ print(f'3.  {np.sqrt(1000e-6*10**2/10e-3):.2f} A')
 - The current is the integral of the voltage: it cannot jump.
 - Stored energy $\tfrac12 L i^2$. Capacitor and inductor are dual.
 
-**Next:** [chapter 2.3](../03-rc-time-constant/lesson.md) puts a resistor next to the capacitor, and time appears in the answer.
+**Next:** [chapter 2.3](../03-rc-time-constant/lesson.m.md) puts a resistor next to the capacitor, and time appears in the answer.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The ignition values are round numbers chosen for this lesson.

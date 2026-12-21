@@ -2,7 +2,7 @@
 
 **Question.** A sensor needs 2 mA, within 5%, from a 5 V supply. Which resistor do we buy, and how many boards out of a thousand will work?
 
-**You need:** [chapter 1.1](../01-charge-current-voltage-power/lesson.md) (current, voltage, power, signs). **You get:** Ohm's law, the values that exist in shops, and a way to compute with parts that are never exact.
+**You need:** [chapter 1.1](../01-charge-current-voltage-power/lesson.m.md) (current, voltage, power, signs). **You get:** Ohm's law, the values that exist in shops, and a way to compute with parts that are never exact.
 
 ## The circuit
 
@@ -350,6 +350,6 @@ print(f'3.  {R3:g} ohm, from {3300*0.99/(R3*1.01):.3f} to {3300*1.01/(R3*0.99):.
 - Commercial values are spaced by a constant ratio, matched to the tolerance.
 - In products and quotients the relative errors add up. The worst case gives the limits, Monte Carlo gives the frequency.
 
-**Next:** [chapter 1.3](../03-kirchhoffs-two-laws/lesson.md) connects more than two components, and needs two laws to keep track of them.
+**Next:** [chapter 1.3](../03-kirchhoffs-two-laws/lesson.m.md) connects more than two components, and needs two laws to keep track of them.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapters 2 and 3, for the subject. The E series are those of the standard IEC 60063. The resistivity of copper is the usual handbook value at 20 °C. The sensor, its limits and the tolerances of the supply are made up for this lesson.

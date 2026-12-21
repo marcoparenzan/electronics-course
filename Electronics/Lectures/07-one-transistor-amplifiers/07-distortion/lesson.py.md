@@ -2,7 +2,7 @@
 
 **Question.** A sine goes into the amplifier. What else comes out, and how much?
 
-**You need:** [chapter 5.6](../../05-diodes/06-small-signals/lesson.md), [chapter 3.10](../../03-complex-numbers-and-alternating-current/10-fourier/lesson.md) and [chapter 7.3](../03-emitter-degeneration/lesson.md). **You get:** harmonics, total harmonic distortion measured with the FFT, and what degeneration does to it.
+**You need:** [chapter 5.6](../../05-diodes/06-small-signals/lesson.m.md), [chapter 3.10](../../03-complex-numbers-and-alternating-current/10-fourier/lesson.m.md) and [chapter 7.3](../03-emitter-degeneration/lesson.m.md). **You get:** harmonics, total harmonic distortion measured with the FFT, and what degeneration does to it.
 
 ## The circuit
 
@@ -143,6 +143,6 @@ print('3.  its characteristic is symmetric, so even terms cancel')
 - Measure with the FFT over whole periods.
 - Feedback reduces them.
 
-**Next:** [chapter 7.8](../08-noise/lesson.md): what comes out with no signal at all.
+**Next:** [chapter 7.8](../08-noise/lesson.m.md): what comes out with no signal at all.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

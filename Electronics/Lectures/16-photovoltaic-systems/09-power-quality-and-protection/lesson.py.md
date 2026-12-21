@@ -2,7 +2,7 @@
 
 **Question.** What must an inverter do when the grid disappears?
 
-**You need:** [chapter 3.5](../../03-complex-numbers-and-alternating-current/05-power-in-ac/lesson.md) and [chapter 16.8](../08-the-grid-connected-inverter/lesson.md). **You get:** harmonics, reactive power and the detection of an island.
+**You need:** [chapter 3.5](../../03-complex-numbers-and-alternating-current/05-power-in-ac/lesson.m.md) and [chapter 16.8](../08-the-grid-connected-inverter/lesson.m.md). **You get:** harmonics, reactive power and the detection of an island.
 
 ## The circuit
 
@@ -200,6 +200,6 @@ print('3.  the grid holds the frequency at 50 Hz')
 
 - Clean current, limited rating, and no islands.
 
-**Next:** [chapter 16.10](../10-a-year-of-energy/lesson.md).
+**Next:** [chapter 16.10](../10-a-year-of-energy/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

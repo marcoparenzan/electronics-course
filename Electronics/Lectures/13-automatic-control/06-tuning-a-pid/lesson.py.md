@@ -2,7 +2,7 @@
 
 **Question.** How do we find the gains, and what happens when the actuator saturates?
 
-**You need:** [chapter 13.5](../05-the-pid-controller/lesson.md). **You get:** Ziegler-Nichols, its limits, windup and anti-windup.
+**You need:** [chapter 13.5](../05-the-pid-controller/lesson.m.md). **You get:** Ziegler-Nichols, its limits, windup and anti-windup.
 
 ## The circuit
 
@@ -159,6 +159,6 @@ print('3.  a step of the reference would otherwise give an impulse at the actuat
 - $K_u$, $T_u$, table (1), then refine.
 - Saturation and integrators do not mix without care.
 
-**Next:** [chapter 13.7](../07-lead-and-lag-design/lesson.md).
+**Next:** [chapter 13.7](../07-lead-and-lag-design/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

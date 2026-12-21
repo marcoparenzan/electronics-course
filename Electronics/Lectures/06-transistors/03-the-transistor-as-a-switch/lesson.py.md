@@ -2,7 +2,7 @@
 
 **Question.** A 5 V logic output, able to give a few milliamperes, must drive a 12 V relay. What resistor, and why the diode across the coil?
 
-**You need:** [chapter 6.2](../02-characteristic-curves/lesson.md) and [chapter 2.4](../../02-circuits-with-memory/04-rl-and-the-voltage-kick/lesson.md). **You get:** the design of a saturated switch and protection from the inductive kick.
+**You need:** [chapter 6.2](../02-characteristic-curves/lesson.m.md) and [chapter 2.4](../../02-circuits-with-memory/04-rl-and-the-voltage-kick/lesson.m.md). **You get:** the design of a saturated switch and protection from the inductive kick.
 
 ## The circuit
 
@@ -137,6 +137,6 @@ print(f'3.  {(3.3 - 0.75)/IB:.0f} ohm')
 - A switch is saturated on purpose with forced beta.
 - An inductive load needs a path for its current.
 
-**Next:** [chapter 6.4](../04-biasing/lesson.md) holds a transistor in the middle.
+**Next:** [chapter 6.4](../04-biasing/lesson.m.md) holds a transistor in the middle.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on transistor switches and relays.

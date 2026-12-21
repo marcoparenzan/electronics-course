@@ -2,7 +2,7 @@
 
 **Question.** Which inductor and capacitor give 1% output ripple?
 
-**You need:** [chapter 15.3](../03-the-buck-converter/lesson.md). **You get:** the design equations and the effect of the capacitor's series resistance.
+**You need:** [chapter 15.3](../03-the-buck-converter/lesson.m.md). **You get:** the design equations and the effect of the capacitor's series resistance.
 
 ## The circuit
 
@@ -172,6 +172,6 @@ print(f'3.  {1e3*0.03/di:.0f} mohm')
 
 - $L$ from current ripple, $C$ and ESR from voltage ripple.
 
-**Next:** [chapter 15.7](../07-simulating-switched-circuits/lesson.md).
+**Next:** [chapter 15.7](../07-simulating-switched-circuits/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

@@ -2,7 +2,7 @@
 
 **Question.** From a 12 V transformer we want a steady 9 V at 100 mA. What must each part stand, and where does the power go?
 
-**You need:** [chapter 5.4](../04-rectifiers/lesson.md) and [chapter 5.5](../05-zener-clippers-clamps-leds/lesson.md). **You get:** a complete supply, its ripple and its power budget.
+**You need:** [chapter 5.4](../04-rectifiers/lesson.m.md) and [chapter 5.5](../05-zener-clippers-clamps-leds/lesson.m.md). **You get:** a complete supply, its ripple and its power budget.
 
 ## The circuit
 

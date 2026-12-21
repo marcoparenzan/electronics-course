@@ -2,7 +2,7 @@
 
 **Question.** Where do the closed-loop poles go as the gain grows?
 
-**You need:** [chapter 9.4](../../09-feedback-and-stability/04-loop-gain-when-feedback-oscillates/lesson.md). **You get:** the locus computed, and the rules that predict it.
+**You need:** [chapter 9.4](../../09-feedback-and-stability/04-loop-gain-when-feedback-oscillates/lesson.m.md). **You get:** the locus computed, and the rules that predict it.
 
 ## The circuit
 
@@ -177,6 +177,6 @@ print('3.  -7: when two go right, the third goes left')
 - Closed-loop poles move with the gain.
 - Too much gain: instability.
 
-**Next:** [chapter 13.5](../05-the-pid-controller/lesson.md).
+**Next:** [chapter 13.5](../05-the-pid-controller/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

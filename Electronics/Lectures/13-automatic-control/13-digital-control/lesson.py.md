@@ -2,7 +2,7 @@
 
 **Question.** How slow may a microcontroller run its PID before it differs from the analogue one?
 
-**You need:** [chapter 13.8](../08-a-controller-made-of-op-amps/lesson.md) and [chapter 13.12](../12-frequency-response-of-discrete-systems/lesson.md). **You get:** the PID as a difference equation, against the continuous one.
+**You need:** [chapter 13.8](../08-a-controller-made-of-op-amps/lesson.m.md) and [chapter 13.12](../12-frequency-response-of-discrete-systems/lesson.m.md). **You get:** the PID as a difference equation, against the continuous one.
 
 ## The circuit
 

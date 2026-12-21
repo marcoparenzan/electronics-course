@@ -2,7 +2,7 @@
 
 **Question.** How much phase margin does sampling take away?
 
-**You need:** [chapter 9.5](../../09-feedback-and-stability/05-the-nyquist-criterion/lesson.md) and [chapter 13.11](../11-discretisation/lesson.md). **You get:** Bode and Nyquist on the unit circle, and the delay of the hold.
+**You need:** [chapter 9.5](../../09-feedback-and-stability/05-the-nyquist-criterion/lesson.m.md) and [chapter 13.11](../11-discretisation/lesson.m.md). **You get:** Bode and Nyquist on the unit circle, and the delay of the hold.
 
 ## The circuit
 
@@ -171,6 +171,6 @@ print(f'3.  {1/K:.2f} s: the pole is at z = 0')
 - Unit circle instead of imaginary axis.
 - The hold costs phase.
 
-**Next:** [chapter 13.13](../13-digital-control/lesson.md).
+**Next:** [chapter 13.13](../13-digital-control/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

@@ -2,7 +2,7 @@
 
 **Question.** An amplifier's gain is anywhere between 500 and 2000. How do we make a gain of exactly 10 with it?
 
-**You need:** [chapter 7.3](../../07-one-transistor-amplifiers/03-emitter-degeneration/lesson.md). **You get:** the feedback equation, loop gain and sensitivity.
+**You need:** [chapter 7.3](../../07-one-transistor-amplifiers/03-emitter-degeneration/lesson.m.md). **You get:** the feedback equation, loop gain and sensitivity.
 
 ## The circuit
 
@@ -132,6 +132,6 @@ print('3.  positive feedback: the denominator 1 - A beta; for A beta >= 1 there 
 - $A_f = A/(1+A\beta)$.
 - Sensitivity divided by $1 + T$.
 
-**Next:** [chapter 9.2](../02-the-four-feedback-topologies/lesson.md): what feedback does to the resistances.
+**Next:** [chapter 9.2](../02-the-four-feedback-topologies/lesson.m.md): what feedback does to the resistances.
 
 **Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

@@ -2,7 +2,7 @@
 
 **Question.** An amplifier of gain 100 for a sensor shows an output with no input. Where does it come from and how large can it be?
 
-**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.md). **You get:** offset voltage, bias and offset currents, finite gain, and an error budget.
+**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.m.md). **You get:** offset voltage, bias and offset currents, finite gain, and an error budget.
 
 ## The circuit
 
@@ -148,6 +148,6 @@ print(f'3.  {100*G/1e5:.1f}%')
 - $G V_{OS} + R_2 I_{OS}$ with a matched $R_3$.
 - Make a budget before choosing the part.
 
-**Next:** [chapter 10.7](../07-speed-limits/lesson.md).
+**Next:** [chapter 10.7](../07-speed-limits/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

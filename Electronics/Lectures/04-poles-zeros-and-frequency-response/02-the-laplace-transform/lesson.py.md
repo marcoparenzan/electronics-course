@@ -2,7 +2,7 @@
 
 **Question.** A capacitor already at 2 V is switched to a 5 V supply through 1 kΩ. Can we find $v(t)$ without solving a differential equation?
 
-**You need:** [chapter 4.1](../01-complex-frequency-s/lesson.md) and [chapter 2.3](../../02-circuits-with-memory/03-rc-time-constant/lesson.md). **You get:** the Laplace transform, its few rules, and initial conditions that enter by themselves.
+**You need:** [chapter 4.1](../01-complex-frequency-s/lesson.m.md) and [chapter 2.3](../../02-circuits-with-memory/03-rc-time-constant/lesson.m.md). **You get:** the Laplace transform, its few rules, and initial conditions that enter by themselves.
 
 ## The circuit
 
@@ -166,6 +166,6 @@ print(f'3.  1/s - 1/(s+1), so 1 - exp(-t);  check at s = 0.7: {1/(s*(s+1)):.6f} 
 - A derivative becomes $sX - x(0)$.
 - Algebra, then split into known pieces.
 
-**Next:** [chapter 4.3](../03-the-transfer-function/lesson.md) keeps only what belongs to the circuit: the transfer function.
+**Next:** [chapter 4.3](../03-the-transfer-function/lesson.m.md) keeps only what belongs to the circuit: the transfer function.
 
 **Further reading** (not consulted while writing this lesson). Any introduction to signals and systems; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, for the circuits.

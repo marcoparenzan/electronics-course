@@ -2,7 +2,7 @@
 
 **Question.** Feedback costs gain. What else does it buy?
 
-**You need:** [chapter 9.1](../01-negative-feedback/lesson.md) and [chapter 7.7](../../07-one-transistor-amplifiers/07-distortion/lesson.md). **You get:** wider bandwidth and less distortion, both by $1+T$.
+**You need:** [chapter 9.1](../01-negative-feedback/lesson.m.md) and [chapter 7.7](../../07-one-transistor-amplifiers/07-distortion/lesson.m.md). **You get:** wider bandwidth and less distortion, both by $1+T$.
 
 ## The circuit
 
@@ -162,6 +162,6 @@ print(f'1.  10 kHz\n2.  it distorts most, and feedback divides what happens insi
 - Gain × bandwidth constant.
 - Distortion divided by $1+T$ while the amplifier is linear enough.
 
-**Next:** [chapter 9.4](../04-loop-gain-when-feedback-oscillates/lesson.md): the danger.
+**Next:** [chapter 9.4](../04-loop-gain-when-feedback-oscillates/lesson.m.md): the danger.
 
 **Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

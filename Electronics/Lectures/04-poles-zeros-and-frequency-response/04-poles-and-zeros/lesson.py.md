@@ -2,7 +2,7 @@
 
 **Question.** A sensor signal is ruined by 50 Hz from the mains. How do we remove exactly that frequency and keep the rest?
 
-**You need:** [chapter 4.3](../03-the-transfer-function/lesson.md). **You get:** poles and zeros, the picture of $\lvert H(s)\rvert$ over the plane, and the frequency response as a cut through it.
+**You need:** [chapter 4.3](../03-the-transfer-function/lesson.m.md). **You get:** poles and zeros, the picture of $\lvert H(s)\rvert$ over the plane, and the frequency response as a cut through it.
 
 ## The circuit
 
@@ -186,6 +186,6 @@ print(f'3.  near 10 rad/s, about {10/(2*np.pi):.2f} Hz')
 - $\lvert H(j\omega)\rvert$ is a ratio of distances.
 - Poles of a passive circuit lie in the left half plane.
 
-**Next:** [chapter 4.5](../05-from-poles-to-time-response/lesson.md) reads the time response from the poles.
+**Next:** [chapter 4.5](../05-from-poles-to-time-response/lesson.m.md) reads the time response from the poles.
 
 **Further reading** (not consulted while writing this lesson). Any introduction to signals and systems or to filter design.

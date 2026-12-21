@@ -2,7 +2,7 @@
 
 **Question.** The simulator of chapter 1.8 solves circuits of resistors and sources. How do we teach it capacitors and inductors with almost no new code?
 
-**You need:** [chapter 1.8](../../01-circuits-constant-in-time/08-modified-nodal-analysis/lesson.md) (modified nodal analysis) and [chapter 2.6](../06-integrating-in-time/lesson.md) (the trapezoidal rule). **You get:** simulator v2, which computes transients.
+**You need:** [chapter 1.8](../../01-circuits-constant-in-time/08-modified-nodal-analysis/lesson.m.md) (modified nodal analysis) and [chapter 2.6](../06-integrating-in-time/lesson.m.md) (the trapezoidal rule). **You get:** simulator v2, which computes transients.
 
 ## The circuit
 

@@ -2,7 +2,7 @@
 
 **Question.** An op-amp with 1 MHz of bandwidth distorts a 50 kHz sine of 10 V. Why?
 
-**You need:** [chapter 9.3](../../09-feedback-and-stability/03-feedback-bandwidth-and-distortion/lesson.md) and [chapter 10.4](../04-inside-the-op-amp/lesson.md). **You get:** gain-bandwidth product against slew rate, small signals against large.
+**You need:** [chapter 9.3](../../09-feedback-and-stability/03-feedback-bandwidth-and-distortion/lesson.m.md) and [chapter 10.4](../04-inside-the-op-amp/lesson.m.md). **You get:** gain-bandwidth product against slew rate, small signals against large.
 
 ## The circuit
 
@@ -132,6 +132,6 @@ print(f'3.  about SR tau = {SR*tau:.2f} V at the output')
 
 - Small signals: $GBW/G$. Large: $SR/2\pi V_p$.
 
-**Next:** [chapter 10.8](../08-comparators-and-the-schmitt-trigger/lesson.md).
+**Next:** [chapter 10.8](../08-comparators-and-the-schmitt-trigger/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

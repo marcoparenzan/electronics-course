@@ -2,7 +2,7 @@
 
 **Question.** Why do a flute and a violin playing the same note sound different?
 
-**You need:** [chapter 3.10](../../03-complex-numbers-and-alternating-current/10-fourier/lesson.md). **You get:** pressure, level, pitch and timbre; tones built from harmonics, plotted and played.
+**You need:** [chapter 3.10](../../03-complex-numbers-and-alternating-current/10-fourier/lesson.m.md). **You get:** pressure, level, pitch and timbre; tones built from harmonics, plotted and played.
 
 ## The circuit
 
@@ -138,6 +138,6 @@ print(f'3.  harmonics must stay below fs/2: {11*f0:d} Hz is inside')
 
 - dB SPL, octaves, harmonics.
 
-**Next:** [chapter 14.2](../02-from-fourier-to-the-fft/lesson.md).
+**Next:** [chapter 14.2](../02-from-fourier-to-the-fft/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

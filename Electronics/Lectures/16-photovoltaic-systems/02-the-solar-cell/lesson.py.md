@@ -2,7 +2,7 @@
 
 **Question.** Why has a solar cell a best voltage?
 
-**You need:** [chapter 5.2](../../05-diodes/02-the-diode-equation-and-the-load-line/lesson.md). **You get:** the single-diode equation, the I-V and P-V curves.
+**You need:** [chapter 5.2](../../05-diodes/02-the-diode-equation-and-the-load-line/lesson.m.md). **You get:** the single-diode equation, the I-V and P-V curves.
 
 ## The circuit
 
@@ -151,6 +151,6 @@ print('3.  to reach a useful voltage')
 
 - A solar cell is a diode with a current source driven by light.
 
-**Next:** [chapter 16.3](../03-from-cell-to-module/lesson.md).
+**Next:** [chapter 16.3](../03-from-cell-to-module/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

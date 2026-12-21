@@ -164,6 +164,6 @@ q = 7+1j
 - A product multiplies lengths and adds angles.
 - Division uses the conjugate.
 
-**Next:** [chapter 3.2](../02-eulers-formula-and-phasors/lesson.md) connects rotations to the exponential, and so to the sine wave.
+**Next:** [chapter 3.2](../02-eulers-formula-and-phasors/lesson.m.md) connects rotations to the exponential, and so to the sine wave.
 
 **Further reading** (not consulted while writing this lesson). Standard mathematics. The robot arm is made up for this lesson.

@@ -2,7 +2,7 @@
 
 **Question.** How can 24 V become 12 V without losing half the power as heat?
 
-**You need:** [chapter 5.7](../../05-diodes/07-workshop-a-linear-power-supply/lesson.md). **You get:** the efficiency of a linear regulator against that of an ideal switch.
+**You need:** [chapter 5.7](../../05-diodes/07-workshop-a-linear-power-supply/lesson.m.md). **You get:** the efficiency of a linear regulator against that of an ideal switch.
 
 ## The circuit
 
@@ -140,6 +140,6 @@ print('3.  it loses even more, and the output moves with the load')
 
 - Switch plus filter: voltage conversion without inherent loss.
 
-**Next:** [chapter 15.2](../02-real-switches/lesson.md).
+**Next:** [chapter 15.2](../02-real-switches/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

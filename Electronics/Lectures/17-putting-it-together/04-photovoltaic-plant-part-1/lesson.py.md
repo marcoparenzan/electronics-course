@@ -2,7 +2,7 @@
 
 **Question.** What does the string do when a cloud passes?
 
-**You need:** [chapter 16.4](../../16-photovoltaic-systems/04-strings-shading-bypass-diodes/lesson.md), [chapter 16.5](../../16-photovoltaic-systems/05-maximum-power-point-tracking/lesson.md) and [chapter 15.7](../../15-power-electronics/07-simulating-switched-circuits/lesson.md). **You get:** a module string, its tracker and boost converter, second by second, checked against the switched circuit.
+**You need:** [chapter 16.4](../../16-photovoltaic-systems/04-strings-shading-bypass-diodes/lesson.m.md), [chapter 16.5](../../16-photovoltaic-systems/05-maximum-power-point-tracking/lesson.m.md) and [chapter 15.7](../../15-power-electronics/07-simulating-switched-circuits/lesson.m.md). **You get:** a module string, its tracker and boost converter, second by second, checked against the switched circuit.
 
 ## The circuit
 
@@ -232,6 +232,6 @@ print('3.  to keep the string current steady while the inductor current ripples'
 
 - Check the fast model, then trust the slow one.
 
-**Next:** [chapter 17.5](../05-photovoltaic-plant-part-2/lesson.md).
+**Next:** [chapter 17.5](../05-photovoltaic-plant-part-2/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

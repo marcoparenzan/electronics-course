@@ -2,7 +2,7 @@
 
 **Question.** Two stages of gain 20 do not give 400, and two of bandwidth 1 MHz do not give 1 MHz. Why?
 
-**You need:** [chapter 7.3](../../07-one-transistor-amplifiers/03-emitter-degeneration/lesson.md) and [chapter 8.4](../04-open-circuit-time-constants/lesson.md). **You get:** loading between stages and the shrinking of bandwidth.
+**You need:** [chapter 7.3](../../07-one-transistor-amplifiers/03-emitter-degeneration/lesson.m.md) and [chapter 8.4](../04-open-circuit-time-constants/lesson.m.md). **You get:** loading between stages and the shrinking of bandwidth.
 
 ## The circuit
 
@@ -136,6 +136,6 @@ print('3.  two: each needs a gain of 10, and with a fixed gain-bandwidth product
 - Include loading: $R_{in}$ of the next stage is the load.
 - $n$ equal stages: $f_1\sqrt{2^{1/n}-1}$.
 
-**Next:** [chapter 8.6](../06-current-mirrors-and-active-loads/lesson.md) replaces resistors with transistors.
+**Next:** [chapter 8.6](../06-current-mirrors-and-active-loads/lesson.m.md) replaces resistors with transistors.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

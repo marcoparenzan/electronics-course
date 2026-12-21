@@ -2,7 +2,7 @@
 
 **Question.** A signal goes through a cable that loses 6 dB, an amplifier of 20 dB, and another cable of 3 dB. What happens to its voltage?
 
-**You need:** [chapter 3.3](../03-impedance/lesson.md) (transfer of a divider) and logarithms. **You get:** the decibel, decades, and how to read a frequency response on log scales.
+**You need:** [chapter 3.3](../03-impedance/lesson.m.md) (transfer of a divider) and logarithms. **You get:** the decibel, decades, and how to read a frequency response on log scales.
 
 ## The idea
 
@@ -166,6 +166,6 @@ print(f'3.  {-20*np.log10(1600/100):.2f} dB')
 - Gains in series add.
 - On log axes a power law is a straight line; a first-order low-pass falls 20 dB per decade.
 
-**Next:** [chapter 3.8](../08-real-components-over-frequency/lesson.md) shows that real parts are not the ideal ones.
+**Next:** [chapter 3.8](../08-real-components-over-frequency/lesson.m.md) shows that real parts are not the ideal ones.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject.

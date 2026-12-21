@@ -2,7 +2,7 @@
 
 **Question.** Why can one shaded group of cells cost so much?
 
-**You need:** [chapter 16.3](../03-from-cell-to-module/lesson.md) and [chapter 5.5](../../05-diodes/05-zener-clippers-clamps-leds/lesson.md). **You get:** mismatch in series and power curves with two peaks.
+**You need:** [chapter 16.3](../03-from-cell-to-module/lesson.m.md) and [chapter 5.5](../../05-diodes/05-zener-clippers-clamps-leds/lesson.m.md). **You get:** mismatch in series and power curves with two peaks.
 
 ## The circuit
 
@@ -157,6 +157,6 @@ print('3.  to stop current flowing back into a weak string')
 
 - Series: same current. The weakest decides, unless bypassed.
 
-**Next:** [chapter 16.5](../05-maximum-power-point-tracking/lesson.md).
+**Next:** [chapter 16.5](../05-maximum-power-point-tracking/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

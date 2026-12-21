@@ -2,7 +2,7 @@
 
 **Question.** How does an equaliser move one band without touching the others?
 
-**You need:** [chapter 14.7](../07-digital-filters/lesson.md). **You get:** peaking sections, their sum on a Bode plot, applied to a sound.
+**You need:** [chapter 14.7](../07-digital-filters/lesson.m.md). **You get:** peaking sections, their sum on a Bode plot, applied to a sound.
 
 ## The circuit
 
@@ -157,6 +157,6 @@ print('3.  0 dB')
 
 - Peaking biquads in cascade.
 
-**Next:** [chapter 14.9](../09-the-room/lesson.md).
+**Next:** [chapter 14.9](../09-the-room/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

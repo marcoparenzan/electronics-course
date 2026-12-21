@@ -2,7 +2,7 @@
 
 **Question.** How fast does a motor answer a step of voltage?
 
-**You need:** [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.md). **You get:** the two coupled equations, the transfer function and an equivalent circuit.
+**You need:** [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.m.md). **You get:** the two coupled equations, the transfer function and an equivalent circuit.
 
 ## The circuit
 
@@ -170,6 +170,6 @@ print('3.  the time constant doubles, the final speed does not change')
 - Two energy stores, two poles.
 - Every physical plant can be written as an equivalent circuit.
 
-**Next:** [chapter 13.3](../03-step-response-and-steady-state-error/lesson.md).
+**Next:** [chapter 13.3](../03-step-response-and-steady-state-error/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

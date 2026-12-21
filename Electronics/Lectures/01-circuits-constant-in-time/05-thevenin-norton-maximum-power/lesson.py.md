@@ -2,7 +2,7 @@
 
 **Question.** A 9 V battery reads 9.40 V on a voltmeter, and 8.00 V with a 47 Ω resistor across it. Without opening it: what will it give to 10 Ω? And what is the most power that anything can take from it?
 
-**You need:** [chapter 1.3](../03-kirchhoffs-two-laws/lesson.md) (circuits as linear systems) and [chapter 1.4](../04-series-parallel-voltage-divider/lesson.md) (the loaded divider). **You get:** a way to replace any linear circuit with two numbers.
+**You need:** [chapter 1.3](../03-kirchhoffs-two-laws/lesson.m.md) (circuits as linear systems) and [chapter 1.4](../04-series-parallel-voltage-divider/lesson.m.md) (the loaded divider). **You get:** a way to replace any linear circuit with two numbers.
 
 ## The circuit
 
@@ -269,6 +269,6 @@ print(f'3.  {Rt:.3f} ohm; (5) gives {5.1**2/(4*Rt):.0f} W at {5.1/(2*Rt):.0f} A,
 - $V_{th}$ is the open voltage. $R_{th}$ is what remains with the sources off.
 - A load takes the most power when $R_L = R_{th}$, and then half of the energy is lost inside.
 
-**Next:** [chapter 1.6](../06-linearity-superposition-controlled-sources/lesson.md) uses linearity once more, and meets the component that makes amplifiers possible.
+**Next:** [chapter 1.6](../06-linearity-superposition-controlled-sources/lesson.m.md) uses linearity once more, and meets the component that makes amplifiers possible.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The measurements of the battery are made up for this lesson.

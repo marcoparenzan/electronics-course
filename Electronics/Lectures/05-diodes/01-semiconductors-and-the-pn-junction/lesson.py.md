@@ -2,7 +2,7 @@
 
 **Question.** A diode lets current through one way only. What happens inside, where two kinds of silicon touch?
 
-**You need:** [chapter 1.1](../../01-circuits-constant-in-time/01-charge-current-voltage-power/lesson.md). **You get:** doping, drift and diffusion, the depletion region, the built-in voltage and the capacitance of a junction.
+**You need:** [chapter 1.1](../../01-circuits-constant-in-time/01-charge-current-voltage-power/lesson.m.md). **You get:** doping, drift and diffusion, the depletion region, the built-in voltage and the capacitance of a junction.
 
 ## The junction
 
@@ -183,6 +183,6 @@ print(f'3.  {Vt*np.log(100*NA*ND/ni**2):.3f} V')
 - At the junction a depletion region holds the built-in voltage.
 - Its width, and so its capacitance, follows the applied voltage.
 
-**Next:** [chapter 5.2](../02-the-diode-equation-and-the-load-line/lesson.md) gives the current.
+**Next:** [chapter 5.2](../02-the-diode-equation-and-the-load-line/lesson.m.md) gives the current.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on semiconductors; any text on semiconductor devices.

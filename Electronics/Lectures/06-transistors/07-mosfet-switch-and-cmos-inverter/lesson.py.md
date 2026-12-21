@@ -2,7 +2,7 @@
 
 **Question.** Why does a chip with billions of transistors consume almost nothing when idle, and more the faster it runs?
 
-**You need:** [chapter 6.6](../06-the-mosfet/lesson.md). **You get:** the CMOS inverter, its transfer curve and the switching power $CV^2f$.
+**You need:** [chapter 6.6](../06-the-mosfet/lesson.m.md). **You get:** the CMOS inverter, its transfer curve and the switching power $CV^2f$.
 
 ## The circuit
 
@@ -145,6 +145,6 @@ print(f'3.  {1e6*2e-15*1**2*1e9*0.1:.1f} W')
 - Complementary pair: no static path.
 - Dynamic power $CV^2f$.
 
-**Next:** [chapter 6.8](../08-small-signal-models/lesson.md) linearises all three transistors.
+**Next:** [chapter 6.8](../08-small-signal-models/lesson.m.md) linearises all three transistors.
 
 **Further reading** (not consulted while writing this lesson). Any text on digital integrated circuits.

@@ -2,7 +2,7 @@
 
 **Question.** What limits how fast a CMOS gate switches, and what does switching cost?
 
-**You need:** [chapter 6.6](../../06-transistors/06-the-mosfet/lesson.md) and [chapter 12.1](../01-boolean-algebra-and-gates/lesson.md). **You get:** the CMOS inverter and NAND in the simulator: noise margins, delay, power.
+**You need:** [chapter 6.6](../../06-transistors/06-the-mosfet/lesson.m.md) and [chapter 12.1](../01-boolean-algebra-and-gates/lesson.m.md). **You get:** the CMOS inverter and NAND in the simulator: noise margins, delay, power.
 
 ## The circuit
 
@@ -196,6 +196,6 @@ print('3.  its series transistors are the n-channel ones, which have the higher 
 - No static current; $P = CV^2f$.
 - Speed is current over capacitance.
 
-**Next:** [chapter 12.3](../03-combinational-circuits/lesson.md).
+**Next:** [chapter 12.3](../03-combinational-circuits/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

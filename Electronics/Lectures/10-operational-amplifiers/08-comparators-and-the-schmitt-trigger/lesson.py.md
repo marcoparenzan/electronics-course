@@ -2,7 +2,7 @@
 
 **Question.** A slow, noisy signal crosses a threshold. How do we get one clean edge instead of dozens?
 
-**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.md). **You get:** positive feedback and hysteresis.
+**You need:** [chapter 10.1](../01-the-ideal-op-amp/lesson.m.md). **You get:** positive feedback and hysteresis.
 
 ## The circuit
 
@@ -149,6 +149,6 @@ print(f'1.  +6 and -6 V\n2.  several standard deviations peak to peak: about {6*
 - Positive feedback: two states and memory.
 - Hysteresis $2\beta V_{sat}$.
 
-**Next:** [chapter 10.9](../09-oscillators/lesson.md).
+**Next:** [chapter 10.9](../09-oscillators/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

@@ -14,10 +14,10 @@ The lessons use MatSharp (MATLAB language) and run in JupyterSharp, in VS Code o
 
 ```powershell
 cd Electronics\Lectures\01-circuits-constant-in-time\01-charge-current-voltage-power
-jupytersharp run lesson.ipynb --in-place --markdown lesson.md
+jupytersharp run lesson.m.ipynb --in-place --markdown lesson.m.md
 ```
 
-Needs `jupytersharp` 0.3.1-net11-preview.10 and the MatSharp kernel 0.1.0-net11-preview.15, or later. `lesson.md` and `lesson_images` are generated: edit only the notebook.
+Needs `jupytersharp` 0.3.1-net11-preview.10 and the MatSharp kernel 0.1.0-net11-preview.15, or later. `lesson.m.md` and `lesson.m_images` are generated: edit only the notebook.
 
 ## PySharp version
 

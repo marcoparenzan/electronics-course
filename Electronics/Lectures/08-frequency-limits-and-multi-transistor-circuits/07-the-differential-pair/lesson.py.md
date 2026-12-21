@@ -2,7 +2,7 @@
 
 **Question.** How do we amplify the difference of two voltages and ignore what they have in common?
 
-**You need:** [chapter 8.6](../06-current-mirrors-and-active-loads/lesson.md) and [chapter 7.7](../../07-one-transistor-amplifiers/07-distortion/lesson.md). **You get:** the long-tailed pair, its hyperbolic tangent, and common-mode rejection.
+**You need:** [chapter 8.6](../06-current-mirrors-and-active-loads/lesson.m.md) and [chapter 7.7](../../07-one-transistor-amplifiers/07-distortion/lesson.m.md). **You get:** the long-tailed pair, its hyperbolic tangent, and common-mode rejection.
 
 ## The circuit
 
@@ -146,6 +146,6 @@ print(f'3.  {1e3*al*2e-3/(2*Vt):.1f} mA/V')
 - $\tanh$ characteristic, no even harmonics.
 - The tail sets the rejection.
 
-**Next:** [chapter 8.8](../08-output-stages/lesson.md): delivering power.
+**Next:** [chapter 8.8](../08-output-stages/lesson.m.md): delivering power.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

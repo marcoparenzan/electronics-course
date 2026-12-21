@@ -2,7 +2,7 @@
 
 **Question.** Three filters of the same order: what does a sharper cut cost?
 
-**You need:** [chapter 11.1](../01-filter-specifications/lesson.md). **You get:** the three families, their poles, delay and step response.
+**You need:** [chapter 11.1](../01-filter-specifications/lesson.m.md). **You get:** the three families, their poles, delay and step response.
 
 ## The circuit
 
@@ -176,6 +176,6 @@ print('3.  Bessel: the pulse shape matters')
 - Butterworth: flat. Chebyshev: steep. Bessel: constant delay.
 - Sharpness in frequency is paid in time.
 
-**Next:** [chapter 11.3](../03-sallen-key/lesson.md) builds them.
+**Next:** [chapter 11.3](../03-sallen-key/lesson.m.md) builds them.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

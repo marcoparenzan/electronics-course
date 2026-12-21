@@ -2,7 +2,7 @@
 
 **Question.** A microphone preamplifier must pass 100 Hz to 10 kHz with a gain of 100. Given its poles and zeros, what does it do, before computing anything?
 
-**You need:** [chapter 4.6](../06-bode-plots-one-pole-one-zero/lesson.md). **You get:** the rule that gains in decibels and phases add, and a sketching method.
+**You need:** [chapter 4.6](../06-bode-plots-one-pole-one-zero/lesson.m.md). **You get:** the rule that gains in decibels and phases add, and a sketching method.
 
 ## The circuit
 
@@ -156,6 +156,6 @@ print(f'3.  {20*np.log10(abs(10/(1 + 10j))):.2f} dB')
 - Slopes change by 20 dB per decade at each corner.
 - Sketch first, compute second.
 
-**Next:** [chapter 4.8](../08-second-order-systems/lesson.md) takes the complex pair that lines cannot follow.
+**Next:** [chapter 4.8](../08-second-order-systems/lesson.m.md) takes the complex pair that lines cannot follow.
 
 **Further reading** (not consulted while writing this lesson). Any introduction to control or to filter design.

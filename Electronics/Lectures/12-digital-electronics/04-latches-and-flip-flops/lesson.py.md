@@ -2,7 +2,7 @@
 
 **Question.** How can gates remember, and why must data be stable around the clock edge?
 
-**You need:** [chapter 10.8](../../10-operational-amplifiers/08-comparators-and-the-schmitt-trigger/lesson.md) and [chapter 12.1](../01-boolean-algebra-and-gates/lesson.md). **You get:** the SR latch, the D flip-flop, metastability and setup time.
+**You need:** [chapter 10.8](../../10-operational-amplifiers/08-comparators-and-the-schmitt-trigger/lesson.m.md) and [chapter 12.1](../01-boolean-algebra-and-gates/lesson.m.md). **You get:** the SR latch, the D flip-flop, metastability and setup time.
 
 ## The circuit
 
@@ -194,6 +194,6 @@ print('3.  two flip-flops in series give the first one a whole period to decide'
 - Memory is positive feedback.
 - Setup and hold keep the loop away from balance.
 
-**Next:** [chapter 12.5](../05-counters-and-state-machines/lesson.md).
+**Next:** [chapter 12.5](../05-counters-and-state-machines/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

@@ -2,7 +2,7 @@
 
 **Question.** Two junctions back to back should block in both directions. Why does a small current into the middle layer make a large one flow?
 
-**You need:** [chapter 5.2](../../05-diodes/02-the-diode-equation-and-the-load-line/lesson.md). **You get:** the mechanism, the Ebers-Moll equations and the meaning of $\beta$.
+**You need:** [chapter 5.2](../../05-diodes/02-the-diode-equation-and-the-load-line/lesson.m.md). **You get:** the mechanism, the Ebers-Moll equations and the meaning of $\beta$.
 
 ## The device
 
@@ -148,6 +148,6 @@ print(f'3.  {1e3*ic(-4, 0.65):.4f} mA')
 - Active region: $i_C = I_S e^{v_{BE}/V_t}$, $i_B = i_C/\beta$.
 - $\beta$ is large and unreliable.
 
-**Next:** [chapter 6.2](../02-characteristic-curves/lesson.md) draws the whole behaviour.
+**Next:** [chapter 6.2](../02-characteristic-curves/lesson.m.md) draws the whole behaviour.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on bipolar transistors.

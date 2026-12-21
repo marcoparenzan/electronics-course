@@ -2,7 +2,7 @@
 
 **Question.** A 100 nF capacitor is put next to a chip to short noise to ground. At 100 MHz, does it still behave as a capacitor?
 
-**You need:** [chapter 3.6](../06-resonance-and-q/lesson.md) (resonance) and [chapter 3.7](../07-decibels-and-logarithmic-scales/lesson.md). **You get:** the models of real capacitors and inductors, and their self-resonance.
+**You need:** [chapter 3.6](../06-resonance-and-q/lesson.m.md) (resonance) and [chapter 3.7](../07-decibels-and-logarithmic-scales/lesson.m.md). **You get:** the models of real capacitors and inductors, and their self-resonance.
 
 ## The circuit
 
@@ -165,6 +165,6 @@ print(f'3.  {at_resonance/1e6:.2f} Mohm (approximation {L/(Rw*Cp)/1e6:.2f} Mohm)
 - A coil is a coil only below its own.
 - Design by the data sheet's impedance curve, not by the label.
 
-**Next:** [chapter 3.9](../09-coupled-inductors-and-transformers/lesson.md) lets two coils share their flux.
+**Next:** [chapter 3.9](../09-coupled-inductors-and-transformers/lesson.m.md) lets two coils share their flux.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 3, for the subject. The parasitic values are typical orders of size chosen for this lesson.

@@ -2,7 +2,7 @@
 
 **Question.** What does it take to put 10 watts into 8 ohms?
 
-**You need:** parts 7, 8 and 10, especially [chapter 8.7](../../08-frequency-limits-and-multi-transistor-circuits/07-the-differential-pair/lesson.md) and [chapter 8.8](../../08-frequency-limits-and-multi-transistor-circuits/08-output-stages/lesson.md). **You get:** specification, architecture and operating point of a complete amplifier.
+**You need:** parts 7, 8 and 10, especially [chapter 8.7](../../08-frequency-limits-and-multi-transistor-circuits/07-the-differential-pair/lesson.m.md) and [chapter 8.8](../../08-frequency-limits-and-multi-transistor-circuits/08-output-stages/lesson.m.md). **You get:** specification, architecture and operating point of a complete amplifier.
 
 ## The circuit
 
@@ -202,6 +202,6 @@ print('3.  a Darlington output stage (chapter 6)')
 
 - Specify, split into stages, set the operating point, check at full power.
 
-**Next:** [chapter 17.2](../02-audio-amplifier-part-2/lesson.md).
+**Next:** [chapter 17.2](../02-audio-amplifier-part-2/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). B. Cordell, *Designing Audio Power Amplifiers*, McGraw-Hill, 2011.

@@ -2,7 +2,7 @@
 
 **Question.** Does feedback make the input resistance larger or smaller?
 
-**You need:** [chapter 9.1](../01-negative-feedback/lesson.md) and [chapter 7.1](../../07-one-transistor-amplifiers/01-what-an-amplifier-is/lesson.md). **You get:** what is sensed, how it is returned, and the effect on $R_{in}$ and $R_{out}$.
+**You need:** [chapter 9.1](../01-negative-feedback/lesson.m.md) and [chapter 7.1](../../07-one-transistor-amplifiers/01-what-an-amplifier-is/lesson.m.md). **You get:** what is sensed, how it is returned, and the effect on $R_{in}$ and $R_{out}$.
 
 ## The circuit
 
@@ -161,6 +161,6 @@ print('1.  series-shunt\n2.  shunt-shunt\n3.  series sensing: a high output resi
 - Sense and return decide what improves.
 - Every change is by $1+T$.
 
-**Next:** [chapter 9.3](../03-feedback-bandwidth-and-distortion/lesson.md).
+**Next:** [chapter 9.3](../03-feedback-bandwidth-and-distortion/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

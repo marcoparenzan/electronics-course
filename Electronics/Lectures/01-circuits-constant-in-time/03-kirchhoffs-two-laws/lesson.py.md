@@ -2,7 +2,7 @@
 
 **Question.** In a running car, the alternator and the battery feed the lamps together. How many lamps can we switch on before the battery starts to drain?
 
-**You need:** [chapter 1.1](../01-charge-current-voltage-power/lesson.md) (signs, power) and [chapter 1.2](../02-resistance-and-real-resistors/lesson.md) (Ohm's law). **You get:** the two laws that hold in every circuit of this course, and a way to turn a circuit into a linear system.
+**You need:** [chapter 1.1](../01-charge-current-voltage-power/lesson.m.md) (signs, power) and [chapter 1.2](../02-resistance-and-real-resistors/lesson.m.md) (Ohm's law). **You get:** the two laws that hold in every circuit of this course, and a way to turn a circuit into a linear system.
 
 ## The circuit
 
@@ -234,6 +234,6 @@ print(f'3.  n0 = {n0:.2f}, so {int(n0)} lamps')
 - $N-1$ nodes and $B-N+1$ loops give exactly $B$ independent equations for $B$ currents.
 - The arrows are free. A negative result means that the current flows the other way.
 
-**Next:** [chapter 1.4](../04-series-parallel-voltage-divider/lesson.md) finds the shortcuts for the two most common connections, and the trap in the most common circuit of all.
+**Next:** [chapter 1.4](../04-series-parallel-voltage-divider/lesson.m.md) finds the shortcuts for the two most common connections, and the trap in the most common circuit of all.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The values of the car circuit are round numbers chosen for this lesson.

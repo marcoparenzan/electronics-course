@@ -2,7 +2,7 @@
 
 **Question.** How do four switches drive a motor forwards and backwards, and what is dead time for?
 
-**You need:** [chapter 13.2](../../13-automatic-control/02-modelling-a-dc-motor/lesson.md) and [chapter 15.3](../03-the-buck-converter/lesson.md). **You get:** bipolar PWM on a DC motor, and the voltage error caused by dead time.
+**You need:** [chapter 13.2](../../13-automatic-control/02-modelling-a-dc-motor/lesson.m.md) and [chapter 15.3](../03-the-buck-converter/lesson.m.md). **You get:** bipolar PWM on a DC motor, and the voltage error caused by dead time.
 
 ## The circuit
 
@@ -168,6 +168,6 @@ print(f'3.  {2*td*100e3*V:.1f} V')
 
 - H bridge: $(2D-1)V$; dead time costs $2t_dV/T$.
 
-**Next:** [chapter 15.12](../12-pulse-width-modulation/lesson.md).
+**Next:** [chapter 15.12](../12-pulse-width-modulation/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

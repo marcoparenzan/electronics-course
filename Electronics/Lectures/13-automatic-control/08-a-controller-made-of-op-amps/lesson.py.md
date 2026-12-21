@@ -2,7 +2,7 @@
 
 **Question.** Which resistors and capacitors give the gains of chapter 13.6?
 
-**You need:** [chapter 10.3](../../10-operational-amplifiers/03-integrator-and-differentiator/lesson.md) and [chapter 13.6](../06-tuning-a-pid/lesson.md). **You get:** a PID as three op-amp stages and a summer.
+**You need:** [chapter 10.3](../../10-operational-amplifiers/03-integrator-and-differentiator/lesson.m.md) and [chapter 13.6](../06-tuning-a-pid/lesson.m.md). **You get:** a PID as three op-amp stages and a summer.
 
 ## The circuit
 
@@ -145,6 +145,6 @@ print('3.  Rd/Rs = 20')
 
 - One stage per term, one component per gain.
 
-**Next:** [chapter 13.9](../09-state-space/lesson.md).
+**Next:** [chapter 13.9](../09-state-space/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

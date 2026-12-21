@@ -2,7 +2,7 @@
 
 **Question.** 12 V of alternating voltage must feed a 100 Ω load with direct current. How big must the capacitor be?
 
-**You need:** [chapter 5.3](../03-newtons-method/lesson.md) and [chapter 2.3](../../02-circuits-with-memory/03-rc-time-constant/lesson.md). **You get:** half wave, bridge, ripple and the diode current peaks.
+**You need:** [chapter 5.3](../03-newtons-method/lesson.m.md) and [chapter 2.3](../../02-circuits-with-memory/03-rc-time-constant/lesson.m.md). **You get:** half wave, bridge, ripple and the diode current peaks.
 
 ## The circuit
 
@@ -198,6 +198,6 @@ print(f'3.  {np.max(vh[late] - Vhat*np.sin(2*np.pi*f*half.t[late])):.1f} V, abou
 - $\Delta V \approx I/(fC)$, or $I/(2fC)$ for a bridge.
 - Diode currents are pulses many times the load current.
 
-**Next:** [chapter 5.5](../05-zener-clippers-clamps-leds/lesson.md) uses diodes to shape and protect.
+**Next:** [chapter 5.5](../05-zener-clippers-clamps-leds/lesson.m.md) uses diodes to shape and protect.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on power supplies.

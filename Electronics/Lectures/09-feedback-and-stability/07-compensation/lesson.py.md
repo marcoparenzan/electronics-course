@@ -2,7 +2,7 @@
 
 **Question.** A two-stage amplifier rings or oscillates with unity feedback. How can one small capacitor cure it?
 
-**You need:** [chapter 9.6](../06-gain-margin-and-phase-margin/lesson.md), [chapter 8.3](../../08-frequency-limits-and-multi-transistor-circuits/03-the-miller-effect/lesson.md) and [chapter 4.10](../../04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.md). **You get:** Miller compensation, pole splitting and the nulling resistor.
+**You need:** [chapter 9.6](../06-gain-margin-and-phase-margin/lesson.m.md), [chapter 8.3](../../08-frequency-limits-and-multi-transistor-circuits/03-the-miller-effect/lesson.m.md) and [chapter 4.10](../../04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.m.md). **You get:** Miller compensation, pole splitting and the nulling resistor.
 
 ## The circuit
 

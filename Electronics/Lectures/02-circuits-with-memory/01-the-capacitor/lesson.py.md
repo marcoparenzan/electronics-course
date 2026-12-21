@@ -2,7 +2,7 @@
 
 **Question.** The flash of a camera has a capacitor of 1000 µF charged to 300 V. How much energy does it hold, how long does a 10 mA charger need, and what power comes out if it empties in 1 ms?
 
-**You need:** [chapter 1.1](../../01-circuits-constant-in-time/01-charge-current-voltage-power/lesson.md) (charge, current, power). **You get:** the first component with a memory, and the derivative and the integral as they are used in electronics.
+**You need:** [chapter 1.1](../../01-circuits-constant-in-time/01-charge-current-voltage-power/lesson.m.md) (charge, current, power). **You get:** the first component with a memory, and the derivative and the integral as they are used in electronics.
 
 ## The circuit
 
@@ -218,6 +218,6 @@ print(f'3.  {1000*1e-6*5*2*np.pi*1000:.1f} mA')
 - $v$ is the integral of the current: it cannot jump.
 - Stored energy $\tfrac12 C v^2$.
 
-**Next:** [chapter 2.2](../02-the-inductor/lesson.md) does the same with the roles of voltage and current exchanged.
+**Next:** [chapter 2.2](../02-the-inductor/lesson.m.md) does the same with the roles of voltage and current exchanged.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The camera is a typical example, not a specific model.

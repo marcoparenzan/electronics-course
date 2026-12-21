@@ -2,7 +2,7 @@
 
 **Question.** A pure tone shows a whole mountain in the spectrum. Why?
 
-**You need:** [chapter 14.2](../02-from-fourier-to-the-fft/lesson.md). **You get:** leakage, windows, resolution and zero-padding.
+**You need:** [chapter 14.2](../02-from-fourier-to-the-fft/lesson.m.md). **You get:** leakage, windows, resolution and zero-padding.
 
 ## The circuit
 
@@ -135,6 +135,6 @@ print('3.  no: it only draws the same curve more finely')
 
 - Resolution comes from duration; windows control leakage.
 
-**Next:** [chapter 14.4](../04-the-spectrogram/lesson.md).
+**Next:** [chapter 14.4](../04-the-spectrogram/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

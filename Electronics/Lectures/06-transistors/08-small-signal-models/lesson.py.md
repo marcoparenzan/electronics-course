@@ -2,7 +2,7 @@
 
 **Question.** For a small signal, what linear circuit is a biased transistor?
 
-**You need:** [chapter 5.6](../../05-diodes/06-small-signals/lesson.md) and [chapter 6.6](../06-the-mosfet/lesson.md). **You get:** $g_m$, $r_\pi$, $r_o$ for BJT, JFET and MOSFET.
+**You need:** [chapter 5.6](../../05-diodes/06-small-signals/lesson.m.md) and [chapter 6.6](../06-the-mosfet/lesson.m.md). **You get:** $g_m$, $r_\pi$, $r_o$ for BJT, JFET and MOSFET.
 
 ## The model
 
@@ -133,6 +133,6 @@ print(f'3.  gm grows and ro falls in the same proportion: the product is about V
 - $g_m$ from the bias current; $r_o$ from the Early or $\lambda$ slope.
 - The linear model turns part 3 on transistor circuits.
 
-**Next:** [chapter 6.9](../09-transistors-in-the-simulator/lesson.md) writes them into our simulator.
+**Next:** [chapter 6.9](../09-transistors-in-the-simulator/lesson.m.md) writes them into our simulator.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

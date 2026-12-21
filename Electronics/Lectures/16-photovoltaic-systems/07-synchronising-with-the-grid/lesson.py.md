@@ -2,7 +2,7 @@
 
 **Question.** How does an inverter know the angle of the grid?
 
-**You need:** [chapter 15.15](../../15-power-electronics/15-clarke-park-and-space-vectors/lesson.md) and [chapter 13.5](../../13-automatic-control/05-the-pid-controller/lesson.md). **You get:** the phase-locked loop, designed as a control loop.
+**You need:** [chapter 15.15](../../15-power-electronics/15-clarke-park-and-space-vectors/lesson.m.md) and [chapter 13.5](../../13-automatic-control/05-the-pid-controller/lesson.m.md). **You get:** the phase-locked loop, designed as a control loop.
 
 ## The circuit
 
@@ -170,6 +170,6 @@ print(f'3.  the amplitude, {V} V')
 
 - PLL: a second-order loop whose error is $v_q$.
 
-**Next:** [chapter 16.8](../08-the-grid-connected-inverter/lesson.md).
+**Next:** [chapter 16.8](../08-the-grid-connected-inverter/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

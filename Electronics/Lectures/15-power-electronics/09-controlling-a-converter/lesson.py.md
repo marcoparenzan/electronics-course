@@ -2,7 +2,7 @@
 
 **Question.** How do we keep the output at 12 V when the load doubles?
 
-**You need:** [chapter 13.6](../../13-automatic-control/06-tuning-a-pid/lesson.md) and [chapter 15.8](../08-the-averaged-model/lesson.md). **You get:** a current loop inside a voltage loop, designed pole by pole, under load steps.
+**You need:** [chapter 13.6](../../13-automatic-control/06-tuning-a-pid/lesson.m.md) and [chapter 15.8](../08-the-averaged-model/lesson.m.md). **You get:** a current loop inside a voltage loop, designed pole by pole, under load steps.
 
 ## The circuit
 
@@ -151,6 +151,6 @@ print(f'3.  the current stops at {imax:d} A, the voltage collapses, nothing burn
 
 - Cascade control: inside fast, outside slow.
 
-**Next:** [chapter 15.10](../10-isolated-converters/lesson.md).
+**Next:** [chapter 15.10](../10-isolated-converters/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

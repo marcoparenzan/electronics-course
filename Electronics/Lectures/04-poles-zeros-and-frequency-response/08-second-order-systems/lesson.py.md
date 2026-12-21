@@ -2,7 +2,7 @@
 
 **Question.** An RLC filter overshoots by 30% on a step. How high is its resonance peak, and where are its poles?
 
-**You need:** [chapter 4.7](../07-bode-plots-putting-the-pieces-together/lesson.md) and [chapter 2.5](../../02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.md). **You get:** one number, $\zeta$, seen three ways: poles, step response, frequency response.
+**You need:** [chapter 4.7](../07-bode-plots-putting-the-pieces-together/lesson.m.md) and [chapter 2.5](../../02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.m.md). **You get:** one number, $\zeta$, seen three ways: poles, step response, frequency response.
 
 ## The circuit
 
@@ -163,6 +163,6 @@ print(f'3.  {1000*np.pi/(1000*np.sqrt(0.75)):.2f} ms')
 - Less damping: more overshoot, higher peak.
 - $\zeta = 0.707$ is the flattest response.
 
-**Next:** [chapter 4.9](../09-phase-delay-and-right-half-plane-zeros/lesson.md) looks at what magnitude does not show.
+**Next:** [chapter 4.9](../09-phase-delay-and-right-half-plane-zeros/lesson.m.md) looks at what magnitude does not show.
 
 **Further reading** (not consulted while writing this lesson). Any introduction to control.

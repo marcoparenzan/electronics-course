@@ -2,7 +2,7 @@
 
 **Question.** The gain of an amplifier can be 100 or 400, depending on the sample we bought. We add **one resistor** from the output back to the input. What gain do we get now? All the formulas of chapter 1.6 must be done again, unless a program does it for us. Let us write that program.
 
-**You need:** [chapter 1.6](../06-linearity-superposition-controlled-sources/lesson.md) (controlled sources) and [chapter 1.7](../07-nodal-analysis/lesson.md) (stamps). **You get:** a simulator that reads any linear DC circuit from a few lines of text.
+**You need:** [chapter 1.6](../06-linearity-superposition-controlled-sources/lesson.m.md) (controlled sources) and [chapter 1.7](../07-nodal-analysis/lesson.m.md) (stamps). **You get:** a simulator that reads any linear DC circuit from a few lines of text.
 
 ## The circuit
 

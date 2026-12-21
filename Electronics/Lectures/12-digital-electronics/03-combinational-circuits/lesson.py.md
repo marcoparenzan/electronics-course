@@ -2,7 +2,7 @@
 
 **Question.** How do gates add numbers, including negative ones?
 
-**You need:** [chapter 12.1](../01-boolean-algebra-and-gates/lesson.md). **You get:** minimisation, the full adder, a 4-bit adder, two's complement and overflow.
+**You need:** [chapter 12.1](../01-boolean-algebra-and-gates/lesson.m.md). **You get:** minimisation, the full adder, a 4-bit adder, two's complement and overflow.
 
 ## The circuit
 
@@ -174,6 +174,6 @@ print(f'3.  {32*0.1:.1f} ns')
 - $s = a\oplus b\oplus c$, $c_o = ab + c(a\oplus b)$.
 - Overflow: carry into and out of the sign bit differ.
 
-**Next:** [chapter 12.4](../04-latches-and-flip-flops/lesson.md) adds memory.
+**Next:** [chapter 12.4](../04-latches-and-flip-flops/lesson.m.md) adds memory.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

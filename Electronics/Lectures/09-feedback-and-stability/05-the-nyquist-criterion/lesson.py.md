@@ -2,7 +2,7 @@
 
 **Question.** Can we tell whether the closed loop is stable from the frequency response of the loop alone, without finding any pole?
 
-**You need:** [chapter 9.4](../04-loop-gain-when-feedback-oscillates/lesson.md) and [chapter 3.1](../../03-complex-numbers-and-alternating-current/01-complex-numbers-as-rotations/lesson.md). **You get:** the Nyquist plot and counting encirclements of $-1$.
+**You need:** [chapter 9.4](../04-loop-gain-when-feedback-oscillates/lesson.m.md) and [chapter 3.1](../../03-complex-numbers-and-alternating-current/01-complex-numbers-as-rotations/lesson.m.md). **You get:** the Nyquist plot and counting encirclements of $-1$.
 
 ## The circuit
 
@@ -123,6 +123,6 @@ print('3.  yes: |L| <= 0.5, the curve can never reach -1')
 - $Z = N + P$.
 - Stability margin is the distance from $-1$.
 
-**Next:** [chapter 9.6](../06-gain-margin-and-phase-margin/lesson.md) measures that distance.
+**Next:** [chapter 9.6](../06-gain-margin-and-phase-margin/lesson.m.md) measures that distance.
 
 **Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

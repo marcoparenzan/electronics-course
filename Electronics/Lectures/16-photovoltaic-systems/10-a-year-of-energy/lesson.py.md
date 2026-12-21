@@ -2,7 +2,7 @@
 
 **Question.** How many kilowatt-hours does a 3 kWp roof give?
 
-**You need:** [chapter 16.1](../01-the-sun-as-a-source/lesson.md) and [chapter 16.3](../03-from-cell-to-module/lesson.md). **You get:** hourly yield, losses and performance ratio.
+**You need:** [chapter 16.1](../01-the-sun-as-a-source/lesson.m.md) and [chapter 16.3](../03-from-cell-to-module/lesson.m.md). **You get:** hourly yield, losses and performance ratio.
 
 ## The circuit
 
@@ -178,6 +178,6 @@ print('3.  colder cells')
 
 - Sum hours, account for every loss.
 
-**Next:** [chapter 16.11](../11-storage-and-self-consumption/lesson.md).
+**Next:** [chapter 16.11](../11-storage-and-self-consumption/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

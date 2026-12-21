@@ -2,7 +2,7 @@
 
 **Question.** How does a differential equation become a difference equation, and can the method make a stable system unstable?
 
-**You need:** [chapter 13.10](../10-sampling/lesson.md). **You get:** forward and backward Euler, Tustin, zero-order hold, in the z plane.
+**You need:** [chapter 13.10](../10-sampling/lesson.m.md). **You get:** forward and backward Euler, Tustin, zero-order hold, in the z plane.
 
 ## The circuit
 
@@ -141,6 +141,6 @@ print(f'3.  T below {1e3*2/100:.0f} ms')
 - $z = e^{sT}$; methods are approximations of it.
 - Check the radius of the poles.
 
-**Next:** [chapter 13.12](../12-frequency-response-of-discrete-systems/lesson.md).
+**Next:** [chapter 13.12](../12-frequency-response-of-discrete-systems/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

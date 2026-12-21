@@ -2,7 +2,7 @@
 
 **Question.** A loop is stable. How far is it from oscillating, and how will its step response look?
 
-**You need:** [chapter 9.5](../05-the-nyquist-criterion/lesson.md) and [chapter 4.8](../../04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.md). **You get:** the two margins from a Bode plot and their link with overshoot.
+**You need:** [chapter 9.5](../05-the-nyquist-criterion/lesson.m.md) and [chapter 4.8](../../04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.m.md). **You get:** the two margins from a Bode plot and their link with overshoot.
 
 ## The circuit
 
@@ -130,6 +130,6 @@ print(f'1.  K = 2\n2.  omega_c Td radians\n3.  {PM*np.pi/180/w[kc]:.2f} time uni
 - PM at crossover, GM at $-180°$.
 - Aim for 45° to 60°.
 
-**Next:** [chapter 9.7](../07-compensation/lesson.md): how to get the margin.
+**Next:** [chapter 9.7](../07-compensation/lesson.m.md): how to get the margin.
 
 **Further reading** (not consulted while writing this lesson). Any text on feedback control or on analogue electronics.

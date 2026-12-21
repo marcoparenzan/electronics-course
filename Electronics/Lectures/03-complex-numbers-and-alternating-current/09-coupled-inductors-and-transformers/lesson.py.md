@@ -2,7 +2,7 @@
 
 **Question.** An amplifier with 100 Ω output must drive a loudspeaker of 8 Ω. Can a transformer give the loudspeaker all the power the amplifier can give?
 
-**You need:** [chapter 3.3](../03-impedance/lesson.md) and [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.md) (maximum power). **You get:** mutual inductance, turns ratio, reflected impedance and leakage.
+**You need:** [chapter 3.3](../03-impedance/lesson.m.md) and [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.m.md) (maximum power). **You get:** mutual inductance, turns ratio, reflected impedance and leakage.
 
 ## The circuit
 
@@ -178,6 +178,6 @@ print(f'3.  {1000*(1 - 0.99**2):.1f} mH')
 - Ideal: voltages scale by $n$, impedances by $n^2$.
 - Leakage and finite inductance limit the band.
 
-**Next:** [chapter 3.10](../10-fourier/lesson.md) takes any periodic signal apart into sines.
+**Next:** [chapter 3.10](../10-fourier/lesson.m.md) takes any periodic signal apart into sines.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 3, for the subject. The transformer values are made up for this lesson.

@@ -2,7 +2,7 @@
 
 **Question.** How does a converter find the maximum without knowing the curve?
 
-**You need:** [chapter 15.4](../../15-power-electronics/04-boost-and-buck-boost/lesson.md) and [chapter 16.3](../03-from-cell-to-module/lesson.md). **You get:** perturb and observe, and incremental conductance.
+**You need:** [chapter 15.4](../../15-power-electronics/04-boost-and-buck-boost/lesson.m.md) and [chapter 16.3](../03-from-cell-to-module/lesson.m.md). **You get:** perturb and observe, and incremental conductance.
 
 ## The circuit
 
@@ -180,6 +180,6 @@ print('3.  it credits to its step a change due to the sun')
 
 - MPPT: hill climbing on the power curve.
 
-**Next:** [chapter 16.6](../06-batteries/lesson.md).
+**Next:** [chapter 16.6](../06-batteries/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). A. Luque, S. Hegedus (eds.), *Handbook of Photovoltaic Science and Engineering*, 2nd ed., Wiley, 2011.

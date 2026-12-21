@@ -2,7 +2,7 @@
 
 **Question.** Transistors of one type have $\beta$ from 100 to 400. How do we place the operating point so that it does not care?
 
-**You need:** [chapter 6.2](../02-characteristic-curves/lesson.md) and [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.md). **You get:** the four-resistor bias and a Monte Carlo test of it.
+**You need:** [chapter 6.2](../02-characteristic-curves/lesson.m.md) and [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.m.md). **You get:** the four-resistor bias and a Monte Carlo test of it.
 
 ## The circuit
 
@@ -149,6 +149,6 @@ print(f'3.  {1e6*12/57e3:.0f} uA against {1e6*I/200:.0f} uA')
 - Design so that $\beta$ drops out.
 - Test a design over the spread of parts, not for one.
 
-**Next:** [chapter 6.5](../05-the-jfet/lesson.md): a transistor driven by voltage alone.
+**Next:** [chapter 6.5](../05-the-jfet/lesson.m.md): a transistor driven by voltage alone.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics.

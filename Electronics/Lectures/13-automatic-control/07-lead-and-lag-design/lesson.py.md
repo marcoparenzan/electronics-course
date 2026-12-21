@@ -2,7 +2,7 @@
 
 **Question.** How do we get 50 degrees of phase margin without giving up gain at low frequency?
 
-**You need:** [chapter 9.6](../../09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.md). **You get:** a lead compensator and a lag compensator for the same loop.
+**You need:** [chapter 9.6](../../09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.m.md). **You get:** a lead compensator and a lag compensator for the same loop.
 
 ## The circuit
 
@@ -235,6 +235,6 @@ print('3.  to a lag with its pole at zero')
 
 - Lead raises phase, lag lowers gain.
 
-**Next:** [chapter 13.8](../08-a-controller-made-of-op-amps/lesson.md).
+**Next:** [chapter 13.8](../08-a-controller-made-of-op-amps/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

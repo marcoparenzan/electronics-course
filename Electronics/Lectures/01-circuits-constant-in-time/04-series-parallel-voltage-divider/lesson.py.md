@@ -2,7 +2,7 @@
 
 **Question.** Two equal resistors of 10 kΩ turn 12 V into 6 V. We connect a small radio that needs 6 V and behaves like 1 kΩ. The 6 V become 1 V. Why, and can better resistors save the idea?
 
-**You need:** [chapter 1.2](../02-resistance-and-real-resistors/lesson.md) (Ohm's law) and [chapter 1.3](../03-kirchhoffs-two-laws/lesson.md) (Kirchhoff's laws). **You get:** two rules that shrink circuits, and the reason why every output must be judged together with its load.
+**You need:** [chapter 1.2](../02-resistance-and-real-resistors/lesson.m.md) (Ohm's law) and [chapter 1.3](../03-kirchhoffs-two-laws/lesson.m.md) (Kirchhoff's laws). **You get:** two rules that shrink circuits, and the reason why every output must be judged together with its load.
 
 ## The circuit
 
@@ -247,6 +247,6 @@ print(f'    100 kohm:  {result[0]:.3f} V at 25 C,  {result[1]:.3f} V at 50 C')
 - A divider gives $v_0 = V R_2/(R_1+R_2)$ only when nothing is connected to it.
 - Seen from its output, it is a source $v_0$ with the resistance $R_1 \parallel R_2$ in series. The load decides the rest.
 
-**Next:** [chapter 1.5](../05-thevenin-norton-maximum-power/lesson.md) shows that this was no coincidence: every linear circuit looks like that.
+**Next:** [chapter 1.5](../05-thevenin-norton-maximum-power/lesson.m.md) shows that this was no coincidence: every linear circuit looks like that.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The radio and the temperature sensor are made up for this lesson.

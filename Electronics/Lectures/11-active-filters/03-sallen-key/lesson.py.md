@@ -2,7 +2,7 @@
 
 **Question.** Which resistors and capacitors build the fourth-order Butterworth of chapter 11.1?
 
-**You need:** [chapter 11.1](../01-filter-specifications/lesson.md) and [chapter 10.1](../../10-operational-amplifiers/01-the-ideal-op-amp/lesson.md). **You get:** the unity-gain Sallen-Key section, its design equations and the effect of standard values.
+**You need:** [chapter 11.1](../01-filter-specifications/lesson.m.md) and [chapter 10.1](../../10-operational-amplifiers/01-the-ideal-op-amp/lesson.m.md). **You get:** the unity-gain Sallen-Key section, its design equations and the effect of standard values.
 
 ## The circuit
 
@@ -158,6 +158,6 @@ print('3.  capacitors ten times smaller, but ten times more resistor noise volta
 
 - $C_1/C_2 = 4Q^2$, $\omega_0 = 1/R\sqrt{C_1C_2}$.
 
-**Next:** [chapter 11.4](../04-multiple-feedback-and-state-variable/lesson.md).
+**Next:** [chapter 11.4](../04-multiple-feedback-and-state-variable/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

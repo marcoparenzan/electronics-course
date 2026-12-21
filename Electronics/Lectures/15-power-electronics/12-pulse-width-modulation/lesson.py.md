@@ -2,7 +2,7 @@
 
 **Question.** How can two voltage levels make a sine wave?
 
-**You need:** [chapter 14.2](../../14-sound-spectrum-equalisation/02-from-fourier-to-the-fft/lesson.md) and [chapter 15.11](../11-half-bridge-and-h-bridge/lesson.md). **You get:** sinusoidal PWM and its spectrum.
+**You need:** [chapter 14.2](../../14-sound-spectrum-equalisation/02-from-fourier-to-the-fft/lesson.m.md) and [chapter 15.11](../11-half-bridge-and-h-bridge/lesson.m.md). **You get:** sinusoidal PWM and its spectrum.
 
 ## The circuit
 
@@ -137,6 +137,6 @@ print('3.  otherwise subharmonics appear')
 
 - PWM: the information is in the pulse widths.
 
-**Next:** [chapter 15.13](../13-the-single-phase-inverter/lesson.md).
+**Next:** [chapter 15.13](../13-the-single-phase-inverter/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

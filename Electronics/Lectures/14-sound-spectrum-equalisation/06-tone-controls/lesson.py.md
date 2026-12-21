@@ -2,7 +2,7 @@
 
 **Question.** How can one potentiometer boost or cut the bass and leave the rest alone?
 
-**You need:** [chapter 10.3](../../10-operational-amplifiers/03-integrator-and-differentiator/lesson.md) and [chapter 4.7](../../04-poles-zeros-and-frequency-response/07-bode-plots-putting-the-pieces-together/lesson.md). **You get:** the Baxandall circuit solved for every knob position.
+**You need:** [chapter 10.3](../../10-operational-amplifiers/03-integrator-and-differentiator/lesson.m.md) and [chapter 4.7](../../04-poles-zeros-and-frequency-response/07-bode-plots-putting-the-pieces-together/lesson.m.md). **You get:** the Baxandall circuit solved for every knob position.
 
 ## The circuit
 
@@ -146,6 +146,6 @@ print('3.  the network is in the feedback of an amplifier: it can boost, not onl
 
 - Symmetric network in feedback: symmetric boost and cut.
 
-**Next:** [chapter 14.7](../07-digital-filters/lesson.md).
+**Next:** [chapter 14.7](../07-digital-filters/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

@@ -2,7 +2,7 @@
 
 **Question.** Can one circuit give low-pass, band-pass and high-pass at once, with frequency and Q set separately?
 
-**You need:** [chapter 11.3](../03-sallen-key/lesson.md) and [chapter 10.3](../../10-operational-amplifiers/03-integrator-and-differentiator/lesson.md). **You get:** the multiple-feedback section and the state-variable filter.
+**You need:** [chapter 11.3](../03-sallen-key/lesson.m.md) and [chapter 10.3](../../10-operational-amplifiers/03-integrator-and-differentiator/lesson.m.md). **You get:** the multiple-feedback section and the state-variable filter.
 
 ## The circuit
 
@@ -168,6 +168,6 @@ print('3.  at s = +- j w0: the low-pass and high-pass cancel')
 - MFB: one op-amp, moderate Q.
 - State variable: integrators solve the differential equation.
 
-**Next:** [chapter 11.5](../05-sensitivity/lesson.md).
+**Next:** [chapter 11.5](../05-sensitivity/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on filters.

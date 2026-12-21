@@ -2,7 +2,7 @@
 
 **Question.** Can three sinusoids be controlled as two constants?
 
-**You need:** [chapter 15.14](../14-three-phase-systems/lesson.md) and [chapter 3.1](../../03-complex-numbers-and-alternating-current/01-complex-numbers-as-rotations/lesson.md). **You get:** the two transforms and the eight states of the inverter as vectors.
+**You need:** [chapter 15.14](../14-three-phase-systems/lesson.m.md) and [chapter 3.1](../../03-complex-numbers-and-alternating-current/01-complex-numbers-as-rotations/lesson.m.md). **You get:** the two transforms and the eight states of the inverter as vectors.
 
 ## The circuit
 
@@ -134,6 +134,6 @@ print('3.  50 turns per second')
 
 - Clarke: two axes. Park: rotating axes.
 
-**Next:** [chapter 15.16](../16-heat/lesson.md).
+**Next:** [chapter 15.16](../16-heat/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

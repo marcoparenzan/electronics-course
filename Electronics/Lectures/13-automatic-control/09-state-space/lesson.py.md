@@ -2,7 +2,7 @@
 
 **Question.** Can we put the poles of an unstable system wherever we like?
 
-**You need:** [chapter 4.10](../../04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.md). **You get:** poles as eigenvalues, controllability, state feedback on an inverted pendulum.
+**You need:** [chapter 4.10](../../04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.m.md). **You get:** poles as eigenvalues, controllability, state feedback on an inverted pendulum.
 
 ## The circuit
 
@@ -153,6 +153,6 @@ print('3.  when some mode is not reached by the input')
 
 - Poles are eigenvalues; feedback moves them.
 
-**Next:** [chapter 13.10](../10-sampling/lesson.md).
+**Next:** [chapter 13.10](../10-sampling/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

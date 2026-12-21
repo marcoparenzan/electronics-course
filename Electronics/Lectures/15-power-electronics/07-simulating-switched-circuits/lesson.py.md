@@ -2,7 +2,7 @@
 
 **Question.** How can a simulation be exact when the circuit changes at unknown instants?
 
-**You need:** [chapter 2.7](../../02-circuits-with-memory/07-companion-models/lesson.md) and [chapter 15.5](../05-discontinuous-conduction/lesson.md). **You get:** one linear circuit per switch state, exact solutions joined at exact instants.
+**You need:** [chapter 2.7](../../02-circuits-with-memory/07-companion-models/lesson.m.md) and [chapter 15.5](../05-discontinuous-conduction/lesson.m.md). **You get:** one linear circuit per switch state, exact solutions joined at exact instants.
 
 ## The circuit
 
@@ -189,6 +189,6 @@ print('3.  with nonlinear devices, where (1) does not hold')
 
 - Linear between events: exact solution, root-found events.
 
-**Next:** [chapter 15.8](../08-the-averaged-model/lesson.md).
+**Next:** [chapter 15.8](../08-the-averaged-model/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

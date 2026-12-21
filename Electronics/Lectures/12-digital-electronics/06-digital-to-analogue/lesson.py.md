@@ -2,7 +2,7 @@
 
 **Question.** How do resistors of only two values turn a binary number into a voltage, and how precise must they be?
 
-**You need:** [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.md) and [chapter 12.5](../05-counters-and-state-machines/lesson.md). **You get:** the R-2R ladder, solved, and its errors from mismatch.
+**You need:** [chapter 1.5](../../01-circuits-constant-in-time/05-thevenin-norton-maximum-power/lesson.m.md) and [chapter 12.5](../05-counters-and-state-machines/lesson.m.md). **You get:** the R-2R ladder, solved, and its errors from mismatch.
 
 ## The circuit
 
@@ -154,6 +154,6 @@ print('3.  R, whatever the code')
 - R-2R: two values, binary weights.
 - DNL below $-1$ means non-monotonic.
 
-**Next:** [chapter 12.7](../07-analogue-to-digital/lesson.md).
+**Next:** [chapter 12.7](../07-analogue-to-digital/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on digital electronics.

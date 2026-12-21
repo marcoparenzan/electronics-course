@@ -2,7 +2,7 @@
 
 **Question.** Where do a gain of 100 000, a high input resistance and a single pole come from?
 
-**You need:** [chapter 8.6](../../08-frequency-limits-and-multi-transistor-circuits/06-current-mirrors-and-active-loads/lesson.md), [8.7](../../08-frequency-limits-and-multi-transistor-circuits/07-the-differential-pair/lesson.md), [8.8](../../08-frequency-limits-and-multi-transistor-circuits/08-output-stages/lesson.md) and [9.7](../../09-feedback-and-stability/07-compensation/lesson.md). **You get:** the three stages, their gains and what each specification comes from.
+**You need:** [chapter 8.6](../../08-frequency-limits-and-multi-transistor-circuits/06-current-mirrors-and-active-loads/lesson.m.md), [8.7](../../08-frequency-limits-and-multi-transistor-circuits/07-the-differential-pair/lesson.m.md), [8.8](../../08-frequency-limits-and-multi-transistor-circuits/08-output-stages/lesson.m.md) and [9.7](../../09-feedback-and-stability/07-compensation/lesson.m.md). **You get:** the three stages, their gains and what each specification comes from.
 
 ## The circuit
 
@@ -141,6 +141,6 @@ print('3.  each high-resistance node adds a pole, and compensation gets harder')
 - Pair, gain stage, follower.
 - $GBW = g_{m1}/2\pi C_c$, $SR = I_T/C_c$.
 
-**Next:** [chapter 10.5](../05-build-an-op-amp-from-transistors/lesson.md) builds it.
+**Next:** [chapter 10.5](../05-build-an-op-amp-from-transistors/lesson.m.md) builds it.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

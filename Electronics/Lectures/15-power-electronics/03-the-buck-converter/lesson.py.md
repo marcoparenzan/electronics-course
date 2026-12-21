@@ -2,7 +2,7 @@
 
 **Question.** What is the output of the buck converter, and why?
 
-**You need:** [chapter 2.2](../../02-circuits-with-memory/02-the-inductor/lesson.md) and [chapter 15.1](../01-why-switch/lesson.md). **You get:** volt-second and charge balance, confirmed by an exact switched simulation.
+**You need:** [chapter 2.2](../../02-circuits-with-memory/02-the-inductor/lesson.m.md) and [chapter 15.1](../01-why-switch/lesson.m.md). **You get:** volt-second and charge balance, confirmed by an exact switched simulation.
 
 ## The circuit
 
@@ -159,6 +159,6 @@ print(f'3.  L and C form a lightly damped resonance, Q = {R*np.sqrt(C/L):.1f}')
 
 - Balance of volt-seconds and of charge.
 
-**Next:** [chapter 15.4](../04-boost-and-buck-boost/lesson.md).
+**Next:** [chapter 15.4](../04-boost-and-buck-boost/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

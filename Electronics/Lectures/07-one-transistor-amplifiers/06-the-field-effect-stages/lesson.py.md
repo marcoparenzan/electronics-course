@@ -2,7 +2,7 @@
 
 **Question.** How do common source, follower and common gate compare with their bipolar cousins?
 
-**You need:** [chapter 6.8](../../06-transistors/08-small-signal-models/lesson.md) and [chapter 7.4](../04-the-emitter-follower/lesson.md). **You get:** the three FET stages with the same numbers side by side.
+**You need:** [chapter 6.8](../../06-transistors/08-small-signal-models/lesson.m.md) and [chapter 7.4](../04-the-emitter-follower/lesson.m.md). **You get:** the three FET stages with the same numbers side by side.
 
 ## The circuit
 
@@ -144,6 +144,6 @@ print(f'3.  {-3.6e-3*2.2e3:.1f}')
 - Common source inverts, follower buffers, common gate takes current.
 - $g_m \propto \sqrt{I_D}$.
 
-**Next:** [chapter 7.7](../07-distortion/lesson.md) measures what these linear formulas leave out.
+**Next:** [chapter 7.7](../07-distortion/lesson.m.md) measures what these linear formulas leave out.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

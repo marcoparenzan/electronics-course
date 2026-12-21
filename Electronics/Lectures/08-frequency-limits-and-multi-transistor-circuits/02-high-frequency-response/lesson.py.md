@@ -2,7 +2,7 @@
 
 **Question.** At what frequency does a transistor stop amplifying?
 
-**You need:** [chapter 6.8](../../06-transistors/08-small-signal-models/lesson.md) and [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.md). **You get:** the internal capacitances and the transition frequency $f_T$.
+**You need:** [chapter 6.8](../../06-transistors/08-small-signal-models/lesson.m.md) and [chapter 4.3](../../04-poles-zeros-and-frequency-response/03-the-transfer-function/lesson.m.md). **You get:** the internal capacitances and the transition frequency $f_T$.
 
 ## The circuit
 
@@ -152,6 +152,6 @@ print('3.  the signal passes straight through C_mu, in the other direction: the 
 - Two capacitances give a pole in the current gain.
 - $f_T = g_m/2\pi(C_\pi + C_\mu)$.
 
-**Next:** [chapter 8.3](../03-the-miller-effect/lesson.md): why 4 pF can matter more than 60.
+**Next:** [chapter 8.3](../03-the-miller-effect/lesson.m.md): why 4 pF can matter more than 60.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

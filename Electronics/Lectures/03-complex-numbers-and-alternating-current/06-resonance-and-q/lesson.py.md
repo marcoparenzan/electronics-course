@@ -2,7 +2,7 @@
 
 **Question.** A radio must pick one station at 1 MHz out of many spaced 9 kHz apart. Can a coil and a capacitor do it, and how good must they be?
 
-**You need:** [chapter 3.3](../03-impedance/lesson.md) and [chapter 2.5](../../02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.md). **You get:** resonance, bandwidth and the quality factor.
+**You need:** [chapter 3.3](../03-impedance/lesson.m.md) and [chapter 2.5](../../02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.m.md). **You get:** resonance, bandwidth and the quality factor.
 
 ## The circuit
 
@@ -189,6 +189,6 @@ print(f'3.  {Qx:.1f} V')
 - $Q = \omega_0 L/R$; bandwidth $f_0/Q$.
 - At resonance the voltages on L and C are $Q$ times the source.
 
-**Next:** [chapter 3.7](../07-decibels-and-logarithmic-scales/lesson.md) gives a scale on which such curves become readable.
+**Next:** [chapter 3.7](../07-decibels-and-logarithmic-scales/lesson.m.md) gives a scale on which such curves become readable.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The radio numbers are made up for this lesson.

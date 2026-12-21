@@ -2,7 +2,7 @@
 
 **Question.** How large must the output filter be for 3% distortion?
 
-**You need:** [chapter 15.12](../12-pulse-width-modulation/lesson.md) and [chapter 11.1](../../11-active-filters/01-filter-specifications/lesson.md). **You get:** bridge, PWM and LC filter: the waveform and its distortion.
+**You need:** [chapter 15.12](../12-pulse-width-modulation/lesson.m.md) and [chapter 11.1](../../11-active-filters/01-filter-specifications/lesson.m.md). **You get:** bridge, PWM and LC filter: the waveform and its distortion.
 
 ## The circuit
 
@@ -172,6 +172,6 @@ print('3.  first harmonics at twice the carrier, smaller filter')
 
 - PWM plus LC: a sine from a DC source.
 
-**Next:** [chapter 15.14](../14-three-phase-systems/lesson.md).
+**Next:** [chapter 15.14](../14-three-phase-systems/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

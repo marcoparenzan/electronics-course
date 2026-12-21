@@ -2,7 +2,7 @@
 
 **Question.** What use is an amplifier with a gain of one?
 
-**You need:** [chapter 7.1](../01-what-an-amplifier-is/lesson.md) and [chapter 7.3](../03-emitter-degeneration/lesson.md). **You get:** a buffer: high input resistance, low output resistance.
+**You need:** [chapter 7.1](../01-what-an-amplifier-is/lesson.m.md) and [chapter 7.3](../03-emitter-degeneration/lesson.m.md). **You get:** a buffer: high input resistance, low output resistance.
 
 ## The circuit
 
@@ -145,6 +145,6 @@ print(f'3.  they are in parallel with the large resistance of the base: {50:.0f}
 - Gain 1, current gain about $\beta$.
 - $R_{out}$ is the source resistance divided by $\beta+1$, plus $1/g_m$.
 
-**Next:** [chapter 7.5](../05-common-base-and-cascode/lesson.md) grounds the base instead.
+**Next:** [chapter 7.5](../05-common-base-and-cascode/lesson.m.md) grounds the base instead.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

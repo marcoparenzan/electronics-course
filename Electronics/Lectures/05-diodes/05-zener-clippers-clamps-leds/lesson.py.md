@@ -2,7 +2,7 @@
 
 **Question.** How do we hold a voltage still, cut it off, shift it, or make light with a diode?
 
-**You need:** [chapter 5.4](../04-rectifiers/lesson.md). **You get:** four small circuits and the estimate behind each.
+**You need:** [chapter 5.4](../04-rectifiers/lesson.m.md). **You get:** four small circuits and the estimate behind each.
 
 ## The circuits
 
@@ -188,6 +188,6 @@ print(f'3.  {1000*VZ*(12 - VZ)/RS:.0f} mW')
 - Forward conduction limits and clamps.
 - An LED is set by its series resistor.
 
-**Next:** [chapter 5.6](../06-small-signals/lesson.md) treats a diode as a resistor, for small changes.
+**Next:** [chapter 5.6](../06-small-signals/lesson.m.md) treats a diode as a resistor, for small changes.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on diode circuits.

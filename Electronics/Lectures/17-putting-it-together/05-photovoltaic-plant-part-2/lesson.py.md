@@ -2,7 +2,7 @@
 
 **Question.** Does a model built from the course explain the data of a plant?
 
-**You need:** [chapter 17.4](../04-photovoltaic-plant-part-1/lesson.md), [chapter 16.8](../../16-photovoltaic-systems/08-the-grid-connected-inverter/lesson.md) and [chapter 16.11](../../16-photovoltaic-systems/11-storage-and-self-consumption/lesson.md). **You get:** 56 days of hourly data, the energy model fitted to them, a day with storage, and the three time scales compared.
+**You need:** [chapter 17.4](../04-photovoltaic-plant-part-1/lesson.m.md), [chapter 16.8](../../16-photovoltaic-systems/08-the-grid-connected-inverter/lesson.m.md) and [chapter 16.11](../../16-photovoltaic-systems/11-storage-and-self-consumption/lesson.m.md). **You get:** 56 days of hourly data, the energy model fitted to them, a day with storage, and the three time scales compared.
 
 ## The circuit
 

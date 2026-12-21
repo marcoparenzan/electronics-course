@@ -2,7 +2,7 @@
 
 **Question.** How can a computation that needs a million operations be done with five thousand?
 
-**You need:** [chapter 14.1](../01-sound-as-a-signal/lesson.md). **You get:** the DFT as a matrix, and its fast factorisation written out.
+**You need:** [chapter 14.1](../01-sound-as-a-signal/lesson.m.md). **You get:** the DFT as a matrix, and its fast factorisation written out.
 
 ## The circuit
 
@@ -133,6 +133,6 @@ print('3.  conjugate, transform, conjugate, divide by N')
 
 - DFT: an orthogonal matrix. FFT: its factorisation.
 
-**Next:** [chapter 14.3](../03-reading-a-spectrum/lesson.md).
+**Next:** [chapter 14.3](../03-reading-a-spectrum/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). J. O. Smith III, *Mathematics of the Discrete Fourier Transform* and *Introduction to Digital Filters*, W3K Publishing, 2007.

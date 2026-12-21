@@ -2,7 +2,7 @@
 
 **Question.** Which numbers say whether a loop is good?
 
-**You need:** [chapter 4.8](../../04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.md). **You get:** overshoot, peak and settling time from the poles; steady error from the system type.
+**You need:** [chapter 4.8](../../04-poles-zeros-and-frequency-response/08-second-order-systems/lesson.m.md). **You get:** overshoot, peak and settling time from the poles; steady error from the system type.
 
 ## The circuit
 
@@ -172,6 +172,6 @@ print('3.  grows without bound')
 - Poles give speed and ringing.
 - Integrators remove steady error.
 
-**Next:** [chapter 13.4](../04-root-locus/lesson.md).
+**Next:** [chapter 13.4](../04-root-locus/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). K. Ogata, *Modern Control Engineering*, 5th ed., Pearson, 2010.

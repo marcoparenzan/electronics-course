@@ -2,7 +2,7 @@
 
 **Question.** Why does the datasheet of a regulator care about the output capacitor?
 
-**You need:** [chapter 5.7](../../05-diodes/07-workshop-a-linear-power-supply/lesson.md) and [chapter 9.6](../../09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.md). **You get:** reference, error amplifier and pass transistor seen as a loop, with its load steps.
+**You need:** [chapter 5.7](../../05-diodes/07-workshop-a-linear-power-supply/lesson.m.md) and [chapter 9.6](../../09-feedback-and-stability/06-gain-margin-and-phase-margin/lesson.m.md). **You get:** reference, error amplifier and pass transistor seen as a loop, with its load steps.
 
 ## The circuit
 
@@ -208,6 +208,6 @@ print(f'3.  {100*12/18:.0f} %')
 
 - A regulator is a feedback loop: judge it by its margin.
 
-**Next:** [chapter 17.4](../04-photovoltaic-plant-part-1/lesson.md).
+**Next:** [chapter 17.4](../04-photovoltaic-plant-part-1/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). B. Cordell, *Designing Audio Power Amplifiers*, McGraw-Hill, 2011.

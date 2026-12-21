@@ -2,7 +2,7 @@
 
 **Question.** Why does the output of a buck rise when the load is light?
 
-**You need:** [chapter 15.3](../03-the-buck-converter/lesson.md). **You get:** the boundary between the two modes and the ratio beyond it.
+**You need:** [chapter 15.3](../03-the-buck-converter/lesson.m.md). **You get:** the boundary between the two modes and the ratio beyond it.
 
 ## The circuit
 
@@ -161,6 +161,6 @@ print('3.  it is set by voltages, L and the on-time only')
 
 - $K = 2L/RT$ against $1-D$.
 
-**Next:** [chapter 15.6](../06-ripple-and-component-sizing/lesson.md).
+**Next:** [chapter 15.6](../06-ripple-and-component-sizing/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

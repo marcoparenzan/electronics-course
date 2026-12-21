@@ -2,7 +2,7 @@
 
 **Question.** Two systems have exactly the same gain at every frequency. One of them, asked to go up, first goes **down**. How is that possible?
 
-**You need:** [chapter 4.6](../06-bode-plots-one-pole-one-zero/lesson.md) and [chapter 4.5](../05-from-poles-to-time-response/lesson.md). **You get:** minimum phase, group delay, the all-pass, and the meaning of a zero in the right half plane.
+**You need:** [chapter 4.6](../06-bode-plots-one-pole-one-zero/lesson.m.md) and [chapter 4.5](../05-from-poles-to-time-response/lesson.m.md). **You get:** minimum phase, group delay, the all-pass, and the meaning of a zero in the right half plane.
 
 ## The circuit
 
@@ -165,6 +165,6 @@ print('3.  yes: zero at -5 and pole at -10 are both on the left')
 - A right-half-plane zero gives an initial response in the wrong direction.
 - Group delay is the slope of the phase.
 
-**Next:** [chapter 4.10](../10-poles-of-a-circuit-from-its-matrix/lesson.md) gets the poles straight from the circuit matrix.
+**Next:** [chapter 4.10](../10-poles-of-a-circuit-from-its-matrix/lesson.m.md) gets the poles straight from the circuit matrix.
 
 **Further reading** (not consulted while writing this lesson). Any introduction to control or to signals and systems.

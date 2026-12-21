@@ -2,7 +2,7 @@
 
 **Question.** What happens when the signal enters at the emitter, and why stack two transistors?
 
-**You need:** [chapter 7.2](../02-common-emitter/lesson.md). **You get:** a stage with very low input resistance, and the cascode with very high output resistance.
+**You need:** [chapter 7.2](../02-common-emitter/lesson.m.md). **You get:** a stage with very low input resistance, and the cascode with very high output resistance.
 
 ## The circuit
 
@@ -147,6 +147,6 @@ print(f'3.  the base takes 1/(beta+1) of the emitter current: {150/151:.4f} rema
 - Common base: low input, high output, no inversion.
 - Cascode: the output resistance of one device multiplied by about $\beta$.
 
-**Next:** [chapter 7.6](../06-the-field-effect-stages/lesson.md) repeats the stages with field-effect transistors.
+**Next:** [chapter 7.6](../06-the-field-effect-stages/lesson.m.md) repeats the stages with field-effect transistors.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

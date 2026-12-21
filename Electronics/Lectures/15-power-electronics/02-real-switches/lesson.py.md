@@ -2,7 +2,7 @@
 
 **Question.** How fast should a converter switch, and with which transistor?
 
-**You need:** [chapter 6.6](../../06-transistors/06-the-mosfet/lesson.md) and [chapter 15.1](../01-why-switch/lesson.md). **You get:** conduction and switching losses, the MOSFET against the IGBT, a choice of frequency.
+**You need:** [chapter 6.6](../../06-transistors/06-the-mosfet/lesson.m.md) and [chapter 15.1](../01-why-switch/lesson.m.md). **You get:** conduction and switching losses, the MOSFET against the IGBT, a choice of frequency.
 
 ## The circuit
 
@@ -151,6 +151,6 @@ print('3.  high voltage, high current, moderate frequency')
 
 - Conduction grows with current, switching with frequency.
 
-**Next:** [chapter 15.3](../03-the-buck-converter/lesson.md).
+**Next:** [chapter 15.3](../03-the-buck-converter/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

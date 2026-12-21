@@ -2,7 +2,7 @@
 
 **Question.** Can a voltage control a current while drawing no current at all?
 
-**You need:** [chapter 5.1](../../05-diodes/01-semiconductors-and-the-pn-junction/lesson.md) and [chapter 6.2](../02-characteristic-curves/lesson.md). **You get:** pinch-off, the square law, self-bias and transconductance.
+**You need:** [chapter 5.1](../../05-diodes/01-semiconductors-and-the-pn-junction/lesson.m.md) and [chapter 6.2](../02-characteristic-curves/lesson.m.md). **You get:** pinch-off, the square law, self-bias and transconductance.
 
 ## The circuit
 
@@ -137,6 +137,6 @@ print(f'3.  {1e3*drain_current/Vt:.0f} mA/V against {1e3*gm:.2f}')
 - $i_D = I_{DSS}(1 - v_{GS}/V_P)^2$ above pinch-off.
 - A source resistor biases it from a grounded gate.
 
-**Next:** [chapter 6.6](../06-the-mosfet/lesson.md): the gate behind glass.
+**Next:** [chapter 6.6](../06-the-mosfet/lesson.m.md): the gate behind glass.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on field-effect transistors.

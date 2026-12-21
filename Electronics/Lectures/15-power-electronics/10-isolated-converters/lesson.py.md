@@ -2,7 +2,7 @@
 
 **Question.** How does a charger give 5 V from the mains with no electrical connection to it?
 
-**You need:** [chapter 3.9](../../03-complex-numbers-and-alternating-current/09-coupled-inductors-and-transformers/lesson.md) and [chapter 15.4](../04-boost-and-buck-boost/lesson.md). **You get:** the flyback, which stores energy in the transformer, and the forward, which passes it through.
+**You need:** [chapter 3.9](../../03-complex-numbers-and-alternating-current/09-coupled-inductors-and-transformers/lesson.m.md) and [chapter 15.4](../04-boost-and-buck-boost/lesson.m.md). **You get:** the flyback, which stores energy in the transformer, and the forward, which passes it through.
 
 ## The circuit
 
@@ -198,6 +198,6 @@ print('3.  the magnetising current must return to zero, or the core saturates')
 
 - Flyback: $nD/(1-D)$. Forward: $nD$.
 
-**Next:** [chapter 15.11](../11-half-bridge-and-h-bridge/lesson.md).
+**Next:** [chapter 15.11](../11-half-bridge-and-h-bridge/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

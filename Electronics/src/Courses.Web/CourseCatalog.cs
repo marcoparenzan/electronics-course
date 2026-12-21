@@ -2,8 +2,8 @@ namespace Courses.Web;
 
 public sealed record Lesson(string Id, string Title, string Folder)
 {
-    /// <summary>File name without extension: "lesson" (MatSharp) or "lesson.py" (PySharp).</summary>
-    public string Stem { get; init; } = "lesson";
+    /// <summary>File name without extension: "lesson.m" (MatSharp) or "lesson.py" (PySharp).</summary>
+    public string Stem { get; init; } = "lesson.m";
 
     public bool IsPython => Stem == "lesson.py";
     public string Url => $"/lessons/{Id}";
@@ -15,7 +15,7 @@ public sealed record Lesson(string Id, string Title, string Folder)
     public bool HasPython => File.Exists(Path.Combine(Folder, "lesson.py.ipynb"));
 
     /// <summary>The same lesson in the chosen language; MatSharp when it has no PySharp version.</summary>
-    public Lesson In(bool python) => this with { Stem = python && HasPython ? "lesson.py" : "lesson" };
+    public Lesson In(bool python) => this with { Stem = python && HasPython ? "lesson.py" : "lesson.m" };
 
     /// <summary>Address of this lesson that keeps the language and, if given, the view.</summary>
     public string Link(bool python, string? view = null)
@@ -40,11 +40,11 @@ public sealed class CourseCatalog
         Parts = NumberedDirectories(root)
             .Select(part => new CoursePart(Number(part).ToString("00"), PartTitle(part),
                 NumberedDirectories(part)
-                    .Where(folder => File.Exists(Path.Combine(folder, "lesson.ipynb")))
+                    .Where(folder => File.Exists(Path.Combine(folder, "lesson.m.ipynb")))
                     .Select(folder =>
                     {
                         var id = $"{Number(part)}.{Number(folder)}";
-                        var export = Path.Combine(folder, "lesson.md");
+                        var export = Path.Combine(folder, "lesson.m.md");
                         var heading = File.Exists(export) ? File.ReadLines(export).FirstOrDefault() : null;
                         var title = heading?.TrimStart('#', ' ') ?? Humanize(folder);
                         if (title.StartsWith(id + " ", StringComparison.Ordinal))

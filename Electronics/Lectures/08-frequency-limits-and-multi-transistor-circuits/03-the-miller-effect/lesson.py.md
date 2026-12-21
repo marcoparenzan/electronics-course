@@ -2,7 +2,7 @@
 
 **Question.** Why does a capacitor of 4 pF limit a stage as if it were hundreds of picofarads?
 
-**You need:** [chapter 8.2](../02-high-frequency-response/lesson.md) and [chapter 7.5](../../07-one-transistor-amplifiers/05-common-base-and-cascode/lesson.md). **You get:** the Miller multiplication, pole splitting, and the cascode as a cure.
+**You need:** [chapter 8.2](../02-high-frequency-response/lesson.m.md) and [chapter 7.5](../../07-one-transistor-amplifiers/05-common-base-and-cascode/lesson.m.md). **You get:** the Miller multiplication, pole splitting, and the cascode as a cure.
 
 ## The circuit
 
@@ -142,6 +142,6 @@ print('3.  a small capacitor makes a large one, and places a very low dominant p
 - Capacitance between input and inverted output is multiplied by $1 + A$.
 - The cascode cures it.
 
-**Next:** [chapter 8.4](../04-open-circuit-time-constants/lesson.md): estimating bandwidth by hand.
+**Next:** [chapter 8.4](../04-open-circuit-time-constants/lesson.m.md): estimating bandwidth by hand.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.

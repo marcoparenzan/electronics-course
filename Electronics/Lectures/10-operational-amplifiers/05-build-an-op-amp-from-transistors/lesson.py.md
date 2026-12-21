@@ -2,7 +2,7 @@
 
 **Question.** Does the three-stage design of chapter 10.4 work when every transistor is in the simulator?
 
-**You need:** [chapter 10.4](../04-inside-the-op-amp/lesson.md). **You get:** a complete op-amp of six transistors: offset, open-loop response, phase margin, step response.
+**You need:** [chapter 10.4](../04-inside-the-op-amp/lesson.m.md). **You get:** a complete op-amp of six transistors: offset, open-loop response, phase margin, step response.
 
 ## The circuit
 
@@ -185,6 +185,6 @@ print(f'3.  about {1e9*100e-6/150:.0f} nA')
 - Six transistors and three current sources make an op-amp.
 - The simulator confirms the estimates.
 
-**Next:** [chapter 10.6](../06-dc-errors/lesson.md).
+**Next:** [chapter 10.6](../06-dc-errors/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, on operational amplifiers.

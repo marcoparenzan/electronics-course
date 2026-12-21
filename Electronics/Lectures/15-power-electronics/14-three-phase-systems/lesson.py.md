@@ -2,7 +2,7 @@
 
 **Question.** Why is industrial power delivered on three wires 120 degrees apart?
 
-**You need:** [chapter 3.5](../../03-complex-numbers-and-alternating-current/05-power-in-ac/lesson.md) and [chapter 15.12](../12-pulse-width-modulation/lesson.md). **You get:** balanced phases, constant power, line voltages and the three-leg inverter.
+**You need:** [chapter 3.5](../../03-complex-numbers-and-alternating-current/05-power-in-ac/lesson.m.md) and [chapter 15.12](../12-pulse-width-modulation/lesson.m.md). **You get:** balanced phases, constant power, line voltages and the three-leg inverter.
 
 ## The circuit
 
@@ -139,6 +139,6 @@ print(f'3.  {400*np.sqrt(2):.0f} V')
 
 - Three phases: constant power, $\sqrt3$ between lines.
 
-**Next:** [chapter 15.15](../15-clarke-park-and-space-vectors/lesson.md).
+**Next:** [chapter 15.15](../15-clarke-park-and-space-vectors/lesson.m.md).
 
 **Further reading** (not consulted while writing this lesson). R. W. Erickson, D. Maksimović, *Fundamentals of Power Electronics*, 3rd ed., Springer, 2020.

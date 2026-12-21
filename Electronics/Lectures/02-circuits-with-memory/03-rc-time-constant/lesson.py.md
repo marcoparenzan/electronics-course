@@ -2,7 +2,7 @@
 
 **Question.** A timer charges 100 µF through 100 kΩ from 5 V, and acts when the capacitor reaches 3.3 V. After how long?
 
-**You need:** [chapter 2.1](../01-the-capacitor/lesson.md) (the capacitor) and [chapter 1.3](../../01-circuits-constant-in-time/03-kirchhoffs-two-laws/lesson.md) (Kirchhoff). **You get:** our first differential equation, solved, and the number that says how fast a circuit is.
+**You need:** [chapter 2.1](../01-the-capacitor/lesson.m.md) (the capacitor) and [chapter 1.3](../../01-circuits-constant-in-time/03-kirchhoffs-two-laws/lesson.m.md) (Kirchhoff). **You get:** our first differential equation, solved, and the number that says how fast a circuit is.
 
 ## The circuit
 
@@ -185,6 +185,6 @@ print(f'3.  v = 10 - 8 exp(-t/1ms), after 1 ms {10 - 8*np.exp(-1):.2f} V')
 - One time constant: 63% of the way. Five: done.
 - The time to a level is a logarithm.
 
-**Next:** [chapter 2.4](../04-rl-and-the-voltage-kick/lesson.md) does the same with a coil, and protects the switch.
+**Next:** [chapter 2.4](../04-rl-and-the-voltage-kick/lesson.m.md) does the same with a coil, and protects the switch.
 
 **Further reading** (not consulted while writing this lesson). P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016, chapter 2, for the subject. The timer is made up for this lesson.

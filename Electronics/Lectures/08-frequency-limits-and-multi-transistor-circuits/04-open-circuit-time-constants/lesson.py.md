@@ -2,7 +2,7 @@
 
 **Question.** Can we estimate the bandwidth of a circuit with several capacitors without computing its poles?
 
-**You need:** [chapter 8.3](../03-the-miller-effect/lesson.md) and [chapter 4.10](../../04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.md). **You get:** a method that also tells which capacitor to attack.
+**You need:** [chapter 8.3](../03-the-miller-effect/lesson.m.md) and [chapter 4.10](../../04-poles-zeros-and-frequency-response/10-poles-of-a-circuit-from-its-matrix/lesson.m.md). **You get:** a method that also tells which capacitor to attack.
 
 ## The circuit
 
@@ -156,6 +156,6 @@ print(f'3.  {M[0]*true_fH/1e6:.0f} MHz')
 - $1/2\pi\sum R^0C$ estimates the bandwidth.
 - The biggest term is the one to reduce.
 
-**Next:** [chapter 8.5](../05-multistage-amplifiers/lesson.md) puts stages in series.
+**Next:** [chapter 8.5](../05-multistage-amplifiers/lesson.m.md) puts stages in series.
 
 **Further reading** (not consulted while writing this lesson). Any text on analogue electronics; P. Scherz, S. Monk, *Practical Electronics for Inventors*, 4th ed., McGraw-Hill, 2016.
