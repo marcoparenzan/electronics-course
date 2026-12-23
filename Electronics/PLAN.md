@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-171 chapters in 20 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+176 chapters in 21 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -179,6 +179,11 @@ Status on 2026-12-20:
 | [20.3](Lectures/20-machines-and-magnetics/03-designing-an-inductor-with-an-air-gap/lesson.m.ipynb) | yes | not yet |
 | [20.4](Lectures/20-machines-and-magnetics/04-the-brushless-dc-motor/lesson.m.ipynb) | yes | not yet |
 | [20.5](Lectures/20-machines-and-magnetics/05-the-stepper-motor-and-microstepping/lesson.m.ipynb) | yes | not yet |
+| [21.1](Lectures/21-radio-frequency-and-phase-locked-loops/01-the-smith-chart/lesson.m.ipynb) | yes | not yet |
+| [21.2](Lectures/21-radio-frequency-and-phase-locked-loops/02-s-parameters/lesson.m.ipynb) | yes | not yet |
+| [21.3](Lectures/21-radio-frequency-and-phase-locked-loops/03-matching-with-an-l-network/lesson.m.ipynb) | yes | not yet |
+| [21.4](Lectures/21-radio-frequency-and-phase-locked-loops/04-mixers-and-the-image-frequency/lesson.m.ipynb) | yes | not yet |
+| [21.5](Lectures/21-radio-frequency-and-phase-locked-loops/05-the-phase-locked-loop/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -394,7 +399,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (171 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (176 in all).
 
 ### Part 13. Automatic control
 
@@ -511,6 +516,18 @@ Added on 2026-12-24 for the parts that part 15 uses but does not design: the ind
 | 20.4 | The brushless DC motor | Trapezoidal back-EMF, six-step commutation, the DC-motor equivalent, torque-speed line, start-up with current limit, torque ripple of a sinusoidal EMF |
 | 20.5 | The stepper motor and microstepping | Torque-angle curve, stiffness and load angle, ringing of a step, microstepping and the resolution of the current converter |
 
+### Part 21. Radio frequency and phase-locked loops
+
+Added on 2026-12-24 as the continuation of part 19: the same lines and reflections, now with the tools of radio-frequency design. It stays at the level of one-port and two-port networks, a mixer and a loop; amplifiers at radio frequency, noise figure and the electromagnetic compatibility of a product are not treated.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 21.1 | The Smith chart | Reflection coefficient map, circles of constant resistance and reactance, a line as a rotation, matching with a line and one series reactance |
+| 21.2 | S-parameters | Waves and the four S-parameters, ABCD matrices of a cascade, a Butterworth filter and an attenuator, conservation of power |
+| 21.3 | Matching with an L network | Series L and shunt C from the quality factor, bandwidth of the match against the ratio, the loss from the quality factor of the inductor |
+| 21.4 | Mixers and the image frequency | Product of two sinusoids, conversion gain, the image and its phase-dependent interference, a switching mixer and its spurious responses |
+| 21.5 | The phase-locked loop | Phase detector, PI filter and oscillator; second-order model, step response, cycle slip and the limit of lock |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -541,6 +558,8 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Crosstalk, decoupling and ground bounce | 19.4-19.5 (see also 3.8, 3.9) |
 | Magnetic cores, inductor design | 20.1-20.3 (see also 2.2, 3.9, 15.6) |
 | Brushless and stepper motors | 20.4-20.5 (DC motor 13.2, AC machines 15.15) |
+| Smith chart, S-parameters, matching | 21.1-21.3 (lines 19.1-19.3) |
+| Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
 | FFT and spectrum | 3.10, 7.7, 14.1-14.4, 15.12 |
@@ -708,4 +727,6 @@ Added 2026-12-24: part 18 (chapters 18.1-18.5, sensors, measurement and toleranc
 
 Added 2026-12-24: part 19 (chapters 19.1-19.5, lines, coupling and decoupling), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: the line parameters, the coupling values, the ESR and ESL of the capacitors and the reduction factors of twisting and shielding are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person.
 
-Added 2026-12-24: part 20 (chapters 20.1-20.5, machines and magnetics), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: core, wire, thermal and motor data are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Radio-frequency design (Smith chart, S-parameters, mixers, phase-locked loops) and electromagnetic compatibility of products are still open.
+Added 2026-12-24: part 20 (chapters 20.1-20.5, machines and magnetics), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: core, wire, thermal and motor data are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Radio-frequency design is part 21; electromagnetic compatibility of products is still open.
+
+Added 2026-12-24: part 21 (chapters 21.1-21.5, radio frequency and phase-locked loops), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: the loads, the filter, the quality factor, the amplitudes and the loop constants are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Still open: radio-frequency amplifiers and noise figure, electromagnetic compatibility of products.
