@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-176 chapters in 21 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+186 chapters in 22 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -184,6 +184,16 @@ Status on 2026-12-20:
 | [21.3](Lectures/21-radio-frequency-and-phase-locked-loops/03-matching-with-an-l-network/lesson.m.ipynb) | yes | not yet |
 | [21.4](Lectures/21-radio-frequency-and-phase-locked-loops/04-mixers-and-the-image-frequency/lesson.m.ipynb) | yes | not yet |
 | [21.5](Lectures/21-radio-frequency-and-phase-locked-loops/05-the-phase-locked-loop/lesson.m.ipynb) | yes | not yet |
+| [22.1](Lectures/22-components-and-wiring/01-conduction-from-electrons-to-ohms-law/lesson.m.ipynb) | yes | not yet |
+| [22.2](Lectures/22-components-and-wiring/02-wires-gauge-resistance-and-ampacity/lesson.m.ipynb) | yes | not yet |
+| [22.3](Lectures/22-components-and-wiring/03-cables-and-connectors/lesson.m.ipynb) | yes | not yet |
+| [22.4](Lectures/22-components-and-wiring/04-grounds-and-returns/lesson.m.ipynb) | yes | not yet |
+| [22.5](Lectures/22-components-and-wiring/05-switches-and-contact-bounce/lesson.m.ipynb) | yes | not yet |
+| [22.6](Lectures/22-components-and-wiring/06-relays/lesson.m.ipynb) | yes | not yet |
+| [22.7](Lectures/22-components-and-wiring/07-batteries-as-components/lesson.m.ipynb) | yes | not yet |
+| [22.8](Lectures/22-components-and-wiring/08-fuses-and-breakers/lesson.m.ipynb) | yes | not yet |
+| [22.9](Lectures/22-components-and-wiring/09-real-resistors/lesson.m.ipynb) | yes | not yet |
+| [22.10](Lectures/22-components-and-wiring/10-real-capacitors/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -399,7 +409,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (176 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (186 in all).
 
 ### Part 13. Automatic control
 
@@ -528,6 +538,23 @@ Added on 2026-12-24 as the continuation of part 19: the same lines and reflectio
 | 21.4 | Mixers and the image frequency | Product of two sinusoids, conversion gain, the image and its phase-dependent interference, a switching mixer and its spurious responses |
 | 21.5 | The phase-locked loop | Phase detector, PI filter and oscillator; second-order model, step response, cycle slip and the limit of lock |
 
+### Part 22. Components and wiring
+
+Added on 2026-12-24 after a comparison with the reference book (see `BOOK-COVERAGE.md`): the components and wires of its chapters 2 and 3 that the course used without studying them. Written from the book's sections, reinterpreted.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 22.1 | Conduction: from electrons to Ohm's law | Drude model, drift and thermal speeds, a semiconductor against a metal |
+| 22.2 | Wires: gauge, resistance and ampacity | AWG formula, resistance per metre, ampacity from the heat balance, voltage drop and the choice of gauge |
+| 22.3 | Cables and connectors | Coaxial line from its geometry, conductor and dielectric loss, contact heating, the L-pad between two impedances |
+| 22.4 | Grounds and returns | Shared return impedance, daisy chain against star, the ground loop and its hum, magnetic pickup and the twisted pair |
+| 22.5 | Switches and contact bounce | Bounce as a train of edges, RC and Schmitt debouncing, the arc on an inductive load and the snubber |
+| 22.6 | Relays | Pull-in time, hot coil and low supply, release time with a diode, a resistor or a Zener, the voltage on the driver |
+| 22.7 | Batteries as components | Thevenin model with an RC branch, C-rate and delivered charge, pulse sag, parallel sharing, series string, Peukert |
+| 22.8 | Fuses and breakers | I2t of a wire, minimum fusing current, time-current curve by integration, protecting a wire, thermal-magnetic breaker |
+| 22.9 | Real resistors | Preferred values and the best pair, tolerance and temperature drift of a divider, derating, Johnson noise, impedance at high frequency |
+| 22.10 | Real capacitors | Ceramic loss with bias, temperature and age, electrolytic ripple heating and life, ripple voltage from ESR and charge, absorption |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -559,6 +586,9 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Magnetic cores, inductor design | 20.1-20.3 (see also 2.2, 3.9, 15.6) |
 | Brushless and stepper motors | 20.4-20.5 (DC motor 13.2, AC machines 15.15) |
 | Smith chart, S-parameters, matching | 21.1-21.3 (lines 19.1-19.3) |
+| Wires, cables, grounds | 22.1-22.4 (see also 19.1, 19.4-19.5) |
+| Switches, relays, batteries, fuses | 22.5-22.8 (see also 2.4, 16.6) |
+| Real resistors and capacitors | 22.9-22.10 (see also 1.2, 18.4-18.5, 19.5) |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -730,3 +760,5 @@ Added 2026-12-24: part 19 (chapters 19.1-19.5, lines, coupling and decoupling), 
 Added 2026-12-24: part 20 (chapters 20.1-20.5, machines and magnetics), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: core, wire, thermal and motor data are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Radio-frequency design is part 21; electromagnetic compatibility of products is still open.
 
 Added 2026-12-24: part 21 (chapters 21.1-21.5, radio frequency and phase-locked loops), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: the loads, the filter, the quality factor, the amplitudes and the loop constants are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Still open: radio-frequency amplifiers and noise figure, electromagnetic compatibility of products.
+
+Added 2026-12-24: part 22 (chapters 22.1-22.10, components and wiring), three notebooks each, written and run (MatSharp, PySharp, C#), from the sections 2.4-2.10 and 3.1-3.9 of the reference book, reinterpreted (the lessons name no book). Every wire, battery, relay, fuse and part value is declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. The next parts are listed in `BOOK-COVERAGE.md`.
