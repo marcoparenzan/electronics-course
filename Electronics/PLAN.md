@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-161 chapters in 18 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+166 chapters in 19 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -169,6 +169,11 @@ Status on 2026-12-20:
 | [18.3](Lectures/18-sensors-measurement-and-tolerances/03-averaging-and-the-noise-floor/lesson.m.ipynb) | yes | not yet |
 | [18.4](Lectures/18-sensors-measurement-and-tolerances/04-tolerances-the-worst-case/lesson.m.ipynb) | yes | not yet |
 | [18.5](Lectures/18-sensors-measurement-and-tolerances/05-tolerances-monte-carlo/lesson.m.ipynb) | yes | not yet |
+| [19.1](Lectures/19-lines-coupling-and-decoupling/01-when-a-wire-is-a-line/lesson.m.ipynb) | yes | not yet |
+| [19.2](Lectures/19-lines-coupling-and-decoupling/02-reflections-and-terminations/lesson.m.ipynb) | yes | not yet |
+| [19.3](Lectures/19-lines-coupling-and-decoupling/03-matching-and-standing-waves/lesson.m.ipynb) | yes | not yet |
+| [19.4](Lectures/19-lines-coupling-and-decoupling/04-coupling-between-circuits/lesson.m.ipynb) | yes | not yet |
+| [19.5](Lectures/19-lines-coupling-and-decoupling/05-decoupling-and-ground-bounce/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -384,7 +389,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (161 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (166 in all).
 
 ### Part 13. Automatic control
 
@@ -477,6 +482,18 @@ Added on 2026-12-24 for what the first seventeen parts leave out: reading a real
 | 18.4 | Tolerances: the worst case | E12 and E24 series, corners, first-order sensitivity, root-sum-square |
 | 18.5 | Tolerances: Monte Carlo | Random parts, uniform and Gaussian, standard deviation, yield against a specification, the value of a tighter part |
 
+### Part 19. Lines, coupling and decoupling
+
+Added on 2026-12-24 for what happens when the wire can no longer be treated as a point: transmission lines, reflections, coupling between neighbouring circuits and the supply network of a chip. The chapters stay in the time domain and in the sinusoidal steady state of parts 1 to 3; radio-frequency design (Smith chart, S-parameters) is left to a later part.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 19.1 | When a wire is a line | Telegrapher's equations, characteristic impedance and delay, a ladder model of a line, the error of the point model against the edge time |
+| 19.2 | Reflections and terminations | Reflection coefficient, the lattice (bounce) method, series and parallel termination, comparison with the ladder |
+| 19.3 | Matching and standing waves | Impedance along a line, standing-wave ratio, mismatch loss, the quarter-wave transformer and its bandwidth |
+| 19.4 | Coupling between circuits | Capacitive and inductive coupling as transfer functions and pulses, the resistance where one overtakes the other, twisting and shielding |
+| 19.5 | Decoupling and ground bounce | The capacitor as R-L-C, anti-resonances, target impedance, the first droop, ground bounce |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -503,6 +520,8 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Sensors and their conditioning | 18.1-18.2 (thermistor, bridge, instrumentation amplifier); converter 12.6-12.7 |
 | Noise and measurement | 7.8 (in an amplifier), 18.3 (averaging, flicker noise, dither) |
 | Tolerances and spread of real parts | 1.2 (resistors), 18.4-18.5 (worst case, Monte Carlo) |
+| Transmission lines and reflections | 19.1-19.3 |
+| Crosstalk, decoupling and ground bounce | 19.4-19.5 (see also 3.8, 3.9) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
 | FFT and spectrum | 3.10, 7.7, 14.1-14.4, 15.12 |
@@ -667,3 +686,5 @@ Open:
 3. **Physical circuits.** Assumed: simulation only. Measurements on a breadboard could be added to parts 5, 7 and 10. Parts 15 and 16 stay in simulation in any case: mains and module strings carry lethal voltages.
 
 Added 2026-12-24: part 18 (chapters 18.1-18.5, sensors, measurement and tolerances), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: every sensor, noise and tolerance value is declared in the lesson as chosen for it. The random numbers of the Monte Carlo and noise cells differ between languages, so the printed figures differ in the last digits and the checks carry tolerances. Not yet reviewed by a person, like the others.
+
+Added 2026-12-24: part 19 (chapters 19.1-19.5, lines, coupling and decoupling), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: the line parameters, the coupling values, the ESR and ESL of the capacitors and the reduction factors of twisting and shielding are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person.
