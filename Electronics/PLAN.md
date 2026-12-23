@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-203 chapters in 25 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+209 chapters in 26 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -211,6 +211,12 @@ Status on 2026-12-20:
 | [25.5](Lectures/25-sensors-in-practice/05-hall-and-reed-sensors/lesson.m.ipynb) | yes | not yet |
 | [25.6](Lectures/25-sensors-in-practice/06-gas-sensors/lesson.m.ipynb) | yes | not yet |
 | [25.7](Lectures/25-sensors-in-practice/07-gps-positioning-and-time/lesson.m.ipynb) | yes | not yet |
+| [26.1](Lectures/26-hands-on/01-electrical-safety-and-the-body/lesson.m.ipynb) | yes | not yet |
+| [26.2](Lectures/26-hands-on/02-the-multimeter-as-a-circuit/lesson.m.ipynb) | yes | not yet |
+| [26.3](Lectures/26-hands-on/03-the-oscilloscope-and-its-probe/lesson.m.ipynb) | yes | not yet |
+| [26.4](Lectures/26-hands-on/04-prototyping-and-its-parasitics/lesson.m.ipynb) | yes | not yet |
+| [26.5](Lectures/26-hands-on/05-bench-supply-generator-and-counter/lesson.m.ipynb) | yes | not yet |
+| [26.6](Lectures/26-hands-on/06-printed-circuit-boards/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -426,7 +432,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (203 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (209 in all).
 
 ### Part 13. Automatic control
 
@@ -610,6 +616,19 @@ Added on 2026-12-24 from chapter 6 of the reference book (sensors), reinterprete
 | 25.6 | Gas sensors | Power-law metal-oxide sensor, load for the largest swing, inversion and its errors, effect of a drift, heater and warm-up, alarm with hysteresis |
 | 25.7 | GPS: position and time from four ranges | Pseudorange with clock bias, Gauss-Newton solution, dilution of precision, elevation of the satellites, signal under the noise and the code gain |
 
+### Part 26. Hands-on
+
+Added on 2026-12-24 from chapter 7 of the reference book (safety, building circuits, meters, oscilloscopes, the laboratory), reinterpreted as models of what the instruments and the wiring do to the circuit.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 26.1 | Electrical safety and the body | Body current at 12, 50 and 230 V dry and wet, the time a current may last, touch voltage in TT and TN systems, residual-current device, bleeder of a charged capacitor |
+| 26.2 | The multimeter as a circuit | Loading of a voltmeter, burden of an ammeter, accuracy as percent plus digits, two-wire ohms, averaging against true-RMS on waveforms, rejection of the mains by integration |
+| 26.3 | The oscilloscope and its probe | Compensation of a 10x probe and its step response, load on the circuit, rise time in quadrature, amplitude near the bandwidth, ground-lead resonance, aliasing |
+| 26.4 | Prototyping and its parasitics | Series RLC of a driver, a jumper and a load, damping resistor, crosstalk to a neighbour, contact drop, supply bounce on a wire |
+| 26.5 | The bench supply, the signal generator and the counter | Generator output resistance, voltage and current modes of a supply, protection of a diode, leads and remote sense, time base and gate of a counter |
+| 26.6 | Printed circuit boards: traces, vias and loops | Trace width for a current and a rise, resistance and drop, via resistance and inductance, decoupling loop on a board and on a breadboard |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -651,6 +670,9 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Thermocouple, RTD | 25.1-25.2 (thermistor 18.1, bridges 18.2) |
 | Touch, proximity, strain, accelerometer, piezo | 25.3-25.4 |
 | Hall, reed, gas sensors, GPS | 25.5-25.7 |
+| Safety, protection of people | 26.1 (see also 22.8, 23.4-23.5) |
+| Meters, oscilloscope, supply, generator, counter | 26.2, 26.3, 26.5 |
+| Prototyping, breadboard, printed circuit boards | 26.4, 26.6 (see also 19.5) |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -830,3 +852,5 @@ Added 2026-12-24: part 23 (chapters 23.1-23.5, thyristors and protection), three
 Added 2026-12-24: part 24 (chapters 24.1-24.5, light), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 5 of the reference book, reinterpreted (the lessons name no book). Lamp, LED, photodetector, optoisolator, fibre and laser values are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: displays, the window comparator and level indicator.
 
 Added 2026-12-24: part 25 (chapters 25.1-25.7, sensors in practice), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 6 of the reference book, reinterpreted (the lessons name no book). Every sensor law, gauge, magnet, noise and satellite value is declared in the lesson as chosen for it. The numbers are identical in the three languages (no random numbers). Not yet reviewed by a person. Not treated: ultrasonic, flow and pressure sensors beyond the strain gauge, and the infrared (pyroelectric) detectors.
+
+Added 2026-12-24: part 26 (chapters 26.1-26.6, hands-on), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 7 of the reference book, reinterpreted (the lessons name no book). Body resistances, probe, board and instrument values are declared in the lesson as chosen for it, and chapter 26.1 is an illustration, not a safety design. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: soldering and assembly technique, hand tools, the logic analyser, the spectrum analyser.
