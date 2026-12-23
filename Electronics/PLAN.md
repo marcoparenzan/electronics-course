@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-186 chapters in 22 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+191 chapters in 23 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -194,6 +194,11 @@ Status on 2026-12-20:
 | [22.8](Lectures/22-components-and-wiring/08-fuses-and-breakers/lesson.m.ipynb) | yes | not yet |
 | [22.9](Lectures/22-components-and-wiring/09-real-resistors/lesson.m.ipynb) | yes | not yet |
 | [22.10](Lectures/22-components-and-wiring/10-real-capacitors/lesson.m.ipynb) | yes | not yet |
+| [23.1](Lectures/23-thyristors-and-protection/01-the-scr-and-the-latch/lesson.m.ipynb) | yes | not yet |
+| [23.2](Lectures/23-thyristors-and-protection/02-phase-control-of-an-ac-load/lesson.m.ipynb) | yes | not yet |
+| [23.3](Lectures/23-thyristors-and-protection/03-triacs-dvdt-and-snubbers/lesson.m.ipynb) | yes | not yet |
+| [23.4](Lectures/23-thyristors-and-protection/04-surge-suppression-tvs-varistors-and-ptc/lesson.m.ipynb) | yes | not yet |
+| [23.5](Lectures/23-thyristors-and-protection/05-electrostatic-discharge/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -409,7 +414,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (186 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (191 in all).
 
 ### Part 13. Automatic control
 
@@ -555,6 +560,18 @@ Added on 2026-12-24 after a comparison with the reference book (see `BOOK-COVERA
 | 22.9 | Real resistors | Preferred values and the best pair, tolerance and temperature drift of a divider, derating, Johnson noise, impedance at high frequency |
 | 22.10 | Real capacitors | Ceramic loss with bias, temperature and age, electrolytic ripple heating and life, ripple voltage from ESR and charge, absorption |
 
+### Part 23. Thyristors and protection
+
+Added on 2026-12-24 from the sections 4.4 and 4.5 of the reference book (thyristors, transient voltage suppressors), reinterpreted; electrostatic discharge goes beyond it.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 23.1 | The SCR and the latch | Two-transistor model, trigger and holding current, a gate pulse with a heavy and a light load, reset by interrupting the anode |
+| 23.2 | Phase control of an AC load | Power and power factor against the firing angle, harmonics of the chopped current, RC and diac trigger, extinction angle of an inductive load |
+| 23.3 | Triacs, dv/dt and snubbers | False triggering by displacement current, second-order commutation circuit, the snubber and its resistor, leakage and turn-on cost |
+| 23.4 | Surge suppression: TVS diodes, varistors and resettable fuses | Clamping curves, the load line of a surge, peak current and energy, clamp factor, the thermal model of a PTC fuse |
+| 23.5 | Electrostatic discharge | Human-body and contact models, peak current and steepness, energy against charge, the L di/dt of a few nanohenries, current in the input clamp |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -589,6 +606,8 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Wires, cables, grounds | 22.1-22.4 (see also 19.1, 19.4-19.5) |
 | Switches, relays, batteries, fuses | 22.5-22.8 (see also 2.4, 16.6) |
 | Real resistors and capacitors | 22.9-22.10 (see also 1.2, 18.4-18.5, 19.5) |
+| Thyristors, triacs, phase control | 23.1-23.3 (see also 3.5, 15.16) |
+| Surge, TVS, varistors, ESD | 23.4-23.5 (see also 22.5, 22.8, 19.5) |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -762,3 +781,5 @@ Added 2026-12-24: part 20 (chapters 20.1-20.5, machines and magnetics), three no
 Added 2026-12-24: part 21 (chapters 21.1-21.5, radio frequency and phase-locked loops), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: the loads, the filter, the quality factor, the amplitudes and the loop constants are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Still open: radio-frequency amplifiers and noise figure, electromagnetic compatibility of products.
 
 Added 2026-12-24: part 22 (chapters 22.1-22.10, components and wiring), three notebooks each, written and run (MatSharp, PySharp, C#), from the sections 2.4-2.10 and 3.1-3.9 of the reference book, reinterpreted (the lessons name no book). Every wire, battery, relay, fuse and part value is declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. The next parts are listed in `BOOK-COVERAGE.md`.
+
+Added 2026-12-24: part 23 (chapters 23.1-23.5, thyristors and protection), three notebooks each, written and run (MatSharp, PySharp, C#), from the sections 4.4-4.5 of the reference book, reinterpreted (the lessons name no book). The models of the devices (loop gains, junction capacitance, varistor and TVS curves, PTC) are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: the silicon-controlled switch, the unijunction transistor and the four-layer diode as devices of their own.

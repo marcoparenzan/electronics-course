@@ -2,14 +2,14 @@
 
 Reference: *Practical Electronics for Inventors*, 4th edition (`D:\Books`). The course reinterprets it: the chapters are new, equation-led and run in three languages, and the lessons name no book. This table says, section by section, where the contents of the book are in the course. "Planned" parts are not written yet; numbers of planned chapters may change.
 
-Status as of 2026-12-24 (parts 1-22 written; the parts 19-21, written without the book, go beyond it: transmission lines, RF, S-parameters, mixers, PLL).
+Status as of 2026-12-24 (parts 1-23 written; the parts 19-21, written without the book, go beyond it: transmission lines, RF, S-parameters, mixers, PLL).
 
 | Book chapter | Contents | In the course | Gap |
 |---|---|---|---|
 | 2 Theory (2.1-2.10) | current, voltage, microscopic conduction, resistivity, insulators and semiconductors, heat and power, thermal resistance, wire gauges, grounds | 1.1-1.2, 5.1, 15.16 (heat), 22.1-22.4 | none (microscopic conduction 22.1, wire gauges 22.2, grounds 22.4) |
 | 2 Theory (2.11-2.37) | circuits, laws, theorems, AC, capacitors, inductors, complex numbers, resonance, decibels, two-ports and filters, transients, Fourier, SPICE | parts 1-4, 11, 14 | none |
 | 3 Components | wires, cables, connectors; batteries; switches; relays; resistors; capacitors; inductors; transformers; fuses and breakers | 1.2, 2.1-2.2, 3.8-3.9, 16.6, 22.2-22.3, 22.5-22.10 | none for the wires, cables, switches, relays, batteries, fuses, resistors and capacitors (connectors only as a contact and a cable; inductors and transformers: 2.2, 3.8-3.9, 20.1-20.3) |
-| 4 Semiconductors | technology, diodes, transistors, thyristors, transient voltage suppressors, integrated circuits | parts 5-6 | thyristors and triacs, TVS and surge protection: **part 23** |
+| 4 Semiconductors | technology, diodes, transistors, thyristors, transient voltage suppressors, integrated circuits | parts 5-6 | SCS, UJT and four-layer diode as devices of their own; surgectors, gas tubes and avalanche-diode families beyond the TVS (SCR, triac, diac, phase control, TVS, varistor, PTC and ESD are in 23.1-23.5) |
 | 5 Optoelectronics | photons, lamps, LEDs, photoresistors, photodiodes, solar cells, phototransistors, optoisolators, optical fibre | 5.5 (LEDs), part 16 (solar) | LED drive and dimming, photoresistor, photodiode and transimpedance amplifier, phototransistor, optoisolator, fibre, lamps: **part 24** |
 | 6 Sensors | general principles, temperature, proximity and touch, movement/force/pressure, chemical, light/radiation/magnetism/sound, GPS | 18.1-18.5 (NTC, bridge, noise, tolerance) | thermocouple, RTD, IC sensors; proximity and touch; strain, accelerometer, piezo; gas; Hall and reed; GPS: **part 25** |
 | 7 Hands-on | safety, constructing circuits, multimeters, oscilloscopes, the laboratory | none | **part 26** |
@@ -27,7 +27,7 @@ Status as of 2026-12-24 (parts 1-22 written; the parts 19-21, written without th
 ## Planned parts
 
 - **22 Components and wiring** (written 2026-12-24, 22.1-22.10): conduction, wires and ampacity, cables and connectors, grounds and returns, switches and contact bounce, relays, batteries as components, fuses and breakers, real resistors, real capacitors. Not yet treated from chapter 3: inductors and transformers as parts (covered by 2.2, 3.8-3.9, 20.1-20.3), connector families beyond the contact.
-- **23 Thyristors and protection**: SCR, triac and phase control, transients, TVS and varistors, ESD.
+- **23 Thyristors and protection** (written 2026-12-24, 23.1-23.5): SCR and latch, phase control, triac dv/dt and snubbers, TVS, varistor and PTC, ESD.
 - **24 Light**: LEDs, photoresistor, photodiode, phototransistor, optoisolator, fibre, lamps and displays.
 - **25 Sensors in practice**: temperature (thermocouple, RTD, IC), proximity and touch, strain/acceleration/piezo, gas, Hall/reed, GPS.
 - **26 Hands-on**: safety, prototyping, multimeter, oscilloscope, instruments.
