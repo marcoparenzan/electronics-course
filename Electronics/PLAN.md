@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-149 chapters in 17 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+156 chapters in 17 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -103,6 +103,13 @@ Status on 2026-12-20:
 | [12.5](Lectures/12-digital-electronics/05-counters-and-state-machines/lesson.m.ipynb) | yes | not yet |
 | [12.6](Lectures/12-digital-electronics/06-digital-to-analogue/lesson.m.ipynb) | yes | not yet |
 | [12.7](Lectures/12-digital-electronics/07-analogue-to-digital/lesson.m.ipynb) | yes | not yet |
+| [12.8](Lectures/12-digital-electronics/08-the-clock/lesson.m.ipynb) | yes | not yet |
+| [12.9](Lectures/12-digital-electronics/09-inside-the-555/lesson.m.ipynb) | yes | not yet |
+| [12.10](Lectures/12-digital-electronics/10-the-monostable/lesson.m.ipynb) | yes | not yet |
+| [12.11](Lectures/12-digital-electronics/11-the-astable/lesson.m.ipynb) | yes | not yet |
+| [12.12](Lectures/12-digital-electronics/12-beyond-the-formulas/lesson.m.ipynb) | yes | not yet |
+| [12.13](Lectures/12-digital-electronics/13-a-clock-at-work/lesson.m.ipynb) | yes | not yet |
+| [12.14](Lectures/12-digital-electronics/14-pwm-and-crystals/lesson.m.ipynb) | yes | not yet |
 | [13.1](Lectures/13-automatic-control/01-open-loop-and-closed-loop/lesson.m.ipynb) | yes | not yet |
 | [13.2](Lectures/13-automatic-control/02-modelling-a-dc-motor/lesson.m.ipynb) | yes | not yet |
 | [13.3](Lectures/13-automatic-control/03-step-response-and-steady-state-error/lesson.m.ipynb) | yes | not yet |
@@ -359,6 +366,20 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 12.5 | Counters and state machines | State tables; a counter and a comparator make a digital PWM |
 | 12.6 | Digital to analogue | The R-2R ladder solved with simulator v1; errors from mismatch |
 | 12.7 | Analogue to digital | Quantisation and its noise; flash and successive approximation |
+| 12.8 | The clock | What a digital circuit asks of a clock: frequency, duty cycle, edges; the clock of 12.5 as a square wave and its spectrum |
+| 12.9 | Inside the 555 | Divider, two comparators (10.8), an SR latch (12.4) and a discharge transistor; the block diagram simulated as the parts we already have |
+| 12.10 | The monostable | The pulse width from the RC charge to the threshold (2.3); trigger, retrigger, what a long input does |
+| 12.11 | The astable | Frequency and duty cycle from R1, R2, C; why the duty cycle stays above one half and how a diode fixes it |
+| 12.12 | Beyond the formulas | Tolerances by Monte Carlo (11.5), supply dependence, jitter, the limit in frequency; bipolar against CMOS parts |
+| 12.13 | A clock at work | The 555 drives the counter of 12.5; a divider chain, an LED chaser, a tone |
+| 12.14 | PWM and crystals | The 555 as a PWM generator (15.12); why a quartz clock is better and what it costs |
+
+**Timers and clocks (12.8-12.14)**, agreed and written 2026-12-23 as a block at the end of part 12; it can become part 18 if it grows, since chapters are addressed by number.
+
+- **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
+- **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
+- **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 149 (156 in all).
 
 ### Part 13. Automatic control
 
@@ -461,7 +482,7 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Frequency response and Bode | 3.4, 3.7, 4.6-4.10, 8.1-8.4, 9.6, 13.7, 13.12 |
 | Nyquist | 9.5-9.6, 13.12 |
 | Behaviour of components | 1.2, 2.1, 2.2, 3.8 (passive); 5.1-5.7 (diodes); 6.1-6.9 (BJT, JFET, MOSFET); 15.2 (power devices) |
-| Digital electronics | 6.7, 12.1-12.7 |
+| Digital electronics | 6.7, 12.1-12.14 |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
 | FFT and spectrum | 3.10, 7.7, 14.1-14.4, 15.12 |
@@ -492,7 +513,7 @@ Map of *Practical Electronics for Inventors*:
 | 5.6 solar cells | 16.2 |
 | 8, 9, 10 op-amps, filters, oscillators | 10.1-10.9, 11.1-11.4 |
 | 11 power supplies and switching regulators | 5.7, 15.1-15.3 |
-| 12 digital electronics | 12.1-12.7 |
+| 12 digital electronics | 12.1-12.14 |
 | 15, 16 motors, audio | 13.2, 14.5, 17.1-17.2 |
 
 **Still without a source.** A text search of that book finds no root locus, phase margin or Laplace transform, names Nyquist only as a simulator feature, and has no maximum power point tracking. Parts 4, 9, 13, 15 and 16 need a text on signals and control and one on power electronics.
@@ -560,7 +581,7 @@ Circuits with diodes, BJTs, MOSFETs and JFETs (rows 5.3 and 6.9) are **done** in
 
 Added while writing parts 12 and 14 (2026-12-20): logic gate symbols (PlotSharp 0.1.1-net11-preview.6); `audiowrite`, `audioread`, `sound`, `soundsc`, `hann`, `hamming`, `blackman` (MatSharp kernel 0.1.0-net11-preview.12 or later); WAV files in the Markdown export (JupyterSharp tool 0.3.1-net11-preview.10). Parts 11 to 14 compute filter prototypes, root locus, state space, discretisation, spectrograms, FIR design and biquads in the lessons themselves: the matching library functions in the table above are **not done**.
 
-Added while writing parts 15 to 17 (2026-12-20): `readmatrix` (MatSharp kernel 0.1.0-net11-preview.15 or later, needed by 17.5); line plots of long series draw in linear time (NDSharp.Plot 2.6.3-net11-preview.7; before, 131,072 points took about 80 s). All 149 lessons are written and run; "not yet" in the status table means a lesson has not been reviewed by a person. 17.5 uses a copy of the synthetic data of MathemaSharp scenario D (`plant-hourly.csv`).
+Added while writing parts 15 to 17 (2026-12-20): `readmatrix` (MatSharp kernel 0.1.0-net11-preview.15 or later, needed by 17.5); line plots of long series draw in linear time (NDSharp.Plot 2.6.3-net11-preview.7; before, 131,072 points took about 80 s). All 156 lessons are written and run; "not yet" in the status table means a lesson has not been reviewed by a person. 17.5 uses a copy of the synthetic data of MathemaSharp scenario D (`plant-hourly.csv`).
 
 Each simulator step is first written in full, in MatSharp, inside its own lesson. The suite version follows and is checked against the lesson. Later lessons call the suite version.
 

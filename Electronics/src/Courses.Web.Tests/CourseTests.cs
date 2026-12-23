@@ -15,7 +15,7 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
     public void TheCatalogHasEveryPartAndLesson()
     {
         Assert.Equal(17, Catalog.Parts.Count);
-        Assert.Equal(149, Catalog.All.Count);
+        Assert.Equal(156, Catalog.All.Count);
         Assert.Equal("Sound, spectrum and equalisation", Catalog.Parts[13].Title);
         Assert.All(Catalog.All, lesson => Assert.True(File.Exists(lesson.Markdown), $"{lesson.Id} has no lesson.m.md"));
         Assert.All(Catalog.All, lesson => Assert.All(CourseLanguage.All, language =>

@@ -174,4 +174,4 @@ print(f'3.  {(62 - 1.76)/6.02:.1f}')
 - 6 dB per bit.
 - SAR: $N$ steps; flash: $2^N-1$ comparators.
 
-**Next:** part 13, automatic control.
+**Next:** [chapter 12.8](../08-the-clock/lesson.m.md).

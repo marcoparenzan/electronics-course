@@ -50,6 +50,11 @@ public class LabTests
         Assert.Equal("2.00 (6.0 dB)", Readout("9.6", "Gain margin"));
         Assert.Equal("unstable", Readout("9.6", "Closed loop", 9, 1, 1));
         Assert.Equal("100 Hz", Readout("13.10", "Frequency seen"));
+        // R = 100 kΩ, C = 10 µF: RC ln 3 = 1.0986 s; and 1 / (ln 2 × (10 k + 2 × 47 k) × 100 nF) = 138.7 Hz, duty (10 + 47) / (10 + 94).
+        Assert.Equal("1098.61 ms", Readout("12.10", "Pulse width, RC ln 3"));
+        Assert.Equal("138.7 Hz", Readout("12.11", "Frequency"));
+        Assert.Equal("54.8 %", Readout("12.11", "Duty cycle"));
+        Assert.Equal("50 %", Readout("12.11", "Duty cycle", 20, 20, 100, 1));
         // 0.8 × 400 V, within the error of 4096 samples per period.
         Assert.InRange(int.Parse(Readout("15.12", "Fundamental").Split(' ')[0]), 318, 322);
     }

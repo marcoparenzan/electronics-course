@@ -8,7 +8,7 @@ public static class LabCatalog
 {
     public static IReadOnlyList<Lab> All { get; } =
     [
-        RcCharge(), Rlc(), PolesAndZeros(), CommonEmitter(), Margins(), SallenKey(), Pid(), Sampling(), Pwm(), SolarCell()
+        RcCharge(), Rlc(), PolesAndZeros(), CommonEmitter(), Margins(), SallenKey(), Pid(), Monostable(), Astable(), Sampling(), Pwm(), SolarCell()
     ];
 
     public static Lab? For(string? lessonId) => All.FirstOrDefault(lab => lab.LessonId == lessonId);
@@ -274,6 +274,81 @@ public static class LabCatalog
                     new("Overshoot", diverges ? "diverges" : F(100 * Math.Max(0, y.Max() - 1), "0.#") + " %"),
                     new("Settled within 2%", !diverges && last < count - 1 ? F(step * (last + 1), "0.0") + " s" : "not within 20 s"),
                     new("Error at 20 s", diverges ? "diverges" : F(1 - tail[^1], "0.###"))
+                ]);
+        });
+
+    private static Lab Monostable() => new("12.10", "A pulse of chosen length",
+        "A 555 monostable: a falling trigger sets the latch and the capacitor charges through R to two thirds of the supply, where the latch is reset.",
+        "Double R: the pulse doubles. Then change the supply and watch that the width does not move.",
+        [
+            new("Resistance", "kΩ", 1, 220, 1, 100), new("Capacitance", "µF", 1, 220, 1, 10),
+            new("Supply", "V", 3, 15, 0.5, 9)
+        ],
+        p =>
+        {
+            var (tau, supply) = (p[0] * p[1] / 1000, p[2]);
+            var width = tau * Math.Log(3);
+            var (start, end) = (0.3 * width, 3 * width);
+            var t = Linear(0, end, 601);
+            double Cap(double x) => x < start || x >= start + width ? 0 : supply * (1 - Math.Exp(-(x - start) / tau));
+            double Out(double x) => x >= start && x < start + width ? supply : 0;
+            var ms = t.Select(x => x * 1000).ToArray();
+            return new(
+                [
+                    new("Capacitor and output", "time (ms)", "V",
+                    [
+                        new("capacitor", ms, t.Select(Cap).ToArray()), new("output", ms, t.Select(Out).ToArray(), LabStyle.Dashed),
+                        new("upper threshold", [0, end * 1000], [2 * supply / 3, 2 * supply / 3], LabStyle.Dots)
+                    ])
+                ],
+                [new("Time constant", F(tau * 1000, "0.#") + " ms"), new("Pulse width, RC ln 3", F(width * 1000, "0.##") + " ms")]);
+        });
+
+    private static Lab Astable() => new("12.11", "A clock from two resistors and a capacitor",
+        "A 555 astable at 9 V: the capacitor swings between a third and two thirds of the supply.",
+        "Make R1 small against R2: the duty cycle approaches 50 % but never goes below. Then add the diode across R2.",
+        [
+            new("R1", "kΩ", 1, 100, 1, 10), new("R2", "kΩ", 1, 100, 1, 47), new("Capacitance", "nF", 10, 1000, 10, 100),
+            new("Diode across R2", "", 0, 1, 1, 0, [(0, "no"), (1, "yes")])
+        ],
+        p =>
+        {
+            const double supply = 9;
+            var (r1, r2, c, diode) = (p[0] * 1e3, p[1] * 1e3, p[2] * 1e-9, p[3] > 0.5);
+            var tauH = (diode ? r1 : r1 + r2) * c;
+            var tauL = r2 * c;
+            var tHigh = Math.Log(2) * tauH;
+            var tLow = Math.Log(2) * tauL;
+            var period = tHigh + tLow;
+            const int steps = 1600;
+            var dt = 4 * period / steps;
+            var t = new double[steps];
+            var cap = new double[steps];
+            var output = new double[steps];
+            double v = 0;
+            var high = false;
+            for (var n = 0; n < steps; n++)
+            {
+                if (!high && v < supply / 3) high = true;
+                else if (high && v > 2 * supply / 3) high = false;
+                v = high ? v + (supply - v) * (1 - Math.Exp(-dt / tauH)) : v * Math.Exp(-dt / tauL);
+                t[n] = (n + 1) * dt * 1000;
+                cap[n] = v;
+                output[n] = high ? supply : 0;
+            }
+            return new(
+                [
+                    new("Capacitor and output", "time (ms)", "V",
+                    [
+                        new("capacitor", t, cap), new("output", t, output, LabStyle.Dashed),
+                        new("upper threshold", [0, t[^1]], [2 * supply / 3, 2 * supply / 3], LabStyle.Dots),
+                        new("lower threshold", [0, t[^1]], [supply / 3, supply / 3], LabStyle.Dots)
+                    ])
+                ],
+                [
+                    new("Frequency", 1 / period >= 1000 ? F(1 / period / 1000, "0.##") + " kHz" : F(1 / period, "0.#") + " Hz"),
+                    new("High time", F(tHigh * 1000, "0.##") + " ms"), new("Low time", F(tLow * 1000, "0.##") + " ms"),
+                    new("Duty cycle", F(100 * tHigh / period, "0.#") + " %")
                 ]);
         });
 
