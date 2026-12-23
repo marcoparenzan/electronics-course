@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-191 chapters in 23 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+196 chapters in 24 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -199,6 +199,11 @@ Status on 2026-12-20:
 | [23.3](Lectures/23-thyristors-and-protection/03-triacs-dvdt-and-snubbers/lesson.m.ipynb) | yes | not yet |
 | [23.4](Lectures/23-thyristors-and-protection/04-surge-suppression-tvs-varistors-and-ptc/lesson.m.ipynb) | yes | not yet |
 | [23.5](Lectures/23-thyristors-and-protection/05-electrostatic-discharge/lesson.m.ipynb) | yes | not yet |
+| [24.1](Lectures/24-light/01-photons-lamps-and-the-eye/lesson.m.ipynb) | yes | not yet |
+| [24.2](Lectures/24-light/02-driving-leds/lesson.m.ipynb) | yes | not yet |
+| [24.3](Lectures/24-light/03-photoresistors-photodiodes-and-the-transimpedance-amplifier/lesson.m.ipynb) | yes | not yet |
+| [24.4](Lectures/24-light/04-phototransistors-and-optoisolators/lesson.m.ipynb) | yes | not yet |
+| [24.5](Lectures/24-light/05-optical-fibre-and-the-laser-diode/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -414,7 +419,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (191 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (196 in all).
 
 ### Part 13. Automatic control
 
@@ -572,6 +577,18 @@ Added on 2026-12-24 from the sections 4.4 and 4.5 of the reference book (thyrist
 | 23.4 | Surge suppression: TVS diodes, varistors and resettable fuses | Clamping curves, the load line of a surge, peak current and energy, clamp factor, the thermal model of a PTC fuse |
 | 23.5 | Electrostatic discharge | Human-body and contact models, peak current and steepness, energy against charge, the L di/dt of a few nanohenries, current in the input clamp |
 
+### Part 24. Light
+
+Added on 2026-12-24 from chapter 5 of the reference book (optoelectronics), reinterpreted; the link budget, the dispersion and the laser go slightly beyond it.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 24.1 | Photons, lamps and the eye | Photon energy and the LED voltage, Planck spectra and the visible fraction, luminous efficacy, the cold filament and its inrush current |
+| 24.2 | Driving LEDs | Series resistor and spread against headroom, thermal drift, parallel LEDs, efficiency, PWM dimming and the response of the eye |
+| 24.3 | Photoresistors, photodiodes and the transimpedance amplifier | Photoresistor divider in lux, photodiode responsivity and junction capacitance, the transimpedance amplifier, its feedback capacitor, bandwidth and noise |
+| 24.4 | Phototransistors and optoisolators | Phototransistor gain and saturation, current transfer ratio against current and age, pull-up from the worst case, storage delay, common-mode current |
+| 24.5 | Optical fibre and the laser diode | Numerical aperture, link budget in decibels, modal dispersion and bandwidth, laser threshold, slope and temperature, constant-power drive |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -608,6 +625,8 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Real resistors and capacitors | 22.9-22.10 (see also 1.2, 18.4-18.5, 19.5) |
 | Thyristors, triacs, phase control | 23.1-23.3 (see also 3.5, 15.16) |
 | Surge, TVS, varistors, ESD | 23.4-23.5 (see also 22.5, 22.8, 19.5) |
+| Lamps, LEDs, photodiodes, optoisolators | 24.1-24.4 (solar cells 16.2, transimpedance 10.1) |
+| Optical fibre, laser diode | 24.5 |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -783,3 +802,5 @@ Added 2026-12-24: part 21 (chapters 21.1-21.5, radio frequency and phase-locked 
 Added 2026-12-24: part 22 (chapters 22.1-22.10, components and wiring), three notebooks each, written and run (MatSharp, PySharp, C#), from the sections 2.4-2.10 and 3.1-3.9 of the reference book, reinterpreted (the lessons name no book). Every wire, battery, relay, fuse and part value is declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. The next parts are listed in `BOOK-COVERAGE.md`.
 
 Added 2026-12-24: part 23 (chapters 23.1-23.5, thyristors and protection), three notebooks each, written and run (MatSharp, PySharp, C#), from the sections 4.4-4.5 of the reference book, reinterpreted (the lessons name no book). The models of the devices (loop gains, junction capacitance, varistor and TVS curves, PTC) are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: the silicon-controlled switch, the unijunction transistor and the four-layer diode as devices of their own.
+
+Added 2026-12-24: part 24 (chapters 24.1-24.5, light), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 5 of the reference book, reinterpreted (the lessons name no book). Lamp, LED, photodetector, optoisolator, fibre and laser values are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: displays, the window comparator and level indicator.

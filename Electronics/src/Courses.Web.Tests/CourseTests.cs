@@ -14,14 +14,15 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
     [Fact]
     public void TheCatalogHasEveryPartAndLesson()
     {
-        Assert.Equal(23, Catalog.Parts.Count);
-        Assert.Equal(191, Catalog.All.Count);
+        Assert.Equal(24, Catalog.Parts.Count);
+        Assert.Equal(196, Catalog.All.Count);
         Assert.Equal("Sensors, measurement and tolerances", Catalog.Parts[17].Title);
         Assert.Equal("Lines, coupling and decoupling", Catalog.Parts[18].Title);
         Assert.Equal("Machines and magnetics", Catalog.Parts[19].Title);
         Assert.Equal("Radio frequency and phase-locked loops", Catalog.Parts[20].Title);
         Assert.Equal("Components and wiring", Catalog.Parts[21].Title);
         Assert.Equal("Thyristors and protection", Catalog.Parts[22].Title);
+        Assert.Equal("Light", Catalog.Parts[23].Title);
         Assert.Equal("Sound, spectrum and equalisation", Catalog.Parts[13].Title);
         Assert.All(Catalog.All, lesson => Assert.True(File.Exists(lesson.Markdown), $"{lesson.Id} has no lesson.m.md"));
         Assert.All(Catalog.All, lesson => Assert.All(CourseLanguage.All, language =>
