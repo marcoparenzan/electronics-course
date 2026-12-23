@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-196 chapters in 24 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+203 chapters in 25 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -204,6 +204,13 @@ Status on 2026-12-20:
 | [24.3](Lectures/24-light/03-photoresistors-photodiodes-and-the-transimpedance-amplifier/lesson.m.ipynb) | yes | not yet |
 | [24.4](Lectures/24-light/04-phototransistors-and-optoisolators/lesson.m.ipynb) | yes | not yet |
 | [24.5](Lectures/24-light/05-optical-fibre-and-the-laser-diode/lesson.m.ipynb) | yes | not yet |
+| [25.1](Lectures/25-sensors-in-practice/01-thermocouples-and-cold-junction-compensation/lesson.m.ipynb) | yes | not yet |
+| [25.2](Lectures/25-sensors-in-practice/02-rtds-and-lead-resistance/lesson.m.ipynb) | yes | not yet |
+| [25.3](Lectures/25-sensors-in-practice/03-capacitive-proximity-and-touch/lesson.m.ipynb) | yes | not yet |
+| [25.4](Lectures/25-sensors-in-practice/04-strain-gauges-accelerometers-and-piezo/lesson.m.ipynb) | yes | not yet |
+| [25.5](Lectures/25-sensors-in-practice/05-hall-and-reed-sensors/lesson.m.ipynb) | yes | not yet |
+| [25.6](Lectures/25-sensors-in-practice/06-gas-sensors/lesson.m.ipynb) | yes | not yet |
+| [25.7](Lectures/25-sensors-in-practice/07-gps-positioning-and-time/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -419,7 +426,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (196 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (203 in all).
 
 ### Part 13. Automatic control
 
@@ -589,6 +596,20 @@ Added on 2026-12-24 from chapter 5 of the reference book (optoelectronics), rein
 | 24.4 | Phototransistors and optoisolators | Phototransistor gain and saturation, current transfer ratio against current and age, pull-up from the worst case, storage delay, common-mode current |
 | 24.5 | Optical fibre and the laser diode | Numerical aperture, link budget in decibels, modal dispersion and bandwidth, laser threshold, slope and temperature, constant-power drive |
 
+### Part 25. Sensors in practice
+
+Added on 2026-12-24 from chapter 6 of the reference book (sensors), reinterpreted; part 18 has the thermistor, the bridge and the noise.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 25.1 | Thermocouples and cold-junction compensation | Seebeck voltage and sensitivity, inversion of the curve, error of ignoring the terminals, offset and converter budget, bias resistor for a broken wire |
+| 25.2 | RTDs and lead resistance | Callendar-Van Dusen and its inverse, straight-line error, self-heating, two-wire, three-wire bridge and four-wire lead errors |
+| 25.3 | Capacitive proximity and touch | Charge time of a pad, counts per picofarad, range with averaging, baseline tracker with hysteresis against the drift |
+| 25.4 | Strain gauges, accelerometers and piezoelectric sensors | Quarter, half and full bridge, apparent strain of the temperature, load cell scaling, tilt resolution, voltage mode against charge amplifier |
+| 25.5 | Hall and reed sensors | Hall voltage of a plate, linear ratiometric sensor, operate and release distances, reed ampere-turns, current from the field of a wire, speed from pulses |
+| 25.6 | Gas sensors | Power-law metal-oxide sensor, load for the largest swing, inversion and its errors, effect of a drift, heater and warm-up, alarm with hysteresis |
+| 25.7 | GPS: position and time from four ranges | Pseudorange with clock bias, Gauss-Newton solution, dilution of precision, elevation of the satellites, signal under the noise and the code gain |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -627,6 +648,9 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Surge, TVS, varistors, ESD | 23.4-23.5 (see also 22.5, 22.8, 19.5) |
 | Lamps, LEDs, photodiodes, optoisolators | 24.1-24.4 (solar cells 16.2, transimpedance 10.1) |
 | Optical fibre, laser diode | 24.5 |
+| Thermocouple, RTD | 25.1-25.2 (thermistor 18.1, bridges 18.2) |
+| Touch, proximity, strain, accelerometer, piezo | 25.3-25.4 |
+| Hall, reed, gas sensors, GPS | 25.5-25.7 |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -804,3 +828,5 @@ Added 2026-12-24: part 22 (chapters 22.1-22.10, components and wiring), three no
 Added 2026-12-24: part 23 (chapters 23.1-23.5, thyristors and protection), three notebooks each, written and run (MatSharp, PySharp, C#), from the sections 4.4-4.5 of the reference book, reinterpreted (the lessons name no book). The models of the devices (loop gains, junction capacitance, varistor and TVS curves, PTC) are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: the silicon-controlled switch, the unijunction transistor and the four-layer diode as devices of their own.
 
 Added 2026-12-24: part 24 (chapters 24.1-24.5, light), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 5 of the reference book, reinterpreted (the lessons name no book). Lamp, LED, photodetector, optoisolator, fibre and laser values are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: displays, the window comparator and level indicator.
+
+Added 2026-12-24: part 25 (chapters 25.1-25.7, sensors in practice), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 6 of the reference book, reinterpreted (the lessons name no book). Every sensor law, gauge, magnet, noise and satellite value is declared in the lesson as chosen for it. The numbers are identical in the three languages (no random numbers). Not yet reviewed by a person. Not treated: ultrasonic, flow and pressure sensors beyond the strain gauge, and the infrared (pyroelectric) detectors.

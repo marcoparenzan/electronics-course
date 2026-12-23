@@ -2,7 +2,7 @@
 
 Reference: *Practical Electronics for Inventors*, 4th edition (`D:\Books`). The course reinterprets it: the chapters are new, equation-led and run in three languages, and the lessons name no book. This table says, section by section, where the contents of the book are in the course. "Planned" parts are not written yet; numbers of planned chapters may change.
 
-Status as of 2026-12-24 (parts 1-24 written; the parts 19-21, written without the book, go beyond it: transmission lines, RF, S-parameters, mixers, PLL).
+Status as of 2026-12-24 (parts 1-25 written; the parts 19-21, written without the book, go beyond it: transmission lines, RF, S-parameters, mixers, PLL).
 
 | Book chapter | Contents | In the course | Gap |
 |---|---|---|---|
@@ -11,7 +11,7 @@ Status as of 2026-12-24 (parts 1-24 written; the parts 19-21, written without th
 | 3 Components | wires, cables, connectors; batteries; switches; relays; resistors; capacitors; inductors; transformers; fuses and breakers | 1.2, 2.1-2.2, 3.8-3.9, 16.6, 22.2-22.3, 22.5-22.10 | none for the wires, cables, switches, relays, batteries, fuses, resistors and capacitors (connectors only as a contact and a cable; inductors and transformers: 2.2, 3.8-3.9, 20.1-20.3) |
 | 4 Semiconductors | technology, diodes, transistors, thyristors, transient voltage suppressors, integrated circuits | parts 5-6 | SCS, UJT and four-layer diode as devices of their own; surgectors, gas tubes and avalanche-diode families beyond the TVS (SCR, triac, diac, phase control, TVS, varistor, PTC and ESD are in 23.1-23.5) |
 | 5 Optoelectronics | photons, lamps, LEDs, photoresistors, photodiodes, solar cells, phototransistors, optoisolators, optical fibre | 5.5 (LEDs), part 16 (solar), 24.1-24.5 | none for the photons, lamps, LEDs, photoresistors, photodiodes, phototransistors, optoisolators and fibre (24.1-24.5); displays not treated |
-| 6 Sensors | general principles, temperature, proximity and touch, movement/force/pressure, chemical, light/radiation/magnetism/sound, GPS | 18.1-18.5 (NTC, bridge, noise, tolerance) | thermocouple, RTD, IC sensors; proximity and touch; strain, accelerometer, piezo; gas; Hall and reed; GPS: **part 25** |
+| 6 Sensors | general principles, temperature, proximity and touch, movement/force/pressure, chemical, light/radiation/magnetism/sound, GPS | 18.1-18.5 (NTC, bridge, noise, tolerance), 25.1-25.7 | none for the thermocouple, RTD, touch and proximity, strain, accelerometer, piezo, gas, Hall and reed, GPS; IC temperature sensors, ultrasonic, flow and pressure sensors, infrared detectors and microphones (part 14) not as chapters of their own |
 | 7 Hands-on | safety, constructing circuits, multimeters, oscilloscopes, the laboratory | none | **part 26** |
 | 8 Op amps | theory, feedback, specifications, offsets, compensation, comparators, hysteresis, window comparator, level indicator, instrumentation amplifier | part 10, 18.2 | window comparator, level indicator: **part 27** (see plan) |
 | 9 Filters | passive and active design, notch, integrated filters | parts 3, 11 | none |
@@ -29,7 +29,7 @@ Status as of 2026-12-24 (parts 1-24 written; the parts 19-21, written without th
 - **22 Components and wiring** (written 2026-12-24, 22.1-22.10): conduction, wires and ampacity, cables and connectors, grounds and returns, switches and contact bounce, relays, batteries as components, fuses and breakers, real resistors, real capacitors. Not yet treated from chapter 3: inductors and transformers as parts (covered by 2.2, 3.8-3.9, 20.1-20.3), connector families beyond the contact.
 - **23 Thyristors and protection** (written 2026-12-24, 23.1-23.5): SCR and latch, phase control, triac dv/dt and snubbers, TVS, varistor and PTC, ESD.
 - **24 Light** (written 2026-12-24, 24.1-24.5): photons and lamps, LED drive, photoresistor/photodiode/transimpedance, phototransistor and optoisolator, fibre and laser diode. Displays are not treated.
-- **25 Sensors in practice**: temperature (thermocouple, RTD, IC), proximity and touch, strain/acceleration/piezo, gas, Hall/reed, GPS.
+- **25 Sensors in practice** (written 2026-12-24, 25.1-25.7): thermocouple, RTD, capacitive touch, strain/accelerometer/piezo, Hall and reed, gas, GPS. Not treated: IC temperature sensors, ultrasonic, flow, pressure, pyroelectric.
 - **26 Hands-on**: safety, prototyping, multimeter, oscilloscope, instruments.
 - **27 Digital in practice**: logic families and levels, counter ICs and shift registers, memory.
 - **28 Microcontrollers**: structure, timers and PWM, ADC and interrupts, serial buses, interfacing loads.
