@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-156 chapters in 17 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+161 chapters in 18 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -164,6 +164,11 @@ Status on 2026-12-20:
 | [17.3](Lectures/17-putting-it-together/03-a-linear-regulator-is-a-control-loop/lesson.m.ipynb) | yes | not yet |
 | [17.4](Lectures/17-putting-it-together/04-photovoltaic-plant-part-1/lesson.m.ipynb) | yes | not yet |
 | [17.5](Lectures/17-putting-it-together/05-photovoltaic-plant-part-2/lesson.m.ipynb) | yes | not yet |
+| [18.1](Lectures/18-sensors-measurement-and-tolerances/01-reading-a-thermistor/lesson.m.ipynb) | yes | not yet |
+| [18.2](Lectures/18-sensors-measurement-and-tolerances/02-bridges-and-the-instrumentation-amplifier/lesson.m.ipynb) | yes | not yet |
+| [18.3](Lectures/18-sensors-measurement-and-tolerances/03-averaging-and-the-noise-floor/lesson.m.ipynb) | yes | not yet |
+| [18.4](Lectures/18-sensors-measurement-and-tolerances/04-tolerances-the-worst-case/lesson.m.ipynb) | yes | not yet |
+| [18.5](Lectures/18-sensors-measurement-and-tolerances/05-tolerances-monte-carlo/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -379,7 +384,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 149 (156 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (161 in all).
 
 ### Part 13. Automatic control
 
@@ -460,6 +465,18 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 17.4 | Photovoltaic plant, part 1 | Module strings, tracking, boost converter: a passing cloud, second by second |
 | 17.5 | Photovoltaic plant, part 2 | Inverter, grid and storage; a full day; comparison with a known data set |
 
+### Part 18. Sensors, measurement and tolerances
+
+Added on 2026-12-24 for what the first seventeen parts leave out: reading a real sensor, the noise of a measurement and the spread of real parts. Chapter 7.8 already treats thermal and shot noise inside an amplifier; this part starts where it stops.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 18.1 | Reading a thermistor | NTC model, divider, sensitivity, self-heating, converter resolution, linearising by a resistor and in software |
+| 18.2 | Bridges and the instrumentation amplifier | Wheatstone bridge (one, two, four active arms), common-mode rejection of a difference stage with resistor tolerance, gain of the first stage |
+| 18.3 | Averaging and the noise floor | White and flicker noise, the Allan deviation, the best averaging time, dither below one converter step |
+| 18.4 | Tolerances: the worst case | E12 and E24 series, corners, first-order sensitivity, root-sum-square |
+| 18.5 | Tolerances: Monte Carlo | Random parts, uniform and Gaussian, standard deviation, yield against a specification, the value of a tighter part |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -483,6 +500,9 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Nyquist | 9.5-9.6, 13.12 |
 | Behaviour of components | 1.2, 2.1, 2.2, 3.8 (passive); 5.1-5.7 (diodes); 6.1-6.9 (BJT, JFET, MOSFET); 15.2 (power devices) |
 | Digital electronics | 6.7, 12.1-12.14 |
+| Sensors and their conditioning | 18.1-18.2 (thermistor, bridge, instrumentation amplifier); converter 12.6-12.7 |
+| Noise and measurement | 7.8 (in an amplifier), 18.3 (averaging, flicker noise, dither) |
+| Tolerances and spread of real parts | 1.2 (resistors), 18.4-18.5 (worst case, Monte Carlo) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
 | FFT and spectrum | 3.10, 7.7, 14.1-14.4, 15.12 |
@@ -645,3 +665,5 @@ Open:
 1. **Language of the text.** Assumed: English, as for all new documents. Italian lectures would change text and plots, not code.
 2. **Symbolic computation.** Assumed: equations are derived in the text and checked numerically. A symbolic engine (`syms`) would be a project of its own.
 3. **Physical circuits.** Assumed: simulation only. Measurements on a breadboard could be added to parts 5, 7 and 10. Parts 15 and 16 stay in simulation in any case: mains and module strings carry lethal voltages.
+
+Added 2026-12-24: part 18 (chapters 18.1-18.5, sensors, measurement and tolerances), three notebooks each, written and run (MatSharp, PySharp, C#). No book was used: every sensor, noise and tolerance value is declared in the lesson as chosen for it. The random numbers of the Monte Carlo and noise cells differ between languages, so the printed figures differ in the last digits and the checks carry tolerances. Not yet reviewed by a person, like the others.
