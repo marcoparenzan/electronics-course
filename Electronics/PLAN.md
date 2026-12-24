@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-209 chapters in 26 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+216 chapters in 27 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -217,6 +217,13 @@ Status on 2026-12-20:
 | [26.4](Lectures/26-hands-on/04-prototyping-and-its-parasitics/lesson.m.ipynb) | yes | not yet |
 | [26.5](Lectures/26-hands-on/05-bench-supply-generator-and-counter/lesson.m.ipynb) | yes | not yet |
 | [26.6](Lectures/26-hands-on/06-printed-circuit-boards/lesson.m.ipynb) | yes | not yet |
+| [27.1](Lectures/27-digital-in-practice/01-logic-levels-noise-margins-and-level-shifting/lesson.m.ipynb) | yes | not yet |
+| [27.2](Lectures/27-digital-in-practice/02-speed-power-and-timing-of-cmos/lesson.m.ipynb) | yes | not yet |
+| [27.3](Lectures/27-digital-in-practice/03-counter-ics-and-frequency-division/lesson.m.ipynb) | yes | not yet |
+| [27.4](Lectures/27-digital-in-practice/04-shift-registers-and-serial-buses/lesson.m.ipynb) | yes | not yet |
+| [27.5](Lectures/27-digital-in-practice/05-memory-addressing-timing-and-endurance/lesson.m.ipynb) | yes | not yet |
+| [27.6](Lectures/27-digital-in-practice/06-window-comparator-and-level-indicator/lesson.m.ipynb) | yes | not yet |
+| [27.7](Lectures/27-digital-in-practice/07-multiplexed-led-displays/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -432,7 +439,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (209 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (216 in all).
 
 ### Part 13. Automatic control
 
@@ -629,6 +636,20 @@ Added on 2026-12-24 from chapter 7 of the reference book (safety, building circu
 | 26.5 | The bench supply, the signal generator and the counter | Generator output resistance, voltage and current modes of a supply, protection of a diode, leads and remote sense, time base and gate of a counter |
 | 26.6 | Printed circuit boards: traces, vias and loops | Trace width for a current and a rise, resistance and drop, via resistance and inductance, decoupling loop on a board and on a breadboard |
 
+### Part 27. Digital in practice
+
+Added on 2026-12-24 from chapter 8 of the reference book (digital electronics: logic families, counters, shift registers, memory, interfacing, displays), reinterpreted; the window comparator and the level indicator come from chapter 4 (op amps and comparators).
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 27.1 | Logic levels, noise margins and level shifting | Noise margins of family pairs, divider level shifter and its speed, shoot-through of an input between the levels, pull-up of a switch |
+| 27.2 | Speed, power and timing of CMOS | Delay against fan-out, dynamic power CV squared f, ring oscillator, setup, hold and skew of a synchronous path, clock distribution |
+| 27.3 | Counter ICs and frequency division | Transient states of a ripple counter and decoder glitches, ripple against synchronous clocks, crystal chain, reset glitch, duty of odd dividers |
+| 27.4 | Shift registers and serial buses | Update time of a register chain, pull-up window of an open-drain bus, transaction times, baud-rate error |
+| 27.5 | Memory: addressing, timing and endurance | Memory map and decoding, read budget and wait states, DRAM refresh overhead, flash life and wear levelling, battery retention |
+| 27.6 | The window comparator and the level indicator | Window thresholds and worst-case band, ladder of comparators, linear and 3 dB scales, bar and dot current |
+| 27.7 | Multiplexed LED displays | Peak current and resistor of a multiplexed segment, current of the common, average current by number, scan and ghost, matrix and charlieplexing |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -673,6 +694,10 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Safety, protection of people | 26.1 (see also 22.8, 23.4-23.5) |
 | Meters, oscilloscope, supply, generator, counter | 26.2, 26.3, 26.5 |
 | Prototyping, breadboard, printed circuit boards | 26.4, 26.6 (see also 19.5) |
+| Logic levels, speed and power of CMOS | 27.1-27.2 (gates 12.2) |
+| Counters, dividers, shift registers, serial buses | 27.3-27.4 (counters 12.5) |
+| Memory | 27.5 |
+| Window comparator, level indicator, LED displays | 27.6-27.7 (comparators 10.8) |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -854,3 +879,5 @@ Added 2026-12-24: part 24 (chapters 24.1-24.5, light), three notebooks each, wri
 Added 2026-12-24: part 25 (chapters 25.1-25.7, sensors in practice), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 6 of the reference book, reinterpreted (the lessons name no book). Every sensor law, gauge, magnet, noise and satellite value is declared in the lesson as chosen for it. The numbers are identical in the three languages (no random numbers). Not yet reviewed by a person. Not treated: ultrasonic, flow and pressure sensors beyond the strain gauge, and the infrared (pyroelectric) detectors.
 
 Added 2026-12-24: part 26 (chapters 26.1-26.6, hands-on), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 7 of the reference book, reinterpreted (the lessons name no book). Body resistances, probe, board and instrument values are declared in the lesson as chosen for it, and chapter 26.1 is an illustration, not a safety design. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: soldering and assembly technique, hand tools, the logic analyser, the spectrum analyser.
+
+Added 2026-12-24: part 27 (chapters 27.1-27.7, digital in practice), three notebooks each, written and run (MatSharp, PySharp, C#), from the digital chapters of the reference book, reinterpreted (the lessons name no book). The family levels, delays, memory timings, bus and display values are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: LCD and other displays, A/D converter ICs beyond part 12, analogue switches and multiplexers.
