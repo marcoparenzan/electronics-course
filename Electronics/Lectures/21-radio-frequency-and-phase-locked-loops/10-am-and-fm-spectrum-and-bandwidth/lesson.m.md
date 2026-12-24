@@ -45,27 +45,22 @@ end
 cases = [75e3 15e3; 2.5e3 3e3];
 for c = 1:2
   df = cases(c, 1); fm = cases(c, 2); b = df/fm;
-  J = zeros(1, 21);
-  for n = 0:20
-    J(n + 1) = besj(n, b);
-  end
+  J = besselj(0:20, b);
   p = J(1)^2; nn = 0;
   while p < 0.99
     nn = nn + 1; p = p + 2*J(nn + 1)^2;
   end
   printf('FM: deviation %.1f kHz, audio %.0f kHz, index %.2f: Carson %.0f kHz, 99%% power in %.0f kHz (%d pairs); sum of J^2 = %.6f\n', df/1e3, fm/1e3, b, 2*(df + fm)/1e3, 2*nn*fm/1e3, nn, J(1)^2 + 2*sum(J(2:end).^2))
 end
-printf('broadcast FM, index 5: J0 = %.3f, J1 = %.3f, J2 = %.3f, J3 = %.3f, J4 = %.3f, J5 = %.3f\n', besj(0, 5), besj(1, 5), besj(2, 5), besj(3, 5), besj(4, 5), besj(5, 5))
+printf('broadcast FM, index 5: J0 = %.3f, J1 = %.3f, J2 = %.3f, J3 = %.3f, J4 = %.3f, J5 = %.3f\n', besselj(0, 5), besselj(1, 5), besselj(2, 5), besselj(3, 5), besselj(4, 5), besselj(5, 5))
 lo = 2; hi = 3;
 for it = 1:60
   x = (lo + hi)/2;
-  if besj(0, x) > 0, lo = x; else, hi = x; end
+  if besselj(0, x) > 0, lo = x; else, hi = x; end
 end
 printf('first carrier null at index %.4f: with a 1 kHz tone the deviation is %.3f kHz\n', x, x)
-bv = linspace(0, 10, 300); J0 = zeros(1, 300); J1 = J0; J2 = J0;
-for i = 1:300
-  J0(i) = besj(0, bv(i)); J1(i) = besj(1, bv(i)); J2(i) = besj(2, bv(i));
-end
+bv = linspace(0, 10, 300);
+J0 = besselj(0, bv); J1 = besselj(1, bv); J2 = besselj(2, bv);
 figure
 plot(bv, J0, 'Color', [0.165 0.471 0.839], 'LineWidth', 2)
 hold on
@@ -73,12 +68,6 @@ plot(bv, J1, 'Color', [0.922 0.408 0.204], 'LineWidth', 2)
 plot(bv, J2, 'Color', [0.55 0.55 0.55], 'LineWidth', 2)
 xlabel('modulation index'), ylabel('amplitude')
 title('FM line amplitudes: carrier J0 (blue), first J1 (orange), second J2 (gray)')
-function j = besj(n, x)
-  t = (x/2)^n/factorial(n); j = t;
-  for k = 1:60
-    t = -t*(x/2)^2/(k*(k + n)); j = j + t;
-  end
-end
 ```
 
 ```text
@@ -100,19 +89,10 @@ In AM the two sidebands carry only **4.3 %** of the power at $m$ = 0.3, 19.7 % a
 
 ```matlab
 assert(abs((0.5)/(1.5) - 1/3) < 1e-12, 'AM sideband power at m = 1')
-assert(abs(besj(0, 2.4048)) < 1e-4 && abs(besj(1, 5) + 0.3276) < 1e-4, 'Bessel values')
-s = besj(0, 5)^2;
-for n = 1:25
-  s = s + 2*besj(n, 5)^2;
-end
+assert(abs(besselj(0, 2.4048)) < 1e-4 && abs(besselj(1, 5) + 0.3276) < 1e-4, 'Bessel values')
+s = besselj(0, 5)^2 + 2*sum(besselj(1:25, 5).^2);
 assert(abs(s - 1) < 1e-9, 'FM keeps the power')
 disp('all checks passed')
-function j = besj(n, x)
-  t = (x/2)^n/factorial(n); j = t;
-  for k = 1:60
-    t = -t*(x/2)^2/(k*(k + n)); j = j + t;
-  end
-end
 ```
 
 ```text

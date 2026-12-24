@@ -197,7 +197,7 @@ for k in range(3):
 ```
 
 ```text
-E12   37.3% of the boards are good
+E12   37.2% of the boards are good
 E24   58.1% of the boards are good
 E96  100.0% of the boards are good
 ```
@@ -270,7 +270,7 @@ assert good[2] == 1, 'the worst case says that E96 never fails'
 ```
 
 ```text
-P = 0.57937, distance = 0.990 sigma
+P = 0.57937, distance = 1.022 sigma
 ```
 
 ```python

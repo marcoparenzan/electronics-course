@@ -98,7 +98,7 @@ plt.show()
 ![Figure 2](lesson.py_images/cell-008-1.png)
 
 ```text
-simulated 2.029 uV, sqrt(kT/C) = 2.035 uV
+simulated 2.027 uV, sqrt(kT/C) = 2.035 uV
 ```
 
 ## Check

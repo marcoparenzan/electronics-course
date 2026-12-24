@@ -89,7 +89,7 @@ plt.show()
 ![Figure 2](lesson.py_images/cell-008-1.png)
 
 ```text
-RT60 = 0.3980
+RT60 = 0.3937
 ```
 
 ### Listen
@@ -119,7 +119,7 @@ print(f'range_dB = {range_dB:.4f}')
 ```
 
 ```text
-range_dB = 44.0703
+range_dB = 63.8811
 ```
 
 ## Check

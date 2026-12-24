@@ -220,7 +220,7 @@ print('all checks passed')
 ```
 
 ```text
-worst = 3.257e-16
+worst = 3.430e-16
 all checks passed
 ```
 

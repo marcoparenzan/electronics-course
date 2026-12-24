@@ -53,7 +53,7 @@ print(f'gaussian: std {dg.std():.2f} % (formula {rss/3:.2f} %), range {dg.min():
 
 ```text
 uniform : std 5.85 % (formula 5.80 %), range -9.98 .. 12.18 %
-gaussian: std 3.35 % (formula 3.35 %), range -12.48 .. 16.77 %
+gaussian: std 3.37 % (formula 3.35 %), range -12.05 .. 15.99 %
 ```
 
 The standard deviations agree with (1). The uniform draws never leave the corners of chapter 18.4, −10.0 % and +12.2 %; the Gaussian ones reach well beyond them, because the model has no limit.
@@ -89,9 +89,9 @@ print(f'Gaussian parts outside the corners of chapter 18.4: {outside:.3f} %')
 ```
 
 ```text
-inside +- 5 %: uniform 49.93 %, Gaussian 86.54 %
-inside +-10 %: uniform 95.33 %, Gaussian 99.65 %
-Gaussian parts outside the corners of chapter 18.4: 0.088 %
+inside +- 5 %: uniform 50.00 %, Gaussian 86.24 %
+inside +-10 %: uniform 95.39 %, Gaussian 99.62 %
+Gaussian parts outside the corners of chapter 18.4: 0.090 %
 ```
 
 With uniform 10 % capacitors **half** of the filters miss a ±5 % specification, and about 4.7 % miss ±10 % although the worst case is only 12 %; with Gaussian parts of the same nominal tolerance 86 % meet ±5 %. The distribution inside the tolerance matters as much as the tolerance: the datasheet says only the limit.
@@ -118,9 +118,9 @@ plt.show()
 ```text
 capacitor    1 %: yield 100.00 %
 capacitor    2 %: yield 100.00 %
-capacitor    5 %: yield  94.83 %
-capacitor   10 %: yield  50.16 %
-capacitor   20 %: yield  24.93 %
+capacitor    5 %: yield  94.71 %
+capacitor   10 %: yield  49.80 %
+capacitor   20 %: yield  24.99 %
 ```
 
 ## Check

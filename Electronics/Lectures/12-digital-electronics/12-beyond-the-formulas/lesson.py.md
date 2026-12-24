@@ -88,8 +88,8 @@ plt.show()
 ![Figure 1](lesson.py_images/cell-006-1.png)
 
 ```text
-5% capacitor:  sigma/f = 2.93 % (formula 2.94 %)
-20% capacitor: sigma/f = 11.68 % (formula 11.56 %)
+5% capacitor:  sigma/f = 2.96 % (formula 2.94 %)
+20% capacitor: sigma/f = 11.78 % (formula 11.56 %)
 ```
 
 ### The supply
@@ -151,7 +151,7 @@ print(f'T = {T.mean()*1e3:.4f} ms, jitter {T.std()*1e6:.3f} us rms (formula {sig
 ```
 
 ```text
-T = 0.2079 ms, jitter 0.478 us rms (formula 0.479 us), 0.230 % of the period
+T = 0.2079 ms, jitter 0.479 us rms (formula 0.479 us), 0.230 % of the period
 ```
 
 ### Delay

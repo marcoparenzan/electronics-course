@@ -81,8 +81,8 @@ print(f'four resistors: {1e3*np.min(divider):.2f} to {1e3*np.max(divider):.2f} m
 ```
 
 ```text
-one resistor: 0.52 to 2.07 mA (spread 120%)
-four resistors: 1.29 to 1.48 mA (spread 14%)
+one resistor: 0.52 to 2.05 mA (spread 122%)
+four resistors: 1.29 to 1.48 mA (spread 13%)
 ```
 
 ```python

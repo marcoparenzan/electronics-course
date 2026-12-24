@@ -65,7 +65,7 @@ function [fc, pm] = margin1(A0, fa, Ro, Ri, CL)
     fc = sqrt(lo*hi);
     if tmag(fc, A0, fa, Ro, Ri, CL) > 1, lo = fc; else, hi = fc; end
   end
-  pm = 180 - 180/pi*atan(fc/fa) - 180/pi*atan(2*pi*fc*(Ro + Ri)*CL) + 180/pi*atan(2*pi*fc*Ri*CL);
+  pm = 180 - atand(fc/fa) - atand(2*pi*fc*(Ro + Ri)*CL) + atand(2*pi*fc*Ri*CL);
 end
 ```
 
@@ -97,7 +97,7 @@ for it = 1:100
   fc = sqrt(lo*hi);
   if 1e5/sqrt(1 + (fc/100)^2)/sqrt(1 + (2*pi*fc*50*1e-9)^2) > 1, lo = fc; else, hi = fc; end
 end
-assert(abs(180 - 180/pi*atan(fc/100) - 180/pi*atan(2*pi*fc*50*1e-9) - 31.4) < 0.1, 'margin with 1 nF')
+assert(abs(180 - atand(fc/100) - atand(2*pi*fc*50*1e-9) - 31.4) < 0.1, 'margin with 1 nF')
 assert(abs(1/(2*pi*50*1e-9) - 3.183e6) < 1e3, 'output pole with 1 nF')
 disp('all checks passed')
 ```

@@ -101,7 +101,7 @@ print(f'dev = {dev:.4f}')
 ![Figure 1](lesson.py_images/cell-007-1.png)
 
 ```text
-dev = 0.6106
+dev = 0.6161
 ```
 
 ### A real op-amp

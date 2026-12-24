@@ -77,7 +77,7 @@ print(f'edges: plain comparator {edges(plain):d}, Schmitt trigger {edges(schmitt
 ```
 
 ```text
-edges: plain comparator 597, Schmitt trigger 4, expected 4
+edges: plain comparator 585, Schmitt trigger 4, expected 4
 ```
 
 ```python

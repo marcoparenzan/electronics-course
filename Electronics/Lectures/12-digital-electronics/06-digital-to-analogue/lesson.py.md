@@ -101,8 +101,8 @@ print(f'code = {code:d}')
 ![Figure 2](lesson.py_images/cell-008-1.png)
 
 ```text
-worstINL = 0.6483
-worstDNL = 1.0847
+worstINL = 0.7340
+worstDNL = 1.4659
 code = 128
 ```
 

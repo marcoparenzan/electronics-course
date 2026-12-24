@@ -107,8 +107,8 @@ print('selfSuff = [' + ' '.join(f'{x:.4f}' for x in selfSuff) + ']')
 ```
 
 ```text
-selfUse = [0.3809 0.6084 0.7780 0.8271 0.8452 0.8618]
-selfSuff = [0.3786 0.5827 0.7348 0.7788 0.7951 0.8099]
+selfUse = [0.3806 0.6045 0.7699 0.8247 0.8461 0.8607]
+selfSuff = [0.3765 0.5763 0.7239 0.7728 0.7919 0.8050]
 ```
 
 ```python
@@ -140,7 +140,7 @@ print('payback = [' + ' '.join(f'{x:.4f}' for x in payback) + ']')
 ```
 
 ```text
-payback = [10.8457 12.4264 16.5891 21.2561 30.7881]
+payback = [11.0778 12.7411 16.7532 21.3118 30.9914]
 ```
 
 ## Check
@@ -184,7 +184,7 @@ print(f'3.  {d5/0.95/5000:.0f}')
 ```text
 1.  there is no surplus to store
 2.  more self-consumption without any battery
-3.  262
+3.  256
 ```
 
 ## Summary

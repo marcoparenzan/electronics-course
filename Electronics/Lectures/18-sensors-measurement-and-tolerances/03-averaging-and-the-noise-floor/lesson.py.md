@@ -69,7 +69,7 @@ print(f'white: {1000*white.std():.3f} mV rms, flicker over {N//fs} s: {1000*flic
 ```
 
 ```text
-white: 0.999 mV rms, flicker over 65 s: 0.143 mV rms
+white: 0.997 mV rms, flicker over 65 s: 0.144 mV rms
 ```
 
 The flicker record has a larger rms than its floor $\sigma_f$ suggests, and wanders: it contains slow components that no average of a few seconds removes. Five seconds of both:
@@ -109,12 +109,12 @@ plt.show()
 ![Figure 2](lesson.py_images/cell-008-1.png)
 
 ```text
-m =     1: measured   997.4 uV, formula (4)  1001.2 uV, white alone  1000.0 uV
-m =     4: measured   505.2 uV, formula (4)   502.5 uV, white alone   500.0 uV
-m =    16: measured   250.6 uV, formula (4)   255.0 uV, white alone   250.0 uV
-m =    64: measured   138.0 uV, formula (4)   134.6 uV, white alone   125.0 uV
-m =   256: measured    79.3 uV, formula (4)    80.0 uV, white alone    62.5 uV
-m =  1024: measured    61.1 uV, formula (4)    59.0 uV, white alone    31.2 uV
+m =     1: measured  1001.0 uV, formula (4)  1001.2 uV, white alone  1000.0 uV
+m =     4: measured   498.5 uV, formula (4)   502.5 uV, white alone   500.0 uV
+m =    16: measured   257.4 uV, formula (4)   255.0 uV, white alone   250.0 uV
+m =    64: measured   133.0 uV, formula (4)   134.6 uV, white alone   125.0 uV
+m =   256: measured    79.1 uV, formula (4)    80.0 uV, white alone    62.5 uV
+m =  1024: measured    59.7 uV, formula (4)    59.0 uV, white alone    31.2 uV
 ```
 
 Up to about 100 readings the points lie on the white line: each doubling of the average gains $\sqrt2$. Then the curve bends and flattens near 50 µV: 20 times more readings gain almost nothing, because the error is now the slow wandering of the flicker noise, which the average follows instead of removing. Averaging is a cure for white noise only; the cure for the rest is to **measure the drift** (a reference reading, a chopper) rather than to average it.
@@ -136,7 +136,7 @@ print(f'true {1000*V0:.4f} mV, clean average {1000*clean:.4f} mV (error {(clean 
 ```
 
 ```text
-true 1233.7698 mV, clean average 1233.4717 mV (error -0.370 steps), dithered average 1233.7865 mV (error 0.021 steps)
+true 1233.7698 mV, clean average 1233.4717 mV (error -0.370 steps), dithered average 1233.7615 mV (error -0.010 steps)
 ```
 
 The clean average is stuck on the code 1 531: its error is the 0.37 step that the converter threw away, however many readings are taken. With noise the average moves to the true value, with an error of about $\Delta/\sqrt{4000} \approx 0.016$ step. The noise that was a nuisance is what makes the sub-step reading possible, at the price of needing many readings.
