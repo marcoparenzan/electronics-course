@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-216 chapters in 27 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+222 chapters in 28 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -224,6 +224,12 @@ Status on 2026-12-20:
 | [27.5](Lectures/27-digital-in-practice/05-memory-addressing-timing-and-endurance/lesson.m.ipynb) | yes | not yet |
 | [27.6](Lectures/27-digital-in-practice/06-window-comparator-and-level-indicator/lesson.m.ipynb) | yes | not yet |
 | [27.7](Lectures/27-digital-in-practice/07-multiplexed-led-displays/lesson.m.ipynb) | yes | not yet |
+| [28.1](Lectures/28-microcontrollers/01-timers-and-pwm-resolution/lesson.m.ipynb) | yes | not yet |
+| [28.2](Lectures/28-microcontrollers/02-the-adc-on-a-microcontroller/lesson.m.ipynb) | yes | not yet |
+| [28.3](Lectures/28-microcontrollers/03-interrupts-latency-and-jitter/lesson.m.ipynb) | yes | not yet |
+| [28.4](Lectures/28-microcontrollers/04-driving-loads-from-a-pin/lesson.m.ipynb) | yes | not yet |
+| [28.5](Lectures/28-microcontrollers/05-power-sleep-and-battery-life/lesson.m.ipynb) | yes | not yet |
+| [28.6](Lectures/28-microcontrollers/06-fixed-point-arithmetic-and-integer-filters/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -439,7 +445,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (216 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (222 in all).
 
 ### Part 13. Automatic control
 
@@ -650,6 +656,19 @@ Added on 2026-12-24 from chapter 8 of the reference book (digital electronics: l
 | 27.6 | The window comparator and the level indicator | Window thresholds and worst-case band, ladder of comparators, linear and 3 dB scales, bar and dot current |
 | 27.7 | Multiplexed LED displays | Peak current and resistor of a multiplexed segment, current of the common, average current by number, scan and ghost, matrix and charlieplexing |
 
+### Part 28. Microcontrollers
+
+Added on 2026-12-24 from chapter 13 of the reference book (microcontrollers: timers, converter, interrupts, interfacing, power), reinterpreted; the first-order integer filter extends chapter 13.11.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 28.1 | Timers and PWM: frequency, resolution and filtering | Prescaler and top, 8-bit against 16-bit timer, resolution against frequency, dither, RC filter ripple and settling, dead time |
+| 28.2 | The ADC of a microcontroller: source impedance, reference and oversampling | Maximum source impedance, settling error, charge sharing, ratiometric reading, ENOB, oversampling with dither |
+| 28.3 | Interrupts: latency, load and jitter | ISR time and load, saturation rate, worst latency, lost events of a one-flag controller, SNR of the sampling jitter |
+| 28.4 | Driving loads from a pin: base resistor, gate drive and the relay | Pin and package limits, base resistor, gate resistor and peak, switching loss with and without a driver, relay release with diode and zener |
+| 28.5 | Power and sleep: duty cycle, race to sleep and the battery | Current against clock, average current and life of a coin cell, charge per task, pulse at the end of life, decoupling |
+| 28.6 | Fixed-point arithmetic: Q formats, overflow and integer filters | Representation error of a gain, Q15 product, wrap and saturation, samples in a 16-bit sum, integer low-pass with truncation, rounding and extra bits |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -698,6 +717,8 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Counters, dividers, shift registers, serial buses | 27.3-27.4 (counters 12.5) |
 | Memory | 27.5 |
 | Window comparator, level indicator, LED displays | 27.6-27.7 (comparators 10.8) |
+| Timers, PWM, converter, interrupts of a microcontroller | 28.1-28.3 (PWM 12.14, sampling 13.10) |
+| Driving loads, power and sleep, fixed point | 28.4-28.6 |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -881,3 +902,5 @@ Added 2026-12-24: part 25 (chapters 25.1-25.7, sensors in practice), three noteb
 Added 2026-12-24: part 26 (chapters 26.1-26.6, hands-on), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 7 of the reference book, reinterpreted (the lessons name no book). Body resistances, probe, board and instrument values are declared in the lesson as chosen for it, and chapter 26.1 is an illustration, not a safety design. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: soldering and assembly technique, hand tools, the logic analyser, the spectrum analyser.
 
 Added 2026-12-24: part 27 (chapters 27.1-27.7, digital in practice), three notebooks each, written and run (MatSharp, PySharp, C#), from the digital chapters of the reference book, reinterpreted (the lessons name no book). The family levels, delays, memory timings, bus and display values are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: LCD and other displays, A/D converter ICs beyond part 12, analogue switches and multiplexers.
+
+Added 2026-12-24: part 28 (chapters 28.1-28.6, microcontrollers), three notebooks each, written and run (MatSharp, PySharp, C#), from the microcontroller chapter of the reference book, reinterpreted (the lessons name no book). The clock, the cycle counts, the currents and the battery are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: the structure of particular parts and development boards, the serial peripherals as registers (the buses are in 27.4), the programming of a part.
