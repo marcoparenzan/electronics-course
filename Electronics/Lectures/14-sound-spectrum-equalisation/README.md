@@ -17,5 +17,6 @@ Sound from the physics to the file: the DFT and FFT, windows, spectrograms, loud
 | 14.3 | Window functions | [read](03-reading-a-spectrum/lesson.m.md), [notebook](03-reading-a-spectrum/lesson.m.ipynb) |
 | 14.4 | Short-time transform | [read](04-the-spectrogram/lesson.m.md), [notebook](04-the-spectrogram/lesson.m.ipynb) |
 | 14.7 | FIR design, second-order sections | [read](07-digital-filters/lesson.m.md), [notebook](07-digital-filters/lesson.m.ipynb) |
+| 14.10 | Sound pressure level, adding sources and the A-weighting | [read](10-sound-pressure-level-loudness-and-a-weighting/lesson.m.md), [notebook](10-sound-pressure-level-loudness-and-a-weighting/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

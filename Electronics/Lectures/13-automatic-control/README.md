@@ -21,5 +21,6 @@ Feedback control from a heater to a digital PID: modelling, root locus, tuning, 
 | 13.9 | State space | [read](09-state-space/lesson.m.md), [notebook](09-state-space/lesson.m.ipynb) |
 | 13.11 | Discretisation | [read](11-discretisation/lesson.m.md), [notebook](11-discretisation/lesson.m.ipynb) |
 | 13.12 | Discrete frequency response | [read](12-frequency-response-of-discrete-systems/lesson.m.md), [notebook](12-frequency-response-of-discrete-systems/lesson.m.ipynb) |
+| 13.14 | Reading a step response: from overshoot and peak time to damping and frequency | [read](14-reading-a-step-response-overshoot-to-damping/lesson.m.md), [notebook](14-reading-a-step-response-overshoot-to-damping/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

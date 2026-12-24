@@ -16,5 +16,6 @@ From the sun on a tilted roof to the current in the grid: cell, module, shading,
 | 16.10 | A year of energy | [read](10-a-year-of-energy/lesson.m.md), [notebook](10-a-year-of-energy/lesson.m.ipynb) |
 | 16.11 | Storage and self-consumption | [read](11-storage-and-self-consumption/lesson.m.md), [notebook](11-storage-and-self-consumption/lesson.m.ipynb) |
 | 16.1 | Photovoltaics: solar position, cell and module | [read](01-the-sun-as-a-source/lesson.m.md), [notebook](01-the-sun-as-a-source/lesson.m.ipynb) |
+| 16.12 | Sizing an off-grid system: loads, panel, battery and controller | [read](12-sizing-an-off-grid-system-panel-battery-controller/lesson.m.md), [notebook](12-sizing-an-off-grid-system-panel-battery-controller/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

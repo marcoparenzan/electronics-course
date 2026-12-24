@@ -13,5 +13,6 @@ Capacitors and inductors: the circuit remembers its past. The part ends with a s
 | 2.7 | Capacitors and inductors as companion models | [read](07-companion-models/lesson.m.md), [notebook](07-companion-models/lesson.m.ipynb) |
 | 2.6 | ODE solvers | [read](06-integrating-in-time/lesson.m.md), [notebook](06-integrating-in-time/lesson.m.ipynb) |
 | 2.7 | Circuits: transient | [read](07-companion-models/lesson.m.md), [notebook](07-companion-models/lesson.m.ipynb) |
+| 2.8 | Energy stored in a capacitor and in an inductor | [read](08-energy-stored-in-capacitors-and-inductors/lesson.m.md), [notebook](08-energy-stored-in-capacitors-and-inductors/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

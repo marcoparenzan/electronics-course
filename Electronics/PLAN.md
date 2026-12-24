@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-258 chapters in 31 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+273 chapters in 31 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -24,6 +24,7 @@ Status on 2026-12-20:
 | [2.5](Lectures/02-circuits-with-memory/05-rlc-oscillation-and-damping/lesson.m.ipynb) | yes | not yet |
 | [2.6](Lectures/02-circuits-with-memory/06-integrating-in-time/lesson.m.ipynb) | yes | not yet |
 | [2.7](Lectures/02-circuits-with-memory/07-companion-models/lesson.m.ipynb) | yes | not yet |
+| [2.8](Lectures/02-circuits-with-memory/08-energy-stored-in-capacitors-and-inductors/lesson.m.ipynb) | yes | not yet |
 | [3.1](Lectures/03-complex-numbers-and-alternating-current/01-complex-numbers-as-rotations/lesson.m.ipynb) | yes | not yet |
 | [3.2](Lectures/03-complex-numbers-and-alternating-current/02-eulers-formula-and-phasors/lesson.m.ipynb) | yes | not yet |
 | [3.3](Lectures/03-complex-numbers-and-alternating-current/03-impedance/lesson.m.ipynb) | yes | not yet |
@@ -61,6 +62,7 @@ Status on 2026-12-20:
 | [6.7](Lectures/06-transistors/07-mosfet-switch-and-cmos-inverter/lesson.m.ipynb) | yes | not yet |
 | [6.8](Lectures/06-transistors/08-small-signal-models/lesson.m.ipynb) | yes | not yet |
 | [6.9](Lectures/06-transistors/09-transistors-in-the-simulator/lesson.m.ipynb) | yes | not yet |
+| [6.10](Lectures/06-transistors/10-which-region-is-the-transistor-in/lesson.m.ipynb) | yes | not yet |
 | [7.1](Lectures/07-one-transistor-amplifiers/01-what-an-amplifier-is/lesson.m.ipynb) | yes | not yet |
 | [7.2](Lectures/07-one-transistor-amplifiers/02-common-emitter/lesson.m.ipynb) | yes | not yet |
 | [7.3](Lectures/07-one-transistor-amplifiers/03-emitter-degeneration/lesson.m.ipynb) | yes | not yet |
@@ -69,6 +71,7 @@ Status on 2026-12-20:
 | [7.6](Lectures/07-one-transistor-amplifiers/06-the-field-effect-stages/lesson.m.ipynb) | yes | not yet |
 | [7.7](Lectures/07-one-transistor-amplifiers/07-distortion/lesson.m.ipynb) | yes | not yet |
 | [7.8](Lectures/07-one-transistor-amplifiers/08-noise/lesson.m.ipynb) | yes | not yet |
+| [7.9](Lectures/07-one-transistor-amplifiers/09-the-amplifier-as-a-block-input-and-output-resistance-in-a-cascade/lesson.m.ipynb) | yes | not yet |
 | [8.1](Lectures/08-frequency-limits-and-multi-transistor-circuits/01-low-frequency-response/lesson.m.ipynb) | yes | not yet |
 | [8.2](Lectures/08-frequency-limits-and-multi-transistor-circuits/02-high-frequency-response/lesson.m.ipynb) | yes | not yet |
 | [8.3](Lectures/08-frequency-limits-and-multi-transistor-circuits/03-the-miller-effect/lesson.m.ipynb) | yes | not yet |
@@ -93,11 +96,13 @@ Status on 2026-12-20:
 | [10.7](Lectures/10-operational-amplifiers/07-speed-limits/lesson.m.ipynb) | yes | not yet |
 | [10.8](Lectures/10-operational-amplifiers/08-comparators-and-the-schmitt-trigger/lesson.m.ipynb) | yes | not yet |
 | [10.9](Lectures/10-operational-amplifiers/09-oscillators/lesson.m.ipynb) | yes | not yet |
+| [10.10](Lectures/10-operational-amplifiers/10-designing-a-gain-stage-resistor-values-and-errors/lesson.m.ipynb) | yes | not yet |
 | [11.1](Lectures/11-active-filters/01-filter-specifications/lesson.m.ipynb) | yes | not yet |
 | [11.2](Lectures/11-active-filters/02-butterworth-chebyshev-bessel/lesson.m.ipynb) | yes | not yet |
 | [11.3](Lectures/11-active-filters/03-sallen-key/lesson.m.ipynb) | yes | not yet |
 | [11.4](Lectures/11-active-filters/04-multiple-feedback-and-state-variable/lesson.m.ipynb) | yes | not yet |
 | [11.5](Lectures/11-active-filters/05-sensitivity/lesson.m.ipynb) | yes | not yet |
+| [11.6](Lectures/11-active-filters/06-first-order-rc-filters-and-the-loading-of-a-cascade/lesson.m.ipynb) | yes | not yet |
 | [12.1](Lectures/12-digital-electronics/01-boolean-algebra-and-gates/lesson.m.ipynb) | yes | not yet |
 | [12.2](Lectures/12-digital-electronics/02-gates-from-transistors/lesson.m.ipynb) | yes | not yet |
 | [12.3](Lectures/12-digital-electronics/03-combinational-circuits/lesson.m.ipynb) | yes | not yet |
@@ -126,6 +131,7 @@ Status on 2026-12-20:
 | [13.11](Lectures/13-automatic-control/11-discretisation/lesson.m.ipynb) | yes | not yet |
 | [13.12](Lectures/13-automatic-control/12-frequency-response-of-discrete-systems/lesson.m.ipynb) | yes | not yet |
 | [13.13](Lectures/13-automatic-control/13-digital-control/lesson.m.ipynb) | yes | not yet |
+| [13.14](Lectures/13-automatic-control/14-reading-a-step-response-overshoot-to-damping/lesson.m.ipynb) | yes | not yet |
 | [14.1](Lectures/14-sound-spectrum-equalisation/01-sound-as-a-signal/lesson.m.ipynb) | yes | not yet |
 | [14.2](Lectures/14-sound-spectrum-equalisation/02-from-fourier-to-the-fft/lesson.m.ipynb) | yes | not yet |
 | [14.3](Lectures/14-sound-spectrum-equalisation/03-reading-a-spectrum/lesson.m.ipynb) | yes | not yet |
@@ -135,6 +141,7 @@ Status on 2026-12-20:
 | [14.7](Lectures/14-sound-spectrum-equalisation/07-digital-filters/lesson.m.ipynb) | yes | not yet |
 | [14.8](Lectures/14-sound-spectrum-equalisation/08-the-equaliser/lesson.m.ipynb) | yes | not yet |
 | [14.9](Lectures/14-sound-spectrum-equalisation/09-the-room/lesson.m.ipynb) | yes | not yet |
+| [14.10](Lectures/14-sound-spectrum-equalisation/10-sound-pressure-level-loudness-and-a-weighting/lesson.m.ipynb) | yes | not yet |
 | [15.1](Lectures/15-power-electronics/01-why-switch/lesson.m.ipynb) | yes | not yet |
 | [15.2](Lectures/15-power-electronics/02-real-switches/lesson.m.ipynb) | yes | not yet |
 | [15.3](Lectures/15-power-electronics/03-the-buck-converter/lesson.m.ipynb) | yes | not yet |
@@ -162,6 +169,7 @@ Status on 2026-12-20:
 | [16.9](Lectures/16-photovoltaic-systems/09-power-quality-and-protection/lesson.m.ipynb) | yes | not yet |
 | [16.10](Lectures/16-photovoltaic-systems/10-a-year-of-energy/lesson.m.ipynb) | yes | not yet |
 | [16.11](Lectures/16-photovoltaic-systems/11-storage-and-self-consumption/lesson.m.ipynb) | yes | not yet |
+| [16.12](Lectures/16-photovoltaic-systems/12-sizing-an-off-grid-system-panel-battery-controller/lesson.m.ipynb) | yes | not yet |
 | [17.1](Lectures/17-putting-it-together/01-audio-amplifier-part-1/lesson.m.ipynb) | yes | not yet |
 | [17.2](Lectures/17-putting-it-together/02-audio-amplifier-part-2/lesson.m.ipynb) | yes | not yet |
 | [17.3](Lectures/17-putting-it-together/03-a-linear-regulator-is-a-control-loop/lesson.m.ipynb) | yes | not yet |
@@ -179,11 +187,13 @@ Status on 2026-12-20:
 | [19.3](Lectures/19-lines-coupling-and-decoupling/03-matching-and-standing-waves/lesson.m.ipynb) | yes | not yet |
 | [19.4](Lectures/19-lines-coupling-and-decoupling/04-coupling-between-circuits/lesson.m.ipynb) | yes | not yet |
 | [19.5](Lectures/19-lines-coupling-and-decoupling/05-decoupling-and-ground-bounce/lesson.m.ipynb) | yes | not yet |
+| [19.6](Lectures/19-lines-coupling-and-decoupling/06-rise-time-bandwidth-and-the-spectrum-of-an-edge/lesson.m.ipynb) | yes | not yet |
 | [20.1](Lectures/20-machines-and-magnetics/01-a-core-and-its-saturation/lesson.m.ipynb) | yes | not yet |
 | [20.2](Lectures/20-machines-and-magnetics/02-losses-in-a-magnetic-part/lesson.m.ipynb) | yes | not yet |
 | [20.3](Lectures/20-machines-and-magnetics/03-designing-an-inductor-with-an-air-gap/lesson.m.ipynb) | yes | not yet |
 | [20.4](Lectures/20-machines-and-magnetics/04-the-brushless-dc-motor/lesson.m.ipynb) | yes | not yet |
 | [20.5](Lectures/20-machines-and-magnetics/05-the-stepper-motor-and-microstepping/lesson.m.ipynb) | yes | not yet |
+| [20.6](Lectures/20-machines-and-magnetics/06-volts-per-turn-designing-a-transformer-core/lesson.m.ipynb) | yes | not yet |
 | [21.1](Lectures/21-radio-frequency-and-phase-locked-loops/01-the-smith-chart/lesson.m.ipynb) | yes | not yet |
 | [21.2](Lectures/21-radio-frequency-and-phase-locked-loops/02-s-parameters/lesson.m.ipynb) | yes | not yet |
 | [21.3](Lectures/21-radio-frequency-and-phase-locked-loops/03-matching-with-an-l-network/lesson.m.ipynb) | yes | not yet |
@@ -209,11 +219,13 @@ Status on 2026-12-20:
 | [23.3](Lectures/23-thyristors-and-protection/03-triacs-dvdt-and-snubbers/lesson.m.ipynb) | yes | not yet |
 | [23.4](Lectures/23-thyristors-and-protection/04-surge-suppression-tvs-varistors-and-ptc/lesson.m.ipynb) | yes | not yet |
 | [23.5](Lectures/23-thyristors-and-protection/05-electrostatic-discharge/lesson.m.ipynb) | yes | not yet |
+| [23.6](Lectures/23-thyristors-and-protection/06-reverse-polarity-protection/lesson.m.ipynb) | yes | not yet |
 | [24.1](Lectures/24-light/01-photons-lamps-and-the-eye/lesson.m.ipynb) | yes | not yet |
 | [24.2](Lectures/24-light/02-driving-leds/lesson.m.ipynb) | yes | not yet |
 | [24.3](Lectures/24-light/03-photoresistors-photodiodes-and-the-transimpedance-amplifier/lesson.m.ipynb) | yes | not yet |
 | [24.4](Lectures/24-light/04-phototransistors-and-optoisolators/lesson.m.ipynb) | yes | not yet |
 | [24.5](Lectures/24-light/05-optical-fibre-and-the-laser-diode/lesson.m.ipynb) | yes | not yet |
+| [24.6](Lectures/24-light/06-led-strings-series-parallel-and-current-sharing/lesson.m.ipynb) | yes | not yet |
 | [25.1](Lectures/25-sensors-in-practice/01-thermocouples-and-cold-junction-compensation/lesson.m.ipynb) | yes | not yet |
 | [25.2](Lectures/25-sensors-in-practice/02-rtds-and-lead-resistance/lesson.m.ipynb) | yes | not yet |
 | [25.3](Lectures/25-sensors-in-practice/03-capacitive-proximity-and-touch/lesson.m.ipynb) | yes | not yet |
@@ -221,12 +233,14 @@ Status on 2026-12-20:
 | [25.5](Lectures/25-sensors-in-practice/05-hall-and-reed-sensors/lesson.m.ipynb) | yes | not yet |
 | [25.6](Lectures/25-sensors-in-practice/06-gas-sensors/lesson.m.ipynb) | yes | not yet |
 | [25.7](Lectures/25-sensors-in-practice/07-gps-positioning-and-time/lesson.m.ipynb) | yes | not yet |
+| [25.8](Lectures/25-sensors-in-practice/08-ultrasonic-distance-time-of-flight/lesson.m.ipynb) | yes | not yet |
 | [26.1](Lectures/26-hands-on/01-electrical-safety-and-the-body/lesson.m.ipynb) | yes | not yet |
 | [26.2](Lectures/26-hands-on/02-the-multimeter-as-a-circuit/lesson.m.ipynb) | yes | not yet |
 | [26.3](Lectures/26-hands-on/03-the-oscilloscope-and-its-probe/lesson.m.ipynb) | yes | not yet |
 | [26.4](Lectures/26-hands-on/04-prototyping-and-its-parasitics/lesson.m.ipynb) | yes | not yet |
 | [26.5](Lectures/26-hands-on/05-bench-supply-generator-and-counter/lesson.m.ipynb) | yes | not yet |
 | [26.6](Lectures/26-hands-on/06-printed-circuit-boards/lesson.m.ipynb) | yes | not yet |
+| [26.7](Lectures/26-hands-on/07-reading-values-colour-bands-and-smd-codes/lesson.m.ipynb) | yes | not yet |
 | [27.1](Lectures/27-digital-in-practice/01-logic-levels-noise-margins-and-level-shifting/lesson.m.ipynb) | yes | not yet |
 | [27.2](Lectures/27-digital-in-practice/02-speed-power-and-timing-of-cmos/lesson.m.ipynb) | yes | not yet |
 | [27.3](Lectures/27-digital-in-practice/03-counter-ics-and-frequency-division/lesson.m.ipynb) | yes | not yet |
@@ -262,6 +276,7 @@ Status on 2026-12-20:
 | [30.3](Lectures/30-motors-and-audio/03-driving-a-stepper-chopper-current-control/lesson.m.ipynb) | yes | not yet |
 | [30.4](Lectures/30-motors-and-audio/04-audio-mixers/lesson.m.ipynb) | yes | not yet |
 | [30.5](Lectures/30-motors-and-audio/05-matching-speakers-and-audible-devices/lesson.m.ipynb) | yes | not yet |
+| [30.6](Lectures/30-motors-and-audio/06-the-dc-motor-and-the-h-bridge/lesson.m.ipynb) | yes | not yet |
 | [31.1](Lectures/31-modular-electronics/01-reading-a-datasheet-limits-derating-and-spread/lesson.m.ipynb) | yes | not yet |
 | [31.2](Lectures/31-modular-electronics/02-choosing-a-part-from-its-specifications/lesson.m.ipynb) | yes | not yet |
 | [31.3](Lectures/31-modular-electronics/03-stacking-modules-the-shared-bus-and-the-supply/lesson.m.ipynb) | yes | not yet |
@@ -339,6 +354,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 2.5 | RLC: oscillation and damping | Under, critical and overdamped responses on one plot |
 | 2.6 | Integrating in time | Forward Euler, backward Euler, trapezoidal; accuracy and stability |
 | 2.7 | Capacitors and inductors as companion models | **Simulator v2**: transient analysis, checked against 2.3 and 2.5 |
+| 2.8 | Energy stored in a capacitor and in an inductor | The energy of five parts, the hold-up time of a reservoir capacitor, the energy lost in the resistor during a charge computed by integration and compared with $\tfrac12CV^2$, and the power of a clamp at 10 kHz |
 
 ### Part 3. Complex numbers and alternating current
 
@@ -396,6 +412,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 6.7 | MOSFET switch and the CMOS inverter | On resistance, gate charge, switching power |
 | 6.8 | Small-signal models | gm, input resistance, output resistance for BJT, JFET and MOSFET |
 | 6.9 | Transistors in the simulator | **Simulator v5**: BJT, JFET and MOSFET; reproduce the curves of 6.2, 6.5 and 6.6 |
+| 6.10 | Which region is the transistor in? A method by inspection | The region of an NPN transistor for six combinations of base drive and collector resistor by the method *assume active, check $V_{CE}$*, the forced gain and the overdrive in saturation, and the region of a MOSFET for five bias points |
 
 ### Part 7. One-transistor amplifiers
 
@@ -409,6 +426,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 7.6 | The field-effect stages | Common source, follower, common gate, with JFET and MOSFET, against the BJT |
 | 7.7 | Distortion | Harmonics from curvature; THD with the FFT |
 | 7.8 | Noise | Thermal and shot noise; signal-to-noise ratio of a stage |
+| 7.9 | The amplifier as a block: input and output resistance in a cascade | The model of an amplifier as $R_{in}$, $A_v$ and $R_{out}$, the gain of a chain with the divider at every interface, the effect of inserting a follower before the load and of a high-impedance input stage, and the power gain in decibels |
 
 ### Part 8. Frequency limits and multi-transistor circuits
 
@@ -448,6 +466,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 10.7 | Speed limits | Gain-bandwidth product and slew rate, small against large signals |
 | 10.8 | Comparators and the Schmitt trigger | Positive feedback and hysteresis |
 | 10.9 | Oscillators | Wien bridge and relaxation; poles placed on the axis on purpose |
+| 10.10 | Designing a gain stage: choosing the resistors and adding up the errors | The gain, input impedance, bandwidth and errors of an inverting stage of gain −10 and a non-inverting stage of gain 11 for four scales of resistors, and a procedure to pick the scale |
 
 ### Part 11. Active filters
 
@@ -458,6 +477,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 11.3 | Sallen-Key | Design with real component values |
 | 11.4 | Multiple feedback and state-variable filters | Three outputs from one circuit |
 | 11.5 | Sensitivity | Tolerances and op-amp limits, by Monte Carlo |
+| 11.6 | First-order RC filters, and why two in a row are not twice one | The corner frequency of an RC section, the gain and phase of the low-pass and high-pass at five frequencies, the response of two sections with and without a buffer between them, and the reason the active filters of this part use op-amps |
 
 ### Part 12. Digital electronics
 
@@ -484,7 +504,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (258 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (273 in all).
 
 ### Part 13. Automatic control
 
@@ -503,6 +523,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 13.11 | Discretisation | Forward and backward Euler, Tustin, zero-order hold: where each one sends the poles of s in the z plane |
 | 13.12 | Frequency response of discrete systems | Bode and Nyquist on the unit circle; phase lost to sampling and delay |
 | 13.13 | Digital control | A discrete PID as a difference equation, against the analogue one of 13.8 |
+| 13.14 | Reading a step response: from overshoot and peak time to damping and frequency | The four figures of merit measured on a computed step response, the damping ratio and natural frequency recovered from them, the error of the recovery, and the table of overshoot against damping |
 
 ### Part 14. Sound, spectrum and equalisation
 
@@ -517,6 +538,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 14.7 | Digital filters | FIR and IIR; the second-order section from the s plane to the z plane |
 | 14.8 | The equaliser | Graphic and parametric: peak and shelf sections, total Bode plot, applied to a sound and played |
 | 14.9 | The room | Impulse response from a sweep; convolution, reverberation, correction and its limits |
+| 14.10 | Sound pressure level, adding sources and the A-weighting | The conversion between pressure and dB SPL, the sum of uncorrelated sources, the fall with distance, the level of a loudspeaker from its sensitivity, the A-weighting curve at the octave frequencies, and the allowed exposure time with a 3 dB exchange rate |
 
 ### Part 15. Power electronics
 
@@ -554,6 +576,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 16.9 | Power quality and protection | Harmonics, reactive power, islanding detection |
 | 16.10 | A year of energy | Hourly yield, losses, performance ratio |
 | 16.11 | Storage and self-consumption | Energy balance of a house; what battery size changes |
+| 16.12 | Sizing an off-grid system: loads, panel, battery and controller | The daily energy of the loads, the panel peak power from the worst month's peak sun hours and the losses, the battery capacity for the autonomy with lead-acid and with lithium iron phosphate, the controller current, and the monthly balance of energy |
 
 ### Part 17. Putting it together
 
@@ -590,6 +613,7 @@ Added on 2026-12-24 for what happens when the wire can no longer be treated as a
 | 19.3 | Matching and standing waves | Impedance along a line, standing-wave ratio, mismatch loss, the quarter-wave transformer and its bandwidth |
 | 19.4 | Coupling between circuits | Capacitive and inductive coupling as transfer functions and pulses, the resistance where one overtakes the other, twisting and shielding |
 | 19.5 | Decoupling and ground bounce | The capacitor as R-L-C, anti-resonances, target impedance, the first droop, ground bounce |
+| 19.6 | Rise time, bandwidth and the spectrum of an edge | The rule $t_r\cdot BW = 0 |
 
 ### Part 20. Machines and magnetics
 
@@ -602,6 +626,7 @@ Added on 2026-12-24 for the parts that part 15 uses but does not design: the ind
 | 20.3 | Designing an inductor with an air gap | Reluctances, turns from the flux density, the gap, area product, energy stored in the gap, the L(i) curve with and without gap |
 | 20.4 | The brushless DC motor | Trapezoidal back-EMF, six-step commutation, the DC-motor equivalent, torque-speed line, start-up with current limit, torque ripple of a sinusoidal EMF |
 | 20.5 | The stepper motor and microstepping | Torque-angle curve, stiffness and load angle, ringing of a step, microstepping and the resolution of the current converter |
+| 20.6 | Volts per turn: the core of a transformer | The transformer equation $V = 4 |
 
 ### Part 21. Radio frequency and phase-locked loops
 
@@ -648,6 +673,7 @@ Added on 2026-12-24 from the sections 4.4 and 4.5 of the reference book (thyrist
 | 23.3 | Triacs, dv/dt and snubbers | False triggering by displacement current, second-order commutation circuit, the snubber and its resistor, leakage and turn-on cost |
 | 23.4 | Surge suppression: TVS diodes, varistors and resettable fuses | Clamping curves, the load line of a surge, peak current and energy, clamp factor, the thermal model of a PTC fuse |
 | 23.5 | Electrostatic discharge | Human-body and contact models, peak current and steepness, energy against charge, the L di/dt of a few nanohenries, current in the input clamp |
+| 23.6 | Reverse-polarity protection: diode, Schottky or MOSFET | The drop and the loss of the three solutions for currents from 0 |
 
 ### Part 24. Light
 
@@ -660,6 +686,7 @@ Added on 2026-12-24 from chapter 5 of the reference book (optoelectronics), rein
 | 24.3 | Photoresistors, photodiodes and the transimpedance amplifier | Photoresistor divider in lux, photodiode responsivity and junction capacitance, the transimpedance amplifier, its feedback capacitor, bandwidth and noise |
 | 24.4 | Phototransistors and optoisolators | Phototransistor gain and saturation, current transfer ratio against current and age, pull-up from the worst case, storage delay, common-mode current |
 | 24.5 | Optical fibre and the laser diode | Numerical aperture, link budget in decibels, modal dispersion and bandwidth, laser threshold, slope and temperature, constant-power drive |
+| 24.6 | Many LEDs: series strings, parallel strings and current sharing | The resistor and the efficiency of strings of 1 to 3 LEDs, the current against the supply voltage, the sharing of two LEDs with different forward voltages connected in parallel with and without their own resistors, and the comparison with a constant-current driver |
 
 ### Part 25. Sensors in practice
 
@@ -674,6 +701,7 @@ Added on 2026-12-24 from chapter 6 of the reference book (sensors), reinterprete
 | 25.5 | Hall and reed sensors | Hall voltage of a plate, linear ratiometric sensor, operate and release distances, reed ampere-turns, current from the field of a wire, speed from pulses |
 | 25.6 | Gas sensors | Power-law metal-oxide sensor, load for the largest swing, inversion and its errors, effect of a drift, heater and warm-up, alarm with hysteresis |
 | 25.7 | GPS: position and time from four ranges | Pseudorange with clock bias, Gauss-Newton solution, dilution of precision, elevation of the satellites, signal under the noise and the code gain |
+| 25.8 | Ultrasonic distance: time of flight, temperature and range | The speed of sound against the temperature, the distance error when the temperature is not compensated, the resolution of a microsecond timer, the echo level against the distance with spreading and absorption, the blind zone and the measurement rate |
 
 ### Part 26. Hands-on
 
@@ -687,6 +715,7 @@ Added on 2026-12-24 from chapter 7 of the reference book (safety, building circu
 | 26.4 | Prototyping and its parasitics | Series RLC of a driver, a jumper and a load, damping resistor, crosstalk to a neighbour, contact drop, supply bounce on a wire |
 | 26.5 | The bench supply, the signal generator and the counter | Generator output resistance, voltage and current modes of a supply, protection of a diode, leads and remote sense, time base and gate of a counter |
 | 26.6 | Printed circuit boards: traces, vias and loops | Trace width for a current and a rise, resistance and drop, via resistance and inductance, decoupling loop on a board and on a breadboard |
+| 26.7 | Reading the value of a part: colour bands and printed codes | A decoder and an encoder for 4-band and 5-band colour codes, the decoding of 3-digit and 4-digit SMD codes and of the capacitor code in picofarads, and a check that each value read is a preferred value |
 
 ### Part 27. Digital in practice
 
@@ -750,6 +779,7 @@ Added on 2026-12-24 from chapters 15 and 16 of the reference book (motors: RC se
 | 30.3 | Driving a stepper: supply voltage, chopper and back EMF | The rise time of the current with 4 |
 | 30.4 | Audio mixers: the summing amplifier, noise and headroom | The output of the summing amplifier with different gains per channel, its noise and the signal to noise against the number of channels, the number of channels that fit in the swing, and the loss of the passive mixer |
 | 30.5 | Impedance matching, constant-voltage lines and audible devices | The power and the efficiency of an amplifier into 4, 8 and 16 Ω, the damping factor, the loss of a cable with and without a 70 V line, the taps and turns ratio of a line speaker, the sound level against power and distance, and the current of a piezo buzzer |
+| 30.6 | The brushed DC motor and the H-bridge | The speed–torque line of a motor, the stall current, the point of maximum power and the point of maximum efficiency, the speed for each PWM duty, the braking current and the loss of the bridge |
 
 ### Part 31. Modular electronics
 
@@ -1009,3 +1039,5 @@ Added 2026-12-24: part 30 (chapters 30.1-30.5, motors and audio), three notebook
 Added 2026-12-24: part 31 (chapters 31.1-31.4, modular electronics), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 17 of the reference book (the lessons name no book). The values of devices, parts, motors and prices are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: particular boards and ecosystems, open-hardware licences, the supply chain.
 
 Added 2026-12-24 (extension): 22 more chapters inside the existing parts, three notebooks each, written and run (MatSharp, PySharp, C#), no new parts. Introductory lessons: 1.9 (units and prefixes), 5.8 (diode models), 12.15 (binary and two's complement), 22.11 (preferred values). Noise and radio frequency: 18.6-18.7 (thermal, shot and flicker noise, noise in an amplifier), 21.6-21.9 (noise figure and the Friis formula, intermodulation and the intercept point, a receiver budget, emissions and shielding). Hardware description: 29.6-29.7. Microcontroller connection: 28.7-28.16 (inside a microcontroller, clocks and reset, lithium cell supply, I2C, SPI and the SD card, UART and RS-232, RS-485, debouncing, Ethernet, Wi-Fi). Every value is declared in the lesson as chosen for it; the numbers are identical in the three languages; not yet reviewed by a person. Still not treated: the languages Verilog and VHDL themselves, the radio-frequency amplifier design, Bluetooth and the other radios.
+
+Added 2026-12-24 (second extension): 15 more chapters inside the existing parts, three notebooks each, written and run (MatSharp, PySharp, C#). Introductory and detail lessons: 2.8 (energy in C and L), 6.10 (which region a transistor is in), 7.9 (the amplifier as a block in a cascade), 10.10 (designing a gain stage), 11.6 (first-order RC filters and loading), 13.14 (reading a step response), 14.10 (sound pressure level and A-weighting), 16.12 (sizing an off-grid system), 19.6 (rise time and the spectrum of an edge), 20.6 (volts per turn of a transformer), 23.6 (reverse-polarity protection), 24.6 (LED strings), 25.8 (ultrasonic distance), 26.7 (colour bands and SMD codes), 30.6 (the DC motor and the H-bridge). Every value is declared in the lesson as chosen for it; the numbers are identical in the three languages; not yet reviewed by a person.

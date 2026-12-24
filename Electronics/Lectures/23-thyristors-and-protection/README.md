@@ -9,3 +9,4 @@ The switches that latch and the devices that guard a circuit: the SCR and the tr
 | 23.3 | Triacs, dv/dt and snubbers | [read](03-triacs-dvdt-and-snubbers/lesson.m.md), [notebook](03-triacs-dvdt-and-snubbers/lesson.m.ipynb) |
 | 23.4 | Surge suppression: TVS diodes, varistors and resettable fuses | [read](04-surge-suppression-tvs-varistors-and-ptc/lesson.m.md), [notebook](04-surge-suppression-tvs-varistors-and-ptc/lesson.m.ipynb) |
 | 23.5 | Electrostatic discharge | [read](05-electrostatic-discharge/lesson.m.md), [notebook](05-electrostatic-discharge/lesson.m.ipynb) |
+| 23.6 | Reverse-polarity protection: diode, Schottky or MOSFET | [read](06-reverse-polarity-protection/lesson.m.md), [notebook](06-reverse-polarity-protection/lesson.m.ipynb) |

@@ -11,3 +11,4 @@ Reading the real sensors of a design: temperature (thermocouple and platinum res
 | 25.5 | Hall and reed sensors | [read](05-hall-and-reed-sensors/lesson.m.md), [notebook](05-hall-and-reed-sensors/lesson.m.ipynb) |
 | 25.6 | Gas sensors | [read](06-gas-sensors/lesson.m.md), [notebook](06-gas-sensors/lesson.m.ipynb) |
 | 25.7 | GPS: position and time from four ranges | [read](07-gps-positioning-and-time/lesson.m.md), [notebook](07-gps-positioning-and-time/lesson.m.ipynb) |
+| 25.8 | Ultrasonic distance: time of flight, temperature and range | [read](08-ultrasonic-distance-time-of-flight/lesson.m.md), [notebook](08-ultrasonic-distance-time-of-flight/lesson.m.ipynb) |

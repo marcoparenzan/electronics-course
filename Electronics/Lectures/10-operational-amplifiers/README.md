@@ -13,5 +13,6 @@ The operational amplifier: ideal rules, the classic circuits, what is inside, it
 | 10.7 | Speed limits | [read](07-speed-limits/lesson.m.md), [notebook](07-speed-limits/lesson.m.ipynb) |
 | 10.8 | Comparators and the Schmitt trigger | [read](08-comparators-and-the-schmitt-trigger/lesson.m.md), [notebook](08-comparators-and-the-schmitt-trigger/lesson.m.ipynb) |
 | 10.9 | Oscillators | [read](09-oscillators/lesson.m.md), [notebook](09-oscillators/lesson.m.ipynb) |
+| 10.10 | Designing a gain stage: choosing the resistors and adding up the errors | [read](10-designing-a-gain-stage-resistor-values-and-errors/lesson.m.md), [notebook](10-designing-a-gain-stage-resistor-values-and-errors/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

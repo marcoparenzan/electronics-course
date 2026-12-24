@@ -12,5 +12,6 @@ The transistor as an amplifier: the three stages of each family, gain and resist
 | 7.6 | The field-effect stages | [read](06-the-field-effect-stages/lesson.m.md), [notebook](06-the-field-effect-stages/lesson.m.ipynb) |
 | 7.7 | Distortion | [read](07-distortion/lesson.m.md), [notebook](07-distortion/lesson.m.ipynb) |
 | 7.8 | Noise | [read](08-noise/lesson.m.md), [notebook](08-noise/lesson.m.ipynb) |
+| 7.9 | The amplifier as a block: input and output resistance in a cascade | [read](09-the-amplifier-as-a-block-input-and-output-resistance-in-a-cascade/lesson.m.md), [notebook](09-the-amplifier-as-a-block-input-and-output-resistance-in-a-cascade/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

@@ -14,5 +14,6 @@ Bipolar, junction field-effect and MOS transistors: how they work, how to bias t
 | 6.8 | Small-signal models | [read](08-small-signal-models/lesson.m.md), [notebook](08-small-signal-models/lesson.m.ipynb) |
 | 6.9 | Transistors in the simulator | [read](09-transistors-in-the-simulator/lesson.m.md), [notebook](09-transistors-in-the-simulator/lesson.m.ipynb) |
 | 6.9 | Circuits: BJT, JFET, MOSFET | [read](09-transistors-in-the-simulator/lesson.m.md), [notebook](09-transistors-in-the-simulator/lesson.m.ipynb) |
+| 6.10 | Which region is the transistor in? A method by inspection | [read](10-which-region-is-the-transistor-in/lesson.m.md), [notebook](10-which-region-is-the-transistor-in/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).
