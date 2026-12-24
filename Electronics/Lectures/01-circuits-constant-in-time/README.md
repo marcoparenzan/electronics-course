@@ -11,6 +11,7 @@ Batteries, resistors and the laws that connect them. The part ends with our firs
 | 1.5 | Thévenin, Norton and maximum power | [read](05-thevenin-norton-maximum-power/lesson.m.md), [notebook](05-thevenin-norton-maximum-power/lesson.m.ipynb) |
 | 1.6 | Linearity, superposition, controlled sources | [read](06-linearity-superposition-controlled-sources/lesson.m.md), [notebook](06-linearity-superposition-controlled-sources/lesson.m.ipynb) |
 | 1.7 | Nodal analysis: the circuit becomes a matrix | [read](07-nodal-analysis/lesson.m.md), [notebook](07-nodal-analysis/lesson.m.ipynb) |
-| 1.8 | Modified nodal analysis | [read](08-modified-nodal-analysis/lesson.m.md), [notebook](08-modified-nodal-analysis/lesson.m.ipynb) |
+| 1.8 | Modified nodal analysis: our first simulator | [read](08-modified-nodal-analysis/lesson.m.md), [notebook](08-modified-nodal-analysis/lesson.m.ipynb) |
+| 1.9 | Units, prefixes and orders of magnitude | [read](09-units-prefixes-and-orders-of-magnitude/lesson.m.md), [notebook](09-units-prefixes-and-orders-of-magnitude/lesson.m.ipynb) |
 
 Back to the [course plan](../../PLAN.md).

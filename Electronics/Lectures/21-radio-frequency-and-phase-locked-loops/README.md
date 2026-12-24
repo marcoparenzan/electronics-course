@@ -9,5 +9,9 @@ What the lines of part 19 lead to: the Smith chart, S-parameters, matching with 
 | 21.3 | Matching with an L network | [read](03-matching-with-an-l-network/lesson.m.md), [notebook](03-matching-with-an-l-network/lesson.m.ipynb) |
 | 21.4 | Mixers and the image frequency | [read](04-mixers-and-the-image-frequency/lesson.m.md), [notebook](04-mixers-and-the-image-frequency/lesson.m.ipynb) |
 | 21.5 | The phase-locked loop | [read](05-the-phase-locked-loop/lesson.m.md), [notebook](05-the-phase-locked-loop/lesson.m.ipynb) |
+| 21.6 | Noise figure and the Friis formula: the first stage decides | [read](06-noise-figure-and-the-friis-formula/lesson.m.md), [notebook](06-noise-figure-and-the-friis-formula/lesson.m.ipynb) |
+| 21.7 | Intermodulation, compression and the third-order intercept point | [read](07-intermodulation-compression-and-the-intercept-point/lesson.m.md), [notebook](07-intermodulation-compression-and-the-intercept-point/lesson.m.ipynb) |
+| 21.8 | A receiver budget: the gain of the first stage, noise against linearity | [read](08-a-receiver-budget-noise-against-linearity/lesson.m.md), [notebook](08-a-receiver-budget-noise-against-linearity/lesson.m.ipynb) |
+| 21.9 | Electromagnetic compatibility: emissions, common-mode currents and shielding | [read](09-emissions-shielding-and-common-mode-currents/lesson.m.md), [notebook](09-emissions-shielding-and-common-mode-currents/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

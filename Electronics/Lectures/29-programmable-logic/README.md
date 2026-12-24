@@ -9,3 +9,5 @@ What a programmable logic device is made of and what limits a design in it: the 
 | 29.3 | Hardware description: registers, state machines and the clock | [read](03-registers-state-machines-and-clocked-simulation/lesson.m.md), [notebook](03-registers-state-machines-and-clocked-simulation/lesson.m.ipynb) |
 | 29.4 | Timing: setup, hold, skew and pipelining | [read](04-timing-closure-and-pipelining/lesson.m.md), [notebook](04-timing-closure-and-pipelining/lesson.m.ipynb) |
 | 29.5 | Simulation and testbenches: how many vectors find a bug | [read](05-testbenches-and-coverage/lesson.m.md), [notebook](05-testbenches-and-coverage/lesson.m.ipynb) |
+| 29.6 | Describing hardware: assign, case and clocked blocks | [read](06-describing-hardware-combinational-and-sequential-blocks/lesson.m.md), [notebook](06-describing-hardware-combinational-and-sequential-blocks/lesson.m.ipynb) |
+| 29.7 | Modular design: hierarchy, parameters and generate | [read](07-hierarchy-parameters-and-generate/lesson.m.md), [notebook](07-hierarchy-parameters-and-generate/lesson.m.ipynb) |

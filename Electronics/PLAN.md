@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-236 chapters in 31 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+258 chapters in 31 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -16,6 +16,7 @@ Status on 2026-12-20:
 | [1.6](Lectures/01-circuits-constant-in-time/06-linearity-superposition-controlled-sources/lesson.m.ipynb) | yes | not yet |
 | [1.7](Lectures/01-circuits-constant-in-time/07-nodal-analysis/lesson.m.ipynb) | yes | not yet |
 | [1.8](Lectures/01-circuits-constant-in-time/08-modified-nodal-analysis/lesson.m.ipynb) | yes | not yet |
+| [1.9](Lectures/01-circuits-constant-in-time/09-units-prefixes-and-orders-of-magnitude/lesson.m.ipynb) | yes | not yet |
 | [2.1](Lectures/02-circuits-with-memory/01-the-capacitor/lesson.m.ipynb) | yes | not yet |
 | [2.2](Lectures/02-circuits-with-memory/02-the-inductor/lesson.m.ipynb) | yes | not yet |
 | [2.3](Lectures/02-circuits-with-memory/03-rc-time-constant/lesson.m.ipynb) | yes | not yet |
@@ -50,6 +51,7 @@ Status on 2026-12-20:
 | [5.5](Lectures/05-diodes/05-zener-clippers-clamps-leds/lesson.m.ipynb) | yes | not yet |
 | [5.6](Lectures/05-diodes/06-small-signals/lesson.m.ipynb) | yes | not yet |
 | [5.7](Lectures/05-diodes/07-workshop-a-linear-power-supply/lesson.m.ipynb) | yes | not yet |
+| [5.8](Lectures/05-diodes/08-diode-models-compared/lesson.m.ipynb) | yes | not yet |
 | [6.1](Lectures/06-transistors/01-the-bipolar-transistor/lesson.m.ipynb) | yes | not yet |
 | [6.2](Lectures/06-transistors/02-characteristic-curves/lesson.m.ipynb) | yes | not yet |
 | [6.3](Lectures/06-transistors/03-the-transistor-as-a-switch/lesson.m.ipynb) | yes | not yet |
@@ -110,6 +112,7 @@ Status on 2026-12-20:
 | [12.12](Lectures/12-digital-electronics/12-beyond-the-formulas/lesson.m.ipynb) | yes | not yet |
 | [12.13](Lectures/12-digital-electronics/13-a-clock-at-work/lesson.m.ipynb) | yes | not yet |
 | [12.14](Lectures/12-digital-electronics/14-pwm-and-crystals/lesson.m.ipynb) | yes | not yet |
+| [12.15](Lectures/12-digital-electronics/15-binary-hexadecimal-and-twos-complement/lesson.m.ipynb) | yes | not yet |
 | [13.1](Lectures/13-automatic-control/01-open-loop-and-closed-loop/lesson.m.ipynb) | yes | not yet |
 | [13.2](Lectures/13-automatic-control/02-modelling-a-dc-motor/lesson.m.ipynb) | yes | not yet |
 | [13.3](Lectures/13-automatic-control/03-step-response-and-steady-state-error/lesson.m.ipynb) | yes | not yet |
@@ -169,6 +172,8 @@ Status on 2026-12-20:
 | [18.3](Lectures/18-sensors-measurement-and-tolerances/03-averaging-and-the-noise-floor/lesson.m.ipynb) | yes | not yet |
 | [18.4](Lectures/18-sensors-measurement-and-tolerances/04-tolerances-the-worst-case/lesson.m.ipynb) | yes | not yet |
 | [18.5](Lectures/18-sensors-measurement-and-tolerances/05-tolerances-monte-carlo/lesson.m.ipynb) | yes | not yet |
+| [18.6](Lectures/18-sensors-measurement-and-tolerances/06-thermal-shot-and-flicker-noise/lesson.m.ipynb) | yes | not yet |
+| [18.7](Lectures/18-sensors-measurement-and-tolerances/07-noise-in-an-amplifier-and-the-source-resistance/lesson.m.ipynb) | yes | not yet |
 | [19.1](Lectures/19-lines-coupling-and-decoupling/01-when-a-wire-is-a-line/lesson.m.ipynb) | yes | not yet |
 | [19.2](Lectures/19-lines-coupling-and-decoupling/02-reflections-and-terminations/lesson.m.ipynb) | yes | not yet |
 | [19.3](Lectures/19-lines-coupling-and-decoupling/03-matching-and-standing-waves/lesson.m.ipynb) | yes | not yet |
@@ -184,6 +189,10 @@ Status on 2026-12-20:
 | [21.3](Lectures/21-radio-frequency-and-phase-locked-loops/03-matching-with-an-l-network/lesson.m.ipynb) | yes | not yet |
 | [21.4](Lectures/21-radio-frequency-and-phase-locked-loops/04-mixers-and-the-image-frequency/lesson.m.ipynb) | yes | not yet |
 | [21.5](Lectures/21-radio-frequency-and-phase-locked-loops/05-the-phase-locked-loop/lesson.m.ipynb) | yes | not yet |
+| [21.6](Lectures/21-radio-frequency-and-phase-locked-loops/06-noise-figure-and-the-friis-formula/lesson.m.ipynb) | yes | not yet |
+| [21.7](Lectures/21-radio-frequency-and-phase-locked-loops/07-intermodulation-compression-and-the-intercept-point/lesson.m.ipynb) | yes | not yet |
+| [21.8](Lectures/21-radio-frequency-and-phase-locked-loops/08-a-receiver-budget-noise-against-linearity/lesson.m.ipynb) | yes | not yet |
+| [21.9](Lectures/21-radio-frequency-and-phase-locked-loops/09-emissions-shielding-and-common-mode-currents/lesson.m.ipynb) | yes | not yet |
 | [22.1](Lectures/22-components-and-wiring/01-conduction-from-electrons-to-ohms-law/lesson.m.ipynb) | yes | not yet |
 | [22.2](Lectures/22-components-and-wiring/02-wires-gauge-resistance-and-ampacity/lesson.m.ipynb) | yes | not yet |
 | [22.3](Lectures/22-components-and-wiring/03-cables-and-connectors/lesson.m.ipynb) | yes | not yet |
@@ -194,6 +203,7 @@ Status on 2026-12-20:
 | [22.8](Lectures/22-components-and-wiring/08-fuses-and-breakers/lesson.m.ipynb) | yes | not yet |
 | [22.9](Lectures/22-components-and-wiring/09-real-resistors/lesson.m.ipynb) | yes | not yet |
 | [22.10](Lectures/22-components-and-wiring/10-real-capacitors/lesson.m.ipynb) | yes | not yet |
+| [22.11](Lectures/22-components-and-wiring/11-preferred-values-and-the-e-series/lesson.m.ipynb) | yes | not yet |
 | [23.1](Lectures/23-thyristors-and-protection/01-the-scr-and-the-latch/lesson.m.ipynb) | yes | not yet |
 | [23.2](Lectures/23-thyristors-and-protection/02-phase-control-of-an-ac-load/lesson.m.ipynb) | yes | not yet |
 | [23.3](Lectures/23-thyristors-and-protection/03-triacs-dvdt-and-snubbers/lesson.m.ipynb) | yes | not yet |
@@ -230,11 +240,23 @@ Status on 2026-12-20:
 | [28.4](Lectures/28-microcontrollers/04-driving-loads-from-a-pin/lesson.m.ipynb) | yes | not yet |
 | [28.5](Lectures/28-microcontrollers/05-power-sleep-and-battery-life/lesson.m.ipynb) | yes | not yet |
 | [28.6](Lectures/28-microcontrollers/06-fixed-point-arithmetic-and-integer-filters/lesson.m.ipynb) | yes | not yet |
+| [28.7](Lectures/28-microcontrollers/07-inside-a-microcontroller-cycles-memory-and-peripherals/lesson.m.ipynb) | yes | not yet |
+| [28.8](Lectures/28-microcontrollers/08-clocks-and-reset-of-a-modern-microcontroller/lesson.m.ipynb) | yes | not yet |
+| [28.9](Lectures/28-microcontrollers/09-powering-from-a-lithium-cell-ldo-or-switching/lesson.m.ipynb) | yes | not yet |
+| [28.10](Lectures/28-microcontrollers/10-the-i2c-bus-in-detail-transactions-and-throughput/lesson.m.ipynb) | yes | not yet |
+| [28.11](Lectures/28-microcontrollers/11-spi-and-the-sd-card/lesson.m.ipynb) | yes | not yet |
+| [28.12](Lectures/28-microcontrollers/12-uart-and-rs-232/lesson.m.ipynb) | yes | not yet |
+| [28.13](Lectures/28-microcontrollers/13-rs-485-differential-bus/lesson.m.ipynb) | yes | not yet |
+| [28.14](Lectures/28-microcontrollers/14-debouncing-a-button-in-firmware-and-in-hardware/lesson.m.ipynb) | yes | not yet |
+| [28.15](Lectures/28-microcontrollers/15-wired-ethernet-for-a-microcontroller/lesson.m.ipynb) | yes | not yet |
+| [28.16](Lectures/28-microcontrollers/16-wi-fi-link-budget-airtime-and-battery-life/lesson.m.ipynb) | yes | not yet |
 | [29.1](Lectures/29-programmable-logic/01-lookup-tables-and-logic-cells/lesson.m.ipynb) | yes | not yet |
 | [29.2](Lectures/29-programmable-logic/02-adders-carry-chains-and-logic-depth/lesson.m.ipynb) | yes | not yet |
 | [29.3](Lectures/29-programmable-logic/03-registers-state-machines-and-clocked-simulation/lesson.m.ipynb) | yes | not yet |
 | [29.4](Lectures/29-programmable-logic/04-timing-closure-and-pipelining/lesson.m.ipynb) | yes | not yet |
 | [29.5](Lectures/29-programmable-logic/05-testbenches-and-coverage/lesson.m.ipynb) | yes | not yet |
+| [29.6](Lectures/29-programmable-logic/06-describing-hardware-combinational-and-sequential-blocks/lesson.m.ipynb) | yes | not yet |
+| [29.7](Lectures/29-programmable-logic/07-hierarchy-parameters-and-generate/lesson.m.ipynb) | yes | not yet |
 | [30.1](Lectures/30-motors-and-audio/01-rc-servos/lesson.m.ipynb) | yes | not yet |
 | [30.2](Lectures/30-motors-and-audio/02-kinds-of-stepper-motors/lesson.m.ipynb) | yes | not yet |
 | [30.3](Lectures/30-motors-and-audio/03-driving-a-stepper-chopper-current-control/lesson.m.ipynb) | yes | not yet |
@@ -304,6 +326,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 1.6 | Linearity, superposition, controlled sources | The controlled source as the first model of an amplifier |
 | 1.7 | Nodal analysis: the circuit becomes a matrix | Assemble the conductance matrix element by element |
 | 1.8 | Modified nodal analysis | **Simulator v1**: voltage sources and controlled sources; check power balance |
+| 1.9 | Units, prefixes and orders of magnitude | The table of prefixes from pico to giga, an engineering-notation function that prints any value with the right prefix, three rules of unit arithmetic (kΩ·µF = ms), and an estimate of how many electrons pass in a second at 1 mA |
 
 ### Part 2. Circuits with memory
 
@@ -358,6 +381,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 5.5 | Zener, clippers, clamps, LEDs | Simple references and protections |
 | 5.6 | Small signals | Linearise around an operating point; when the approximation breaks |
 | 5.7 | Workshop: a linear power supply | Transformer to regulated output, with ripple and dissipation budget |
+| 5.8 | Four models of the same diode and when each is enough | The current of a 5 V source with a diode and a resistor of 100 Ω, 1 kΩ or 10 kΩ by four models, the error of each against the exponential one, and the rule that the simpler model is enough when the resistor is large and the supply is much greater than 0 |
 
 ### Part 6. Transistors
 
@@ -453,13 +477,14 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 | 12.12 | Beyond the formulas | Tolerances by Monte Carlo (11.5), supply dependence, jitter, the limit in frequency; bipolar against CMOS parts |
 | 12.13 | A clock at work | The 555 drives the counter of 12.5; a divider chain, an LED chaser, a tone |
 | 12.14 | PWM and crystals | The 555 as a PWM generator (15.12); why a quartz clock is better and what it costs |
+| 12.15 | Counting in binary, hexadecimal and two's complement | The conversion of a number to bits and to hexadecimal by hand and by program, the range of an $n$-bit register as unsigned and as two's complement, the rule *invert and add one*, the overflow of 100 + 100 in 8 bits, and the sign extension of −5 from 8 to 16 bits |
 
 **Timers and clocks (12.8-12.14)**, agreed and written 2026-12-23 as a block at the end of part 12; it can become part 18 if it grows, since chapters are addressed by number.
 
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (236 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (258 in all).
 
 ### Part 13. Automatic control
 
@@ -551,6 +576,8 @@ Added on 2026-12-24 for what the first seventeen parts leave out: reading a real
 | 18.3 | Averaging and the noise floor | White and flicker noise, the Allan deviation, the best averaging time, dither below one converter step |
 | 18.4 | Tolerances: the worst case | E12 and E24 series, corners, first-order sensitivity, root-sum-square |
 | 18.5 | Tolerances: Monte Carlo | Random parts, uniform and Gaussian, standard deviation, yield against a specification, the value of a tighter part |
+| 18.6 | Sources of noise: thermal, shot and flicker | The voltage noise of a resistor against its value and temperature, the current noise of a dc current, the white and flicker parts of the voltage noise of an amplifier from 0 |
+| 18.7 | Noise in an amplifier: input-referred sources, source resistance and bandwidth | The total noise at the input for a source resistance from 50 Ω to 1 MΩ, the optimum resistance and the minimum noise figure, the equivalent noise bandwidth of a first-order low-pass, and the noise voltage of an RC |
 
 ### Part 19. Lines, coupling and decoupling
 
@@ -587,6 +614,10 @@ Added on 2026-12-24 as the continuation of part 19: the same lines and reflectio
 | 21.3 | Matching with an L network | Series L and shunt C from the quality factor, bandwidth of the match against the ratio, the loss from the quality factor of the inductor |
 | 21.4 | Mixers and the image frequency | Product of two sinusoids, conversion gain, the image and its phase-dependent interference, a switching mixer and its spurious responses |
 | 21.5 | The phase-locked loop | Phase detector, PI filter and oscillator; second-order model, step response, cycle slip and the limit of lock |
+| 21.6 | Noise figure and the Friis formula: the first stage decides | The noise figure of a three-stage receiver and of the same stages in another order, the cost of a lossy cable at the input, the noise temperature, and the sensitivity in dBm for a bandwidth and a signal to noise |
+| 21.7 | Intermodulation, compression and the third-order intercept point | The output power of the fundamental and of the third-order product against the input, the intercept point from the extrapolated lines, the 1 dB compression point, the relation between them, and the spurious-free dynamic range |
+| 21.8 | A receiver budget: the gain of the first stage, noise against linearity | The cascade of the input intercept points, the noise figure and the intercept of the receiver for an LNA of 0 to 30 dB of gain, and the dynamic range of each choice |
+| 21.9 | Electromagnetic compatibility: emissions, common-mode currents and shielding | The field of a differential-mode loop and of a common-mode cable at 30 to 200 MHz against a limit, the shielding effectiveness of a metal sheet (absorption) and of a slot, and the effect of a common-mode choke |
 
 ### Part 22. Components and wiring
 
@@ -604,6 +635,7 @@ Added on 2026-12-24 after a comparison with the reference book (see `BOOK-COVERA
 | 22.8 | Fuses and breakers | I2t of a wire, minimum fusing current, time-current curve by integration, protecting a wire, thermal-magnetic breaker |
 | 22.9 | Real resistors | Preferred values and the best pair, tolerance and temperature drift of a divider, derating, Johnson noise, impedance at high frequency |
 | 22.10 | Real capacitors | Ceramic loss with bias, temperature and age, electrolytic ripple heating and life, ripple voltage from ESR and charge, absorption |
+| 22.11 | Preferred values: why a resistor is 4.7 kΩ and never 4.5 kΩ | The rule that builds the E-series (a constant ratio between neighbours), the comparison of the steps with the tolerance, a table of the nearest preferred value for five targets in E12, E24 and E96, and the largest error to expect |
 
 ### Part 23. Thyristors and protection
 
@@ -682,6 +714,16 @@ Added on 2026-12-24 from chapter 13 of the reference book (microcontrollers: tim
 | 28.4 | Driving loads from a pin: base resistor, gate drive and the relay | Pin and package limits, base resistor, gate resistor and peak, switching loss with and without a driver, relay release with diode and zener |
 | 28.5 | Power and sleep: duty cycle, race to sleep and the battery | Current against clock, average current and life of a coin cell, charge per task, pulse at the end of life, decoupling |
 | 28.6 | Fixed-point arithmetic: Q formats, overflow and integer filters | Representation error of a gain, Q15 product, wrap and saturation, samples in a 16-bit sum, integer low-pass with truncation, rounding and extra bits |
+| 28.7 | Inside a microcontroller: clock cycles, memory and peripherals | The time of an instruction and of a loop, the highest frequency of a pin toggled by software and by a peripheral, the memory used by a program with tables, and the load that a serial stream puts on the processor with and without a peripheral |
+| 28.8 | Clocks and reset of a modern microcontroller (an ESP32-S3 class part) | The two load capacitors, the pulling of the frequency with the load, the tolerance budget of the main clock against the 20 ppm of the radio, the drift of the real-time clock, the PLL ratio and the reset delay of an RC |
+| 28.9 | Powering from a lithium cell: LDO or switching regulator, and the radio bursts | The voltage of the cell against the charge, the point at which an LDO drops out, the run time of 1 000 mAh at 80 mA with an LDO and with a buck-boost, the droop of the radio burst, and the capacitor that holds the supply during the response of the regulator |
+| 28.10 | The I²C bus in detail: addresses, transactions and throughput | The bits of a write and of a read with repeated start, the time and the payload efficiency at three clocks, the bus utilisation of a set of sensors, the effect of clock stretching, and the addresses available |
+| 28.11 | SPI and the SD card: clock limit, throughput and the cost of a write | The four SPI modes, the maximum clock from the slave and the wire delays, the net write throughput of an SD card in SPI mode, and the average current of a logger for block sizes of 512 B to 64 kB |
+| 28.12 | The serial port: baud rate, framing and RS-232 | The tolerance of the baud rate from the sampling of the last bit, the divider error of 80 MHz and 16 MHz clocks for the standard rates, the efficiency of the frame, and the highest baud rate of an RS-232 line against its length |
+| 28.13 | RS-485: a differential bus for long wires | The reflection from the end of the cable for each termination, the longest bus for each rate, the bias that keeps the idle bus valid, and the load of the nodes on the driver |
+| 28.14 | Debouncing a button: counter and RC | The raw samples of a bouncing press and release, the output of a counter filter for each depth $N$ with its delay, the time constants of the hardware RC, and the cost of taking an interrupt on every edge |
+| 28.15 | Wired Ethernet: frames, magnetics, SPI controllers and power over Ethernet | The efficiency of a frame for each payload, the packet rate of the wire, the throughput of an SPI-Ethernet controller for several clocks, the loss of the cable at the signal frequency, and the power at the end of a cable of power over Ethernet |
+| 28.16 | Wi-Fi on a battery: link budget, rate and the energy of a message | The received power for the distance in free space and indoors, the longest distance for each rate, the airtime of a message, and the average current and battery life of a sensor that connects every $T$ seconds |
 
 ### Part 29. Programmable logic
 
@@ -694,6 +736,8 @@ Added on 2026-12-24 from chapter 14 of the reference book (programmable logic: F
 | 29.3 | Hardware description: registers, state machines and the clock | The simulation of a 3-stage shift register with simultaneous (non-blocking) and with sequential (blocking) updates, a state machine as a transition table, and its comparison with a search of the overlapping pattern 1-0-1 in a stream of 32 bits |
 | 29.4 | Timing: setup, hold, skew and pipelining | The minimum period and the maximum clock of a path as a function of its depth, the slack at 100 MHz, the hold margin as a function of skew, and the throughput and the latency of a path of 12 cells cut into 1 to 12 stages |
 | 29.5 | Simulation and testbenches: how many vectors find a bug | A 4-bit lookahead adder with one missing term, the failing inputs found by the exhaustive test, the probability and the number of random vectors to find it, the first vector of a fixed pseudo-random sequence that does, and the same figures for 8 and 32 bits |
+| 29.6 | Describing hardware: assign, case and clocked blocks | A multiplexer and a seven-segment decoder as truth tables, a 4-bit counter with synchronous reset and enable simulated over 20 cycles, and the number of cells each uses |
+| 29.7 | Modular design: hierarchy, parameters and generate | The gate count and depth of the half adder, the full adder and the $N$-bit adder, the exhaustive check of a 6-bit structural adder, and the depth of an AND of $N$ bits as a chain and as a tree |
 
 ### Part 30. Motors and audio
 
@@ -963,3 +1007,5 @@ Added 2026-12-24: part 29 (chapters 29.1-29.5, programmable logic), three notebo
 Added 2026-12-24: part 30 (chapters 30.1-30.5, motors and audio), three notebooks each, written and run (MatSharp, PySharp, C#), from chapters 15 and 16 of the reference book (the lessons name no book). The values of devices, parts, motors and prices are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: DC motor drive ICs, preamplifiers and power-amplifier ICs, crossovers beyond 14.5.
 
 Added 2026-12-24: part 31 (chapters 31.1-31.4, modular electronics), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 17 of the reference book (the lessons name no book). The values of devices, parts, motors and prices are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: particular boards and ecosystems, open-hardware licences, the supply chain.
+
+Added 2026-12-24 (extension): 22 more chapters inside the existing parts, three notebooks each, written and run (MatSharp, PySharp, C#), no new parts. Introductory lessons: 1.9 (units and prefixes), 5.8 (diode models), 12.15 (binary and two's complement), 22.11 (preferred values). Noise and radio frequency: 18.6-18.7 (thermal, shot and flicker noise, noise in an amplifier), 21.6-21.9 (noise figure and the Friis formula, intermodulation and the intercept point, a receiver budget, emissions and shielding). Hardware description: 29.6-29.7. Microcontroller connection: 28.7-28.16 (inside a microcontroller, clocks and reset, lithium cell supply, I2C, SPI and the SD card, UART and RS-232, RS-485, debouncing, Ethernet, Wi-Fi). Every value is declared in the lesson as chosen for it; the numbers are identical in the three languages; not yet reviewed by a person. Still not treated: the languages Verilog and VHDL themselves, the radio-frequency amplifier design, Bluetooth and the other radios.

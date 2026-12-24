@@ -14,3 +14,4 @@ The parts a circuit is made of, as they really are: the metal of the wires, the 
 | 22.8 | Fuses and breakers | [read](08-fuses-and-breakers/lesson.m.md), [notebook](08-fuses-and-breakers/lesson.m.ipynb) |
 | 22.9 | Real resistors | [read](09-real-resistors/lesson.m.md), [notebook](09-real-resistors/lesson.m.ipynb) |
 | 22.10 | Real capacitors | [read](10-real-capacitors/lesson.m.md), [notebook](10-real-capacitors/lesson.m.ipynb) |
+| 22.11 | Preferred values: why a resistor is 4.7 kΩ and never 4.5 kΩ | [read](11-preferred-values-and-the-e-series/lesson.m.md), [notebook](11-preferred-values-and-the-e-series/lesson.m.ipynb) |
