@@ -11,3 +11,4 @@ What a programmable logic device is made of and what limits a design in it: the 
 | 29.5 | Simulation and testbenches: how many vectors find a bug | [read](05-testbenches-and-coverage/lesson.m.md), [notebook](05-testbenches-and-coverage/lesson.m.ipynb) |
 | 29.6 | Describing hardware: assign, case and clocked blocks | [read](06-describing-hardware-combinational-and-sequential-blocks/lesson.m.md), [notebook](06-describing-hardware-combinational-and-sequential-blocks/lesson.m.ipynb) |
 | 29.7 | Modular design: hierarchy, parameters and generate | [read](07-hierarchy-parameters-and-generate/lesson.m.md), [notebook](07-hierarchy-parameters-and-generate/lesson.m.ipynb) |
+| 29.8 | Crossing clock domains: synchronisers and MTBF | [read](08-crossing-clock-domains-synchronisers-and-mtbf/lesson.m.md), [notebook](08-crossing-clock-domains-synchronisers-and-mtbf/lesson.m.ipynb) |

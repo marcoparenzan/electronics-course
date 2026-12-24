@@ -13,5 +13,7 @@ Negative feedback: what it buys, when it turns into oscillation, how to measure 
 | 9.7 | Compensation | [read](07-compensation/lesson.m.md), [notebook](07-compensation/lesson.m.ipynb) |
 | 9.1 | Interconnection | [read](01-negative-feedback/lesson.m.md), [notebook](01-negative-feedback/lesson.m.ipynb) |
 | 9.5 | Stability margins | [read](05-the-nyquist-criterion/lesson.m.md), [notebook](05-the-nyquist-criterion/lesson.m.ipynb) |
+| 9.8 | Driving a capacitive load: phase margin and the isolation resistor | [read](08-driving-a-capacitive-load-phase-margin-and-the-isolation-resistor/lesson.m.md), [notebook](08-driving-a-capacitive-load-phase-margin-and-the-isolation-resistor/lesson.m.ipynb) |
+| 9.9 | Output impedance with feedback, across frequency | [read](09-output-impedance-with-feedback-across-frequency/lesson.m.md), [notebook](09-output-impedance-with-feedback-across-frequency/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

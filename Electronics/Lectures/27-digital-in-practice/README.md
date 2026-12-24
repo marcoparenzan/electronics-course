@@ -11,3 +11,5 @@ What the logic families and the digital parts do when they are wired together: l
 | 27.5 | Memory: addressing, timing and endurance | [read](05-memory-addressing-timing-and-endurance/lesson.m.md), [notebook](05-memory-addressing-timing-and-endurance/lesson.m.ipynb) |
 | 27.6 | The window comparator and the level indicator | [read](06-window-comparator-and-level-indicator/lesson.m.md), [notebook](06-window-comparator-and-level-indicator/lesson.m.ipynb) |
 | 27.7 | Multiplexed LED displays | [read](07-multiplexed-led-displays/lesson.m.md), [notebook](07-multiplexed-led-displays/lesson.m.ipynb) |
+| 27.8 | Driving a liquid crystal display | [read](08-driving-a-liquid-crystal-display/lesson.m.md), [notebook](08-driving-a-liquid-crystal-display/lesson.m.ipynb) |
+| 27.9 | Analogue switches and multiplexers | [read](09-analogue-switches-and-multiplexers/lesson.m.md), [notebook](09-analogue-switches-and-multiplexers/lesson.m.ipynb) |

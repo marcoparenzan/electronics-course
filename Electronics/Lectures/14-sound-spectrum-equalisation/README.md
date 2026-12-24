@@ -18,5 +18,6 @@ Sound from the physics to the file: the DFT and FFT, windows, spectrograms, loud
 | 14.4 | Short-time transform | [read](04-the-spectrogram/lesson.m.md), [notebook](04-the-spectrogram/lesson.m.ipynb) |
 | 14.7 | FIR design, second-order sections | [read](07-digital-filters/lesson.m.md), [notebook](07-digital-filters/lesson.m.ipynb) |
 | 14.10 | Sound pressure level, adding sources and the A-weighting | [read](10-sound-pressure-level-loudness-and-a-weighting/lesson.m.md), [notebook](10-sound-pressure-level-loudness-and-a-weighting/lesson.m.ipynb) |
+| 14.11 | A microphone preamplifier: gain, noise and phantom power | [read](11-a-microphone-preamplifier-gain-noise-and-phantom-power/lesson.m.md), [notebook](11-a-microphone-preamplifier-gain-noise-and-phantom-power/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

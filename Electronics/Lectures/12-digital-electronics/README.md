@@ -19,5 +19,6 @@ From Boolean algebra to CMOS gates, arithmetic, memory, state machines the two c
 | 12.13 | A clock at work | [read](13-a-clock-at-work/lesson.m.md), [notebook](13-a-clock-at-work/lesson.m.ipynb) |
 | 12.14 | PWM and crystals | [read](14-pwm-and-crystals/lesson.m.md), [notebook](14-pwm-and-crystals/lesson.m.ipynb) |
 | 12.15 | Counting in binary, hexadecimal and two's complement | [read](15-binary-hexadecimal-and-twos-complement/lesson.m.md), [notebook](15-binary-hexadecimal-and-twos-complement/lesson.m.ipynb) |
+| 12.16 | The quadrature encoder: direction and counting | [read](16-the-quadrature-encoder-direction-and-counting/lesson.m.md), [notebook](16-the-quadrature-encoder-direction-and-counting/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

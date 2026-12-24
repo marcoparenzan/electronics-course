@@ -12,3 +12,6 @@ Reading the real sensors of a design: temperature (thermocouple and platinum res
 | 25.6 | Gas sensors | [read](06-gas-sensors/lesson.m.md), [notebook](06-gas-sensors/lesson.m.ipynb) |
 | 25.7 | GPS: position and time from four ranges | [read](07-gps-positioning-and-time/lesson.m.md), [notebook](07-gps-positioning-and-time/lesson.m.ipynb) |
 | 25.8 | Ultrasonic distance: time of flight, temperature and range | [read](08-ultrasonic-distance-time-of-flight/lesson.m.md), [notebook](08-ultrasonic-distance-time-of-flight/lesson.m.ipynb) |
+| 25.9 | The integrated temperature sensor: ΔVbe | [read](09-the-integrated-temperature-sensor-delta-vbe/lesson.m.md), [notebook](09-the-integrated-temperature-sensor-delta-vbe/lesson.m.ipynb) |
+| 25.10 | Pressure sensors and altitude | [read](10-pressure-sensors-and-altitude/lesson.m.md), [notebook](10-pressure-sensors-and-altitude/lesson.m.ipynb) |
+| 25.11 | Measuring flow: turbine pulses and the hot wire | [read](11-measuring-flow-turbine-pulses-and-the-hot-wire/lesson.m.md), [notebook](11-measuring-flow-turbine-pulses-and-the-hot-wire/lesson.m.ipynb) |

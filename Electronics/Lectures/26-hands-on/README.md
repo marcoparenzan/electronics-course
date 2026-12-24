@@ -11,3 +11,4 @@ The bench and the board: what the body does to a current, what a meter, a probe,
 | 26.5 | The bench supply, the signal generator and the counter | [read](05-bench-supply-generator-and-counter/lesson.m.md), [notebook](05-bench-supply-generator-and-counter/lesson.m.ipynb) |
 | 26.6 | Printed circuit boards: traces, vias and loops | [read](06-printed-circuit-boards/lesson.m.md), [notebook](06-printed-circuit-boards/lesson.m.ipynb) |
 | 26.7 | Reading the value of a part: colour bands and printed codes | [read](07-reading-values-colour-bands-and-smd-codes/lesson.m.md), [notebook](07-reading-values-colour-bands-and-smd-codes/lesson.m.ipynb) |
+| 26.8 | Measuring the internal resistance of a battery | [read](08-measuring-the-internal-resistance-of-a-battery/lesson.m.md), [notebook](08-measuring-the-internal-resistance-of-a-battery/lesson.m.ipynb) |
