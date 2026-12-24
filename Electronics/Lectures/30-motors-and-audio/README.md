@@ -10,3 +10,5 @@ The motors and the audio equipment that the first parts did not reach: RC servos
 | 30.4 | Audio mixers: the summing amplifier, noise and headroom | [read](04-audio-mixers/lesson.m.md), [notebook](04-audio-mixers/lesson.m.ipynb) |
 | 30.5 | Impedance matching, constant-voltage lines and audible devices | [read](05-matching-speakers-and-audible-devices/lesson.m.md), [notebook](05-matching-speakers-and-audible-devices/lesson.m.ipynb) |
 | 30.6 | The brushed DC motor and the H-bridge | [read](06-the-dc-motor-and-the-h-bridge/lesson.m.md), [notebook](06-the-dc-motor-and-the-h-bridge/lesson.m.ipynb) |
+| 30.7 | The class-D amplifier: efficiency and the output filter | [read](07-the-class-d-amplifier-efficiency-and-the-output-filter/lesson.m.md), [notebook](07-the-class-d-amplifier-efficiency-and-the-output-filter/lesson.m.ipynb) |
+| 30.8 | Choosing a gear ratio for a DC motor | [read](08-choosing-a-gear-ratio-for-a-dc-motor/lesson.m.md), [notebook](08-choosing-a-gear-ratio-for-a-dc-motor/lesson.m.ipynb) |

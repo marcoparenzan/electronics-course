@@ -10,3 +10,4 @@ From the photon to the fibre: lamps and the eye, LEDs and how to drive them, the
 | 24.4 | Phototransistors and optoisolators | [read](04-phototransistors-and-optoisolators/lesson.m.md), [notebook](04-phototransistors-and-optoisolators/lesson.m.ipynb) |
 | 24.5 | Optical fibre and the laser diode | [read](05-optical-fibre-and-the-laser-diode/lesson.m.md), [notebook](05-optical-fibre-and-the-laser-diode/lesson.m.ipynb) |
 | 24.6 | Many LEDs: series strings, parallel strings and current sharing | [read](06-led-strings-series-parallel-and-current-sharing/lesson.m.md), [notebook](06-led-strings-series-parallel-and-current-sharing/lesson.m.ipynb) |
+| 24.7 | An infrared remote control: carrier, code and range | [read](07-an-infrared-remote-control-carrier-code-and-range/lesson.m.md), [notebook](07-an-infrared-remote-control-carrier-code-and-range/lesson.m.ipynb) |

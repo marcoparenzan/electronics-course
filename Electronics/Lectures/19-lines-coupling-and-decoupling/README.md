@@ -10,5 +10,7 @@ What happens when a wire is long compared with the edge it carries, when two cir
 | 19.4 | Coupling between circuits | [read](04-coupling-between-circuits/lesson.m.md), [notebook](04-coupling-between-circuits/lesson.m.ipynb) |
 | 19.5 | Decoupling and ground bounce | [read](05-decoupling-and-ground-bounce/lesson.m.md), [notebook](05-decoupling-and-ground-bounce/lesson.m.ipynb) |
 | 19.6 | Rise time, bandwidth and the spectrum of an edge | [read](06-rise-time-bandwidth-and-the-spectrum-of-an-edge/lesson.m.md), [notebook](06-rise-time-bandwidth-and-the-spectrum-of-an-edge/lesson.m.ipynb) |
+| 19.7 | The impedance of a trace: microstrip | [read](07-the-impedance-of-a-trace-microstrip/lesson.m.md), [notebook](07-the-impedance-of-a-trace-microstrip/lesson.m.ipynb) |
+| 19.8 | Filtering a supply rail: the LC filter and its damping | [read](08-filtering-a-supply-rail-lc-and-its-damping/lesson.m.md), [notebook](08-filtering-a-supply-rail-lc-and-its-damping/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).

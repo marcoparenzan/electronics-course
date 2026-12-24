@@ -15,7 +15,7 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
     public void TheCatalogHasEveryPartAndLesson()
     {
         Assert.Equal(31, Catalog.Parts.Count);
-        Assert.Equal(273, Catalog.All.Count);
+        Assert.Equal(288, Catalog.All.Count);
         Assert.Equal("Sensors, measurement and tolerances", Catalog.Parts[17].Title);
         Assert.Equal("Lines, coupling and decoupling", Catalog.Parts[18].Title);
         Assert.Equal("Machines and magnetics", Catalog.Parts[19].Title);

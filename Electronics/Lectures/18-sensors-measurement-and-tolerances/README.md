@@ -11,5 +11,6 @@ What the first parts leave out: reading a real sensor, the noise of a measuremen
 | 18.5 | Tolerances: Monte Carlo | [read](05-tolerances-monte-carlo/lesson.m.md), [notebook](05-tolerances-monte-carlo/lesson.m.ipynb) |
 | 18.6 | Sources of noise: thermal, shot and flicker | [read](06-thermal-shot-and-flicker-noise/lesson.m.md), [notebook](06-thermal-shot-and-flicker-noise/lesson.m.ipynb) |
 | 18.7 | Noise in an amplifier: input-referred sources, source resistance and bandwidth | [read](07-noise-in-an-amplifier-and-the-source-resistance/lesson.m.md), [notebook](07-noise-in-an-amplifier-and-the-source-resistance/lesson.m.ipynb) |
+| 18.8 | Calibrating a sensor: two points or a fit | [read](08-calibrating-a-sensor-two-points-or-a-fit/lesson.m.md), [notebook](08-calibrating-a-sensor-two-points-or-a-fit/lesson.m.ipynb) |
 
 Back to the [plan of the course](../../PLAN.md).
