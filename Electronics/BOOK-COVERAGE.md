@@ -2,7 +2,7 @@
 
 Reference: *Practical Electronics for Inventors*, 4th edition (`D:\Books`). The course reinterprets it: the chapters are new, equation-led and run in three languages, and the lessons name no book. This table says, section by section, where the contents of the book are in the course. "Planned" parts are not written yet; numbers of planned chapters may change.
 
-Status as of 2026-12-24 (parts 1-28 written; the parts 19-21, written without the book, go beyond it: transmission lines, RF, S-parameters, mixers, PLL).
+Status as of 2026-12-24 (parts 1-31 written; the parts 19-21, written without the book, go beyond it: transmission lines, RF, S-parameters, mixers, PLL).
 
 | Book chapter | Contents | In the course | Gap |
 |---|---|---|---|
@@ -19,10 +19,10 @@ Status as of 2026-12-24 (parts 1-28 written; the parts 19-21, written without th
 | 11 Power supplies | regulators, rectifiers, ripple, switchers, SMPS, packages | 5.4-5.7, part 15, 17.3 | none |
 | 12 Digital | basics, gates, combinational, logic families, powering and testing, sequential, counter ICs, shift registers, analogue/digital interfacing, displays, memory | 12.1-12.7, 27.1-27.7 | none for logic levels, speed and power, counters, shift registers and buses, memory, LED displays; LCD and other displays, converter ICs and analogue switches as parts not treated |
 | 13 Microcontrollers | structure, example parts, development boards, Arduino, interfacing | 13.10-13.13 (sampling, digital control) | 28.1-28.6 (timers and PWM, ADC, interrupts, loads, power, fixed point); particular parts and boards not treated |
-| 14 Programmable logic | FPGA, design entry, Verilog, modular design, simulation, VHDL | none | **part 29** |
-| 15 Motors | DC, speed and direction control, RC servos, steppers, kinds, driving, translators | 13.2, 15.11-15.12, 20.4-20.5 | RC servos, kinds of stepper and drivers: **part 30** |
-| 16 Audio | sound, microphones, amplifiers, preamplifiers, mixers, impedance matching, speakers, crossovers, driver ICs, audible devices, misc | part 14, 17.1-17.2 | mixers, impedance matching, audible-signal devices, driver ICs: **part 30** |
-| 17 Modular electronics | ICs for everything, breakout boards, plug-and-play, open hardware | none | **part 31** |
+| 14 Programmable logic | FPGA, design entry, Verilog, modular design, simulation, VHDL | 29.1-29.5 (LUTs, adders and carry chains, registers and state machines, timing, testbenches); the languages and tools not treated |
+| 15 Motors | DC, speed and direction control, RC servos, steppers, kinds, driving, translators | 13.2, 15.11-15.12, 20.4-20.5 | 30.1-30.3 (RC servos, kinds of stepper, drivers); DC motor driver ICs not treated |
+| 16 Audio | sound, microphones, amplifiers, preamplifiers, mixers, impedance matching, speakers, crossovers, driver ICs, audible devices, misc | part 14, 17.1-17.2 | 30.4-30.5 (mixers, matching and the constant-voltage line, speakers and audible devices); preamplifier and power-amplifier ICs not treated |
+| 17 Modular electronics | ICs for everything, breakout boards, plug-and-play, open hardware | 31.1-31.4 (data sheets, choice of parts, modules and buses, modules or a custom board); particular boards and ecosystems not treated |
 
 ## Planned parts
 
@@ -33,8 +33,8 @@ Status as of 2026-12-24 (parts 1-28 written; the parts 19-21, written without th
 - **26 Hands-on** (written 2026-12-24, 26.1-26.6): electrical safety, multimeter, oscilloscope and probe, prototyping parasitics, bench supply/generator/counter, printed circuit boards.
 - **27 Digital in practice** (written 2026-12-24, 27.1-27.7): logic levels and margins, speed and power of CMOS, counters and dividers, shift registers and serial buses, memory, window comparator and level indicator, multiplexed LED displays.
 - **28 Microcontrollers** (written 2026-12-24, 28.1-28.6): timers and PWM, ADC, interrupts and jitter, driving loads from a pin, power and sleep, fixed-point arithmetic. Not treated: particular parts and development boards, programming.
-- **29 Programmable logic**: LUTs, hardware description, simulation.
-- **30 Motors and audio, completed**: servos, steppers and drivers, mixers and matching, audible devices.
-- **31 Modular electronics**: ICs, datasheets, modules, open hardware.
+- **29 Programmable logic** (written 2026-12-24, 29.1-29.5): LUTs, adders and carry chains, registers and state machines, timing and pipelining, testbenches.
+- **30 Motors and audio, completed** (written 2026-12-24, 30.1-30.5): RC servos, kinds of stepper, stepper drive, mixers, matching and audible devices.
+- **31 Modular electronics** (written 2026-12-24, 31.1-31.4): data sheets, choice of parts, modules and buses, modules or a custom board.
 
 The receiver chapters (noise figure, intermodulation, EMC) that were being written as part 22 are postponed after these; the draft of the noise-figure lesson is in `BuildArtifacts\trash\22-radio-receivers-and-emc-draft-20261224` (built output only; its source was overwritten).

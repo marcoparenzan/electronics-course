@@ -14,8 +14,8 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
     [Fact]
     public void TheCatalogHasEveryPartAndLesson()
     {
-        Assert.Equal(28, Catalog.Parts.Count);
-        Assert.Equal(222, Catalog.All.Count);
+        Assert.Equal(31, Catalog.Parts.Count);
+        Assert.Equal(236, Catalog.All.Count);
         Assert.Equal("Sensors, measurement and tolerances", Catalog.Parts[17].Title);
         Assert.Equal("Lines, coupling and decoupling", Catalog.Parts[18].Title);
         Assert.Equal("Machines and magnetics", Catalog.Parts[19].Title);
@@ -27,6 +27,9 @@ public class CourseTests(WebApplicationFactory<Program> app) : IClassFixture<Web
         Assert.Equal("Hands-on", Catalog.Parts[25].Title);
         Assert.Equal("Digital in practice", Catalog.Parts[26].Title);
         Assert.Equal("Microcontrollers", Catalog.Parts[27].Title);
+        Assert.Equal("Programmable logic", Catalog.Parts[28].Title);
+        Assert.Equal("Motors and audio", Catalog.Parts[29].Title);
+        Assert.Equal("Modular electronics", Catalog.Parts[30].Title);
         Assert.Equal("Sound, spectrum and equalisation", Catalog.Parts[13].Title);
         Assert.All(Catalog.All, lesson => Assert.True(File.Exists(lesson.Markdown), $"{lesson.Id} has no lesson.m.md"));
         Assert.All(Catalog.All, lesson => Assert.All(CourseLanguage.All, language =>

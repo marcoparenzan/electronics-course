@@ -1,7 +1,7 @@
 # Electronics, step by step: course plan
 
 From Ohm's law to an operational amplifier built transistor by transistor, then to control loops, sound, power converters and a simulated photovoltaic plant.
-222 chapters in 28 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
+236 chapters in 31 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
 Status on 2026-12-20:
@@ -230,6 +230,20 @@ Status on 2026-12-20:
 | [28.4](Lectures/28-microcontrollers/04-driving-loads-from-a-pin/lesson.m.ipynb) | yes | not yet |
 | [28.5](Lectures/28-microcontrollers/05-power-sleep-and-battery-life/lesson.m.ipynb) | yes | not yet |
 | [28.6](Lectures/28-microcontrollers/06-fixed-point-arithmetic-and-integer-filters/lesson.m.ipynb) | yes | not yet |
+| [29.1](Lectures/29-programmable-logic/01-lookup-tables-and-logic-cells/lesson.m.ipynb) | yes | not yet |
+| [29.2](Lectures/29-programmable-logic/02-adders-carry-chains-and-logic-depth/lesson.m.ipynb) | yes | not yet |
+| [29.3](Lectures/29-programmable-logic/03-registers-state-machines-and-clocked-simulation/lesson.m.ipynb) | yes | not yet |
+| [29.4](Lectures/29-programmable-logic/04-timing-closure-and-pipelining/lesson.m.ipynb) | yes | not yet |
+| [29.5](Lectures/29-programmable-logic/05-testbenches-and-coverage/lesson.m.ipynb) | yes | not yet |
+| [30.1](Lectures/30-motors-and-audio/01-rc-servos/lesson.m.ipynb) | yes | not yet |
+| [30.2](Lectures/30-motors-and-audio/02-kinds-of-stepper-motors/lesson.m.ipynb) | yes | not yet |
+| [30.3](Lectures/30-motors-and-audio/03-driving-a-stepper-chopper-current-control/lesson.m.ipynb) | yes | not yet |
+| [30.4](Lectures/30-motors-and-audio/04-audio-mixers/lesson.m.ipynb) | yes | not yet |
+| [30.5](Lectures/30-motors-and-audio/05-matching-speakers-and-audible-devices/lesson.m.ipynb) | yes | not yet |
+| [31.1](Lectures/31-modular-electronics/01-reading-a-datasheet-limits-derating-and-spread/lesson.m.ipynb) | yes | not yet |
+| [31.2](Lectures/31-modular-electronics/02-choosing-a-part-from-its-specifications/lesson.m.ipynb) | yes | not yet |
+| [31.3](Lectures/31-modular-electronics/03-stacking-modules-the-shared-bus-and-the-supply/lesson.m.ipynb) | yes | not yet |
+| [31.4](Lectures/31-modular-electronics/04-modules-or-a-custom-board/lesson.m.ipynb) | yes | not yet |
 
 ## The idea
 
@@ -445,7 +459,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (222 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (236 in all).
 
 ### Part 13. Automatic control
 
@@ -669,6 +683,41 @@ Added on 2026-12-24 from chapter 13 of the reference book (microcontrollers: tim
 | 28.5 | Power and sleep: duty cycle, race to sleep and the battery | Current against clock, average current and life of a coin cell, charge per task, pulse at the end of life, decoupling |
 | 28.6 | Fixed-point arithmetic: Q formats, overflow and integer filters | Representation error of a gain, Q15 product, wrap and saturation, samples in a 16-bit sum, integer low-pass with truncation, rounding and extra bits |
 
+### Part 29. Programmable logic
+
+Added on 2026-12-24 from chapter 14 of the reference book (programmable logic: FPGA, design entry, Verilog and VHDL, simulation), reinterpreted as the arithmetic and the timing of the cells.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 29.1 | Lookup tables: a function is a memory | The configuration word of a LUT for a given truth table (the full adder as an example), the check of a LUT against arithmetic, and the count of LUTs and bits for generic and for structured functions of 4 to 32 inputs |
+| 29.2 | Adders in a programmable device: ripple, carry chain and lookahead | The delay and the maximum clock of a ripple adder made of LUTs, of an adder with a carry chain and of a lookahead tree, for 8 to 64 bits, and the exhaustive check of the lookahead equations on 4 bits |
+| 29.3 | Hardware description: registers, state machines and the clock | The simulation of a 3-stage shift register with simultaneous (non-blocking) and with sequential (blocking) updates, a state machine as a transition table, and its comparison with a search of the overlapping pattern 1-0-1 in a stream of 32 bits |
+| 29.4 | Timing: setup, hold, skew and pipelining | The minimum period and the maximum clock of a path as a function of its depth, the slack at 100 MHz, the hold margin as a function of skew, and the throughput and the latency of a path of 12 cells cut into 1 to 12 stages |
+| 29.5 | Simulation and testbenches: how many vectors find a bug | A 4-bit lookahead adder with one missing term, the failing inputs found by the exhaustive test, the probability and the number of random vectors to find it, the first vector of a fixed pseudo-random sequence that does, and the same figures for 8 and 32 bits |
+
+### Part 30. Motors and audio
+
+Added on 2026-12-24 from chapters 15 and 16 of the reference book (motors: RC servos, kinds of stepper and their drivers; audio: mixers, impedance matching, audible devices), reinterpreted; it completes parts 14 and 20.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 30.1 | RC servos: the pulse, the resolution and the supply | The angle as a function of the pulse width, the angular resolution of an 8-bit and a 16-bit timer, the angle error of a pulse made in an interrupt, the number of servos per timer, and the voltage of the supply with $N$ servos moving or stalled |
+| 30.2 | Kinds of stepper motors: step angle, speed, resonance and pull-out | The step angle of the three kinds, the speed and the screw step for a pulse rate, the resonance of the rotor with and without a load inertia, and the maximum speed for a load torque |
+| 30.3 | Driving a stepper: supply voltage, chopper and back EMF | The rise time of the current with 4 |
+| 30.4 | Audio mixers: the summing amplifier, noise and headroom | The output of the summing amplifier with different gains per channel, its noise and the signal to noise against the number of channels, the number of channels that fit in the swing, and the loss of the passive mixer |
+| 30.5 | Impedance matching, constant-voltage lines and audible devices | The power and the efficiency of an amplifier into 4, 8 and 16 Ω, the damping factor, the loss of a cable with and without a 70 V line, the taps and turns ratio of a line speaker, the sound level against power and distance, and the current of a piezo buzzer |
+
+### Part 31. Modular electronics
+
+Added on 2026-12-24 from chapter 17 of the reference book (modular electronics: integrated circuits, breakout boards, plug-and-play, open hardware), reinterpreted as decisions on specifications, modules and cost.
+
+| # | Chapter | Notebook |
+|---|---|---|
+| 31.1 | Reading a data sheet: limits, derating and the spread of a specification | The maximum current of a regulator against ambient temperature, the temperature at which it cannot deliver the load, the margins to the absolute limits, and the error of its output by worst case and by root sum of squares |
+| 31.2 | Choosing a part: from a requirement to a table of specifications | The dc error, the noise and the gain error of an amplifier of gain 100 for five candidate parts, the pass or fail against each limit at 25 °C and at 65 °C, and the cost of the part that passes |
+| 31.3 | Stacking modules: the shared bus and the supply budget | The pull-up in parallel of $N$ modules, the rise time of the bus at 400 kHz, the number of modules that the pins can sink, and the budget of current and dissipation of a stack of five modules |
+| 31.4 | Modules or a custom board: break-even volume and reliability | The unit cost and the one-time cost of the two approaches, the volume at which they break even, the failure rate in FIT and the probability of failure in five years, and the break-even once the cost of the failures is added |
+
 ### The plant is simulated at three time scales
 
 A converter switches tens of thousands of times per second, so a whole day cannot be simulated switch by switch. The plant uses three models, each checked against the finer one where they overlap:
@@ -719,6 +768,10 @@ Chapter 17.5 compares the model with the data set of scenario D in MathemaSharp 
 | Window comparator, level indicator, LED displays | 27.6-27.7 (comparators 10.8) |
 | Timers, PWM, converter, interrupts of a microcontroller | 28.1-28.3 (PWM 12.14, sampling 13.10) |
 | Driving loads, power and sleep, fixed point | 28.4-28.6 |
+| LUTs, adders, registers, timing, testbenches of programmable logic | 29.1-29.5 |
+| RC servos, kinds of stepper and their drive | 30.1-30.3 (stepper 20.5) |
+| Audio mixers, impedance matching, speakers, audible devices | 30.4-30.5 (audio part 14) |
+| Data sheets, choice of parts, modules and buses, cost and reliability | 31.1-31.4 |
 | Mixers and phase-locked loops | 21.4-21.5 (spectra 14.2-14.3, control 13.5) |
 | Simulators | 1.7-1.8, 2.6-2.7, 3.4, 5.3, 6.9, 15.7, and the three time scales of the plant |
 | Discretisation | 2.6, 13.10-13.13, 14.7 |
@@ -904,3 +957,9 @@ Added 2026-12-24: part 26 (chapters 26.1-26.6, hands-on), three notebooks each, 
 Added 2026-12-24: part 27 (chapters 27.1-27.7, digital in practice), three notebooks each, written and run (MatSharp, PySharp, C#), from the digital chapters of the reference book, reinterpreted (the lessons name no book). The family levels, delays, memory timings, bus and display values are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: LCD and other displays, A/D converter ICs beyond part 12, analogue switches and multiplexers.
 
 Added 2026-12-24: part 28 (chapters 28.1-28.6, microcontrollers), three notebooks each, written and run (MatSharp, PySharp, C#), from the microcontroller chapter of the reference book, reinterpreted (the lessons name no book). The clock, the cycle counts, the currents and the battery are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: the structure of particular parts and development boards, the serial peripherals as registers (the buses are in 27.4), the programming of a part.
+
+Added 2026-12-24: part 29 (chapters 29.1-29.5, programmable logic), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 14 of the reference book (the lessons name no book). The values of devices, parts, motors and prices are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: the languages themselves (Verilog, VHDL) and the vendor tools, place and route, memories and multipliers of a device.
+
+Added 2026-12-24: part 30 (chapters 30.1-30.5, motors and audio), three notebooks each, written and run (MatSharp, PySharp, C#), from chapters 15 and 16 of the reference book (the lessons name no book). The values of devices, parts, motors and prices are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: DC motor drive ICs, preamplifiers and power-amplifier ICs, crossovers beyond 14.5.
+
+Added 2026-12-24: part 31 (chapters 31.1-31.4, modular electronics), three notebooks each, written and run (MatSharp, PySharp, C#), from chapter 17 of the reference book (the lessons name no book). The values of devices, parts, motors and prices are declared in the lesson as chosen for it. The numbers are identical in the three languages. Not yet reviewed by a person. Not treated: particular boards and ecosystems, open-hardware licences, the supply chain.
