@@ -4,7 +4,7 @@ From Ohm's law to an operational amplifier built transistor by transistor, then 
 302 chapters in 31 parts, numbered part.chapter: 4.2 is the second chapter of part 4. Every chapter is one lesson: one notebook that can be published as a single lecture.
 The notebooks are written in **MatSharp** (MATLAB language) and run in JupyterSharp. Equations lead; code follows them.
 
-Status on 2026-12-20:
+Status of every chapter, current to 2026-12-25. "Read in VS Code" records the notebooks that were opened and read in the editor (only 1.1 so far); all 302 are written and run.
 
 | Chapter | Written and run | Read in VS Code |
 |---|---|---|
@@ -539,7 +539,7 @@ A new chapter in the middle of a part moves only the chapters after it in the sa
 - **Needs from the suite:** none turned out to be missing. The 555 is modelled in the cells themselves: two thresholds, a latch and an exact exponential step for the capacitor, in all three languages; no change to MathemaSharp, PlotSharp or MatSharp was needed.
 - **Values:** the thresholds, supply range, currents and times of real parts are read from a datasheet of the family, which is not in `D:\Books` yet. Until then the lessons use only the ideal block and say so; every invented value (tolerances, input current, noise, delay, crystal parameters, temperature coefficients) is declared as chosen for the lesson. Replace them when a datasheet is available.
 - **Labs (`Courses.Web/Labs`):** done: the monostable pulse for 12.10 and the astable (R1, R2, C, diode → frequency, duty cycle, waveform) for 12.11.
-- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), the way of the other 156 (302 in all).
+- **Each chapter** has the three notebooks (MatSharp, PySharp, C#), like every other chapter.
 
 ### Part 13. Automatic control
 
@@ -1103,3 +1103,5 @@ Added 2026-12-24 (second extension): 15 more chapters inside the existing parts,
 Added 2026-12-24 (third extension): 15 more chapters inside the existing parts, three notebooks each, written and run (MatSharp, PySharp, C#): 11.7 (twin-T notch), 11.8 (anti-aliasing filter), 17.6 (a thermostat from sensor to relay), 17.7 (a weighing scale and its error budget), 18.8 (calibrating a sensor), 19.7 (microstrip impedance), 19.8 (filtering a supply rail), 20.7 (the induction motor), 20.8 (the electromagnet), 23.7 (inrush current), 24.7 (an infrared remote control), 30.7 (the class-D amplifier), 30.8 (choosing a gear ratio), 31.5 (packages and power), 31.6 (powering modules from USB). Every value is declared in the lesson as chosen for it; the numbers are identical in the three languages; not yet reviewed by a person.
 
 Added 2026-12-24 (fourth extension): 14 more chapters inside the existing parts, three notebooks each, written and run (MatSharp, PySharp, C#): 9.8 (driving a capacitive load), 9.9 (output impedance with feedback), 10.11 (the op-amp on a single supply), 12.16 (the quadrature encoder), 14.11 (a microphone preamplifier), 21.10 (AM and FM), 21.11 (the dipole and the range of a link), 25.9 (the integrated temperature sensor), 25.10 (pressure and altitude), 25.11 (measuring flow), 26.8 (internal resistance of a battery), 27.8 (driving an LCD), 27.9 (analogue switches and multiplexers), 29.8 (synchronisers and MTBF). Every value is declared in the lesson as chosen for it; the numbers are identical in the three languages; not yet reviewed by a person.
+
+Changed 2026-12-25: the MatSharp functions that lessons had to work around (OPENPOINTS M-19 in MatSharp: `atand`, `besselj`, `ifelse`, `sech`, `stairs`, `YScale`) are in the suite; 9.8 now uses `atand` and 21.10 `besselj`. All 302 lessons were re-run on a JupyterSharp bundle built from source: MatSharp and C# outputs unchanged, 13 PySharp twins with seeded random draws re-stored because PySharp now draws NumPy's exact values. The site moved to <https://electronics-course.marcoparenzan.it> and the repository to `marcoparenzan/electronics-course` (public).

@@ -1,6 +1,6 @@
 # ScienceSharp Courses · Electronics
 
-Installation: the .NET 11 SDK is enough to read the course. **Run all** also needs `jupytersharp` 0.3.1-net11-preview.10 or later and the MatSharp kernel 0.1.0-net11-preview.15 or later (older kernels miss `hann`, `audiowrite`, `readmatrix` and other functions that some lessons use).
+Installation: the .NET 11 SDK is enough to read the course. **Run all** also needs `jupytersharp` 0.3.1-net11-preview.10 or later and the kernels listed in the [course README](../../README.md#installation): MatSharp kernel 0.1.0-net11-preview.17 or later (the first with `atand` and `besselj`, used by 9.8 and 21.10; built from source until it is packed), PySharp kernel 0.1.1-net11-preview.14, NDSharp kernel 0.1.0-net11-preview.4.
 
 From the Science workspace root:
 
@@ -30,7 +30,7 @@ Lesson 2.3 includes an original theory note and a live RC lab. The lab evaluates
 
 A switch next to the lesson tabs shows the lesson and its notebook in MatSharp, PySharp or C#. The choice is the `lang` query parameter (`py` or `cs`; MatSharp when absent), kept by the sidebar, the previous and next links and the links between lessons. The PySharp files are `lesson.py.ipynb`, `lesson.py.md` and `lesson.py_images` in the same folder.
 
-Running a PySharp notebook needs the PySharp kernel (`PySharp.JupyterSharp.Kernel` 0.1.1-net11-preview.11 or later): the app looks in the standard JupyterSharp `kernels\pysharp` folder, or set `Course__KernelPaths` to the folder of the plugin (it can list several folders, separated by `;`).
+Running a PySharp notebook needs the PySharp kernel (`PySharp.JupyterSharp.Kernel` 0.1.1-net11-preview.14 or later): the app looks in the standard JupyterSharp `kernels\pysharp` folder, or set `Course__KernelPaths` to the folder of the plugin (it can list several folders, separated by `;`).
 
 A run is stopped after 300 seconds; `Course__TimeoutSeconds` changes the limit.
 
@@ -44,9 +44,9 @@ Some lessons have a **Lab** tab: sliders that redraw charts as they move, listed
 
 ## Published site
 
-The course is at <https://electronics-marcoparenzan.azurewebsites.net> (Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is on there: any visitor can run the notebooks of the course (not code of their own), one at a time, on the CPU of the plan. The deployed site carries its own JupyterSharp with the MatSharp, PySharp and C# kernels in the `jupytersharp` folder, set with the app settings `Course__EnableExecution=true` and `Course__JupyterSharp=jupytersharp\JupyterSharp.Cli.exe`. Set `Course__EnableExecution=false` to turn it off.
+The course is at <https://electronics-course.marcoparenzan.it> (custom domain since 2026-12-25, with an App Service managed certificate bound by SNI; <https://electronics-marcoparenzan.azurewebsites.net> still works). Azure App Service `electronics-marcoparenzan`, resource group and plan `marcoparenzan`, subscription "Azure subscription 1", Windows, .NET 11, WebSockets on). **Run all** is on there: any visitor can run the notebooks of the course (not code of their own), one at a time, on the CPU of the plan. The deployed site carries its own JupyterSharp with the MatSharp, PySharp and C# kernels in the `jupytersharp` folder, set with the app settings `Course__EnableExecution=true` and `Course__JupyterSharp=jupytersharp\JupyterSharp.Cli.exe`. Set `Course__EnableExecution=false` to turn it off.
 
-It was deployed once by hand; there is no pipeline. To publish a new version from `Courses/Electronics`:
+It is deployed by hand; there is no pipeline. The source is public: <https://github.com/marcoparenzan/electronics-course>, linked from the site header (**Source**). To publish a new version from `Courses/Electronics`:
 
 ```powershell
 dotnet publish src/Courses.Web -c Release -o D:\Dev\BuildArtifacts\tmp\courses-publish-<date>
@@ -55,6 +55,8 @@ python src/bundle-jupytersharp.py D:\Dev\Science D:\Dev\BuildArtifacts\tmp\jupyt
 # zip the folder, then upload the zip to Kudu (az webapp deploy dropped the connection; zipdeploy with a bearer token worked)
 curl -X POST -H "Authorization: Bearer $(az account get-access-token --subscription 'Azure subscription 1' --query accessToken -o tsv)" -H "Content-Type: application/zip" --data-binary @courses.zip "https://electronics-marcoparenzan.scm.azurewebsites.net/api/zipdeploy?isAsync=true"
 ```
+
+Build the JupyterSharp bundle once after a change in the suite and reuse it for the deploys that follow (copy its folder into the publish output as `jupytersharp`); the folders given to the script must not exist yet. Before publishing, re-run the lessons with the new bundle and compare the outputs, so that the saved pages match what **Run all** gives. When testing a bundle on this machine, clear `JUPYTERSHARP_KERNEL_PATHS`: it is set to the installed MatSharp kernel and would replace the bundled one.
 
 The app setting `Course__ContentRoot=Lectures` makes the site read the `Lectures` folder that sits next to the application.
 

@@ -1,6 +1,6 @@
 # Electronics, step by step
 
-302 lessons in 31 parts, each with a MatSharp notebook (`lesson.m.ipynb`), a PySharp one (`lesson.py.ipynb`) and a C# one (`lesson.cs.ipynb`). Written and run; not yet reviewed.
+302 lessons in 31 parts, each with a MatSharp notebook (`lesson.m.ipynb`), a PySharp one (`lesson.py.ipynb`) and a C# one (`lesson.cs.ipynb`). Written and run; not yet reviewed. Online at <https://electronics-course.marcoparenzan.it>; installation and how to run a lesson in the [course README](../README.md).
 
 | Where | What |
 |---|---|
